@@ -65,8 +65,6 @@ When working in this project, the AI must:
   `PROPOSED` / `NOT EXECUTED`.
 - **Separate observation from assumption.** Since there is no formal spec, mark expected results
   derived from common conventions as `Assumed expectation` and say what they are based on.
-- **Flag AI-generated content** in project files so the student knows what to review
-  (e.g. `> Draft by AI (session 2026-12-03_register-ep) – needs review`).
 - **Use the existing templates** (`template.md` in each folder) and the folder structure in §7.
   Do not create new top-level folders without asking.
 - **Stay within the two target hosts** listed in §1. Security and performance testing must be
@@ -146,6 +144,7 @@ Rules added from sessions. Format: `R-nn` · rule · source session · date adde
 | ID | Rule | Source session | Added |
 |---|---|---|---|
 | R-01 | Use the student's folder structure and templates (§7); don't create new top-level folders without asking. | 2026-12-01_project-foundation | 2026-12-02 |
+| R-02 | Do not write to the shared SUT hosts (e.g. post or delete comments) during analysis or any other step without the student's explicit go-ahead; read-only observation is the default. | 2026-12-02_requirements-analysis-buggy-build | 2026-12-02 |
 
 ---
 

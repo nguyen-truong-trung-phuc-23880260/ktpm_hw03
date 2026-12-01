@@ -11,6 +11,7 @@ Login / Functional / Equivalence Partitioning
 - User is at Login page
 
 ## Test data
+| Field | Value |
 | Email | user01@gmail.com |
 | Password | Abc@123456 |
 
