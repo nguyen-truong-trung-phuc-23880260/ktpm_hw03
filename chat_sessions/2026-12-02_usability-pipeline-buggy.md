@@ -6,11 +6,11 @@
 | Started | 2026-12-02 21:42 (UTC+07) |
 | Ended | |
 | Model(s) | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
-| Interface | Claude Code · agent hw03-area-pipeline |
+| Interface | Claude Code · agent hw03-area-pipeline · worktree session/2026-12-02_usability-pipeline-buggy |
 | Human | |
-| Phase / task | `hw03-area-pipeline` for the usability area, buggy build: stage 0 preflight |
+| Phase / task | `hw03-area-pipeline` for the usability area, buggy build: stages 0-2 (test cases) |
 | Related IDs | NFR-USA-01..15 |
-| Files created / changed | `chat_sessions/2026-12-02_usability-pipeline-buggy.md` (created) |
+| Files created / changed | `chat_sessions/2026-12-02_usability-pipeline-buggy.md` (created), `chat_sessions/README.md` (worktree + index rows), `tests/test-cases/usability/TC-USA-001..010.md` (created) |
 
 ## Session summary
 *(filled at the end)*
@@ -72,6 +72,67 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - Tools used: Skill `hw03-session-log` (first action), Read, Grep, Bash (read-only git status, ls, grep), Write.
 - Files created / changed: this log (untracked, main checkout).
 - Evidence produced: none.
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 2
+**Time:** 2026-12-02 21:55 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+Decisions:
+1. c
+2. BUG block 21 to 40 is preserved for other session, use 41..60
+3. i confirm
+continue
+````
+(Relayed by the main chat, which also noted that README.md on main now had the GUI session in Active worktrees with BUG-021..040.)
+
+### Response (AI, verbatim)
+````markdown
+GATE 1 – Test cases (usability)
+
+Preflight outcomes applied: decision 1 "c" was read as the third option (commit only README.md and my log; the other untracked logs stay untracked). BUG block is BUG-041..BUG-060. Worktree D:\VB2\KTPM\HW03-wt6-12-02_usability-pipeline-buggy on branch session/2026-12-02_usability-pipeline-buggy, npm ci done. README rows were added on main in commit "reserve worktree 2026-12-02_usability-pipeline-buggy". Nothing has been executed.
+
+Result: 10 test cases (tests/test-cases/usability/TC-USA-001..010.md) cover 15 of 15 requirements (checked by script: no missing or unknown IDs, all template sections present, status Not Run / None).
+
+| Case | Requirements | Technique (why) | Writes to SUT |
+|---|---|---|---|
+| TC-USA-001 Navigation walkthrough, "where am I" | NFR-USA-01, 02 | Task-based walkthrough + H1 checklist | No |
+| TC-USA-002 Messages for unavailable features / error pages | NFR-USA-03, 14 | H1/H9 message checklist | No |
+| TC-USA-003 Feedback after posting | NFR-USA-04 | H1 use-case | Yes (1 comment) |
+| TC-USA-004 Invalid comment input | NFR-USA-05 | EP (empty/valid/too long) + H5/H9 | Steps 1-2 no; step 3 yes |
+| TC-USA-005 Delete confirm/cancel | NFR-USA-06 | H5 + state transition | Yes (create + delete own comment) |
+| TC-USA-006 Accessible names, labels, alt | NFR-USA-07, 08, 09 | WCAG DOM checklist | No |
+| TC-USA-007 Contrast and readability | NFR-USA-10, 15 | WCAG checklist + viewport/zoom | No |
+| TC-USA-008 Keyboard, focus, hamburger | NFR-USA-11 | WCAG keyboard checklist | No |
+| TC-USA-009 Heading structure | NFR-USA-12 | WCAG heading outline checklist | No |
+| TC-USA-010 Pager | NFR-USA-13 | BVA on page param + H4 | No |
+
+Write cases: TC-USA-003, 004 (step 3 only), 005. They need your explicit go-ahead (R-02), use the label [HW03-<TC-ID>] and delete only their own comments.
+
+Known deviations noted in the cases (expected results follow the requirement, not the fixed build): missing delete aria-label, label/id mismatch, no alt, grey contrast about 3.95:1, no h1, pager beyond last page, inconsistent not-found wording and "comeback" typo. TC-USA-010 assumes article 1 has at least 4 comment pages (other testers' data).
+Assumptions: expected results rest on the requirement file only; no tool (axe/Lighthouse) is installed, so contrast and a11y checks will be scripted with Playwright where feasible and the rest (200 % zoom, mobile readability) may stay manual. These are AI drafts for your review.
+
+Decisions needed
+1. Review each case. Any to merge, split, drop or reword?
+2. Is one case per three-part a11y check (TC-USA-006 with 3 requirements) OK, or split it?
+3. Are the judgement items (TC-USA-002, 003, 004 step 3, 007 zoom/mobile) to be automated partly or left as manual steps?
+
+To continue: reply "approve gate 1" (or a list of changes).
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- Tools used: Bash (git status/worktree/commit, npm ci, coverage script), Read, Write.
+- Files created / changed: `chat_sessions/README.md` on main (Active worktrees row BUG-041..060 + index row, committed with this log as "reserve worktree 2026-12-02_usability-pipeline-buggy"); worktree created; `tests/test-cases/usability/TC-USA-001..010.md` (created); this log (Interface field, Turn 2).
+- Evidence produced: none (nothing executed).
 
 ### Human review
 - **Decision:** Pending *(Accepted / Edited / Rejected)*
