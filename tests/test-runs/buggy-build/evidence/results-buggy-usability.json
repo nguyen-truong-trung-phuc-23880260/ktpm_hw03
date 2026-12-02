@@ -1,0 +1,1152 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\playwright.config.ts",
+    "rootDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_usability-pipeline-buggy/tests/test-scripts/usability",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "build": "buggy",
+      "area": "usability",
+      "baseURL": "https://nodejs1.ttbhanh.com",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_usability-pipeline-buggy/tests/test-runs/buggy-build/evidence/playwright-output-buggy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "build": "buggy",
+          "area": "usability",
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_usability-pipeline-buggy/tests/test-scripts/usability",
+        "testIgnore": [],
+        "testMatch": [
+          "/TC-.*\\.spec\\.ts/"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "build": "buggy",
+          "area": "usability",
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability",
+        "snapshotDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "tests/test-runs/buggy-build/evidence/playwright-report-buggy",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "tests/test-runs/buggy-build/evidence/results-buggy.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "TC-USA-001.spec.ts",
+      "file": "TC-USA-001.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-001: Navigation walkthrough and \"where am I\" cues",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-01, NFR-USA-02",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts",
+                    "line": 5,
+                    "column": 1
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4270,
+                  "error": {
+                    "message": "Error: /register: exactly the \"Register\" menu item is highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Register\",\u001b[39m\n\u001b[31m+   \"Home\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: /register: exactly the \"Register\" menu item is highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Register\",\u001b[39m\n\u001b[31m+   \"Home\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts:30:89",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts",
+                      "column": 89,
+                      "line": 30
+                    },
+                    "snippet": " \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(p\u001b[33m.\u001b[39mpath)\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m     \u001b[36mconst\u001b[39m active \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#mainMenu li.active'\u001b[39m)\u001b[33m.\u001b[39mallInnerTexts())\u001b[33m.\u001b[39mmap((t) \u001b[33m=>\u001b[39m t\u001b[33m.\u001b[39mtrim())\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(active\u001b[33m,\u001b[39m \u001b[32m`${p.path}: exactly the \"${p.label}\" menu item is highlighted`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([p\u001b[33m.\u001b[39mlabel])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m   }\n \u001b[90m 32 |\u001b[39m\n \u001b[90m 33 |\u001b[39m   \u001b[36mconst\u001b[39m titles\u001b[33m:\u001b[39m \u001b[33mRecord\u001b[39m\u001b[33m<\u001b[39m\u001b[33mstring\u001b[39m\u001b[33m,\u001b[39m string\u001b[33m>\u001b[39m \u001b[33m=\u001b[39m {}\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts",
+                        "column": 89,
+                        "line": 30
+                      },
+                      "message": "Error: /register: exactly the \"Register\" menu item is highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Register\",\u001b[39m\n\u001b[31m+   \"Home\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  28 |     await page.goto(p.path);\n  29 |     const active = (await page.locator('#mainMenu li.active').allInnerTexts()).map((t) => t.trim());\n> 30 |     expect.soft(active, `${p.path}: exactly the \"${p.label}\" menu item is highlighted`).toEqual([p.label]);\n     |                                                                                         ^\n  31 |   }\n  32 |\n  33 |   const titles: Record<string, string> = {};\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts:30:89"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts",
+                        "column": 89,
+                        "line": 30
+                      },
+                      "message": "Error: /login: exactly the \"Login\" menu item is highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Login\",\u001b[39m\n\u001b[31m+   \"Home\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  28 |     await page.goto(p.path);\n  29 |     const active = (await page.locator('#mainMenu li.active').allInnerTexts()).map((t) => t.trim());\n> 30 |     expect.soft(active, `${p.path}: exactly the \"${p.label}\" menu item is highlighted`).toEqual([p.label]);\n     |                                                                                         ^\n  31 |   }\n  32 |\n  33 |   const titles: Record<string, string> = {};\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts:30:89"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts",
+                        "column": 130,
+                        "line": 40
+                      },
+                      "message": "Error: titles of Register, Login and the 5 articles are distinct (got {\"/register\":\"NodeJS Website\",\"/login\":\"NodeJS Website\",\"/articles/1\":\"NodeJS Website\",\"/articles/2\":\"NodeJS Website\",\"/articles/3\":\"NodeJS Website\",\"/articles/4\":\"NodeJS Website\",\"/articles/5\":\"NodeJS Website\"})\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m7\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n  38 |   }\n  39 |   const values = Object.values(titles);\n> 40 |   expect.soft(new Set(values).size, `titles of Register, Login and the 5 articles are distinct (got ${JSON.stringify(titles)})`).toBe(values.length);\n     |                                                                                                                                  ^\n  41 | });\n  42 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts:40:130"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:03:42.146Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-01, NFR-USA-02",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts",
+                        "line": 5,
+                        "column": 1
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-001-TC-USA-001-Navi-70706-through-and-where-am-I-cues\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-001-TC-USA-001-Navi-70706-through-and-where-am-I-cues\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-001.spec.ts",
+                    "column": 89,
+                    "line": 30
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a80473112b9b51a2f014-448baa2ceb150f635a5b",
+          "file": "TC-USA-001.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-USA-002.spec.ts",
+      "file": "TC-USA-002.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-002: Messages for unavailable features and error pages",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-03, NFR-USA-14",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                    "line": 7,
+                    "column": 1
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1260,
+                  "error": {
+                    "message": "Error: /register: no known typo /comeback/i\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/comeback/i\u001b[39m\nReceived string:      \u001b[31m\"Register\u001b[39m\n\u001b[31mThis page is under construction. Please \u001b[7mcomeback\u001b[27m later!\"\u001b[39m",
+                    "stack": "Error: /register: no known typo /comeback/i\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/comeback/i\u001b[39m\nReceived string:      \u001b[31m\"Register\u001b[39m\n\u001b[31mThis page is under construction. Please \u001b[7mcomeback\u001b[27m later!\"\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:17:81",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                      "column": 81,
+                      "line": 17
+                    },
+                    "snippet": " \u001b[90m 15 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(text\u001b[33m,\u001b[39m \u001b[32m`${path}: explains the feature is unavailable`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[35m/under construction|not available|coming soon/i\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#mainMenu a'\u001b[39m\u001b[33m,\u001b[39m { hasText\u001b[33m:\u001b[39m \u001b[35m/^Home$/\u001b[39m })\u001b[33m,\u001b[39m \u001b[32m`${path}: a way forward (Home in the menu) is visible`\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 17 |\u001b[39m     \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m t \u001b[36mof\u001b[39m \u001b[33mTYPOS\u001b[39m) expect\u001b[33m.\u001b[39msoft(text\u001b[33m,\u001b[39m \u001b[32m`${path}: no known typo ${t}`\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoMatch(t)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 18 |\u001b[39m   }\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m   \u001b[90m// NFR-USA-14: error pages say what happened, use the same wording, no raw server error.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 81,
+                        "line": 17
+                      },
+                      "message": "Error: /register: no known typo /comeback/i\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/comeback/i\u001b[39m\nReceived string:      \u001b[31m\"Register\u001b[39m\n\u001b[31mThis page is under construction. Please \u001b[7mcomeback\u001b[27m later!\"\u001b[39m\n\n  15 |     expect.soft(text, `${path}: explains the feature is unavailable`).toMatch(/under construction|not available|coming soon/i);\n  16 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Home$/ }), `${path}: a way forward (Home in the menu) is visible`).toBeVisible();\n> 17 |     for (const t of TYPOS) expect.soft(text, `${path}: no known typo ${t}`).not.toMatch(t);\n     |                                                                                 ^\n  18 |   }\n  19 |\n  20 |   // NFR-USA-14: error pages say what happened, use the same wording, no raw server error.\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:17:81"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 81,
+                        "line": 17
+                      },
+                      "message": "Error: /login: no known typo /comeback/i\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/comeback/i\u001b[39m\nReceived string:      \u001b[31m\"Login\u001b[39m\n\u001b[31mThis page is under construction. Please \u001b[7mcomeback\u001b[27m later!\"\u001b[39m\n\n  15 |     expect.soft(text, `${path}: explains the feature is unavailable`).toMatch(/under construction|not available|coming soon/i);\n  16 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Home$/ }), `${path}: a way forward (Home in the menu) is visible`).toBeVisible();\n> 17 |     for (const t of TYPOS) expect.soft(text, `${path}: no known typo ${t}`).not.toMatch(t);\n     |                                                                                 ^\n  18 |   }\n  19 |\n  20 |   // NFR-USA-14: error pages say what happened, use the same wording, no raw server error.\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:17:81"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 77,
+                        "line": 26
+                      },
+                      "message": "Error: /articles/0: says that the page/article was not found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/not found/i\u001b[39m\nReceived string:  \u001b[31m\"Internal Server Error!\"\u001b[39m\n\n  24 |     const alert = ((await page.locator('.alert').first().innerText().catch(() => '')) || '').trim();\n  25 |     messages[path] = alert;\n> 26 |     expect.soft(alert, `${path}: says that the page/article was not found`).toMatch(/not found/i);\n     |                                                                             ^\n  27 |     expect.soft(alert, `${path}: is not a raw \"Internal Server Error\"`).not.toMatch(/internal server error/i);\n  28 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Home$/ }), `${path}: user can continue (menu)`).toBeVisible();\n  29 |   }\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:26:77"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 77,
+                        "line": 27
+                      },
+                      "message": "Error: /articles/0: is not a raw \"Internal Server Error\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/internal server error/i\u001b[39m\nReceived string:      \u001b[31m\"\u001b[7mInternal Server Error\u001b[27m!\"\u001b[39m\n\n  25 |     messages[path] = alert;\n  26 |     expect.soft(alert, `${path}: says that the page/article was not found`).toMatch(/not found/i);\n> 27 |     expect.soft(alert, `${path}: is not a raw \"Internal Server Error\"`).not.toMatch(/internal server error/i);\n     |                                                                             ^\n  28 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Home$/ }), `${path}: user can continue (menu)`).toBeVisible();\n  29 |   }\n  30 |   const distinct = new Set(Object.values(messages).map((m) => m.trim()));\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:27:77"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 77,
+                        "line": 26
+                      },
+                      "message": "Error: /articles/6: says that the page/article was not found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/not found/i\u001b[39m\nReceived string:  \u001b[31m\"Internal Server Error!\"\u001b[39m\n\n  24 |     const alert = ((await page.locator('.alert').first().innerText().catch(() => '')) || '').trim();\n  25 |     messages[path] = alert;\n> 26 |     expect.soft(alert, `${path}: says that the page/article was not found`).toMatch(/not found/i);\n     |                                                                             ^\n  27 |     expect.soft(alert, `${path}: is not a raw \"Internal Server Error\"`).not.toMatch(/internal server error/i);\n  28 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Home$/ }), `${path}: user can continue (menu)`).toBeVisible();\n  29 |   }\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:26:77"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 77,
+                        "line": 27
+                      },
+                      "message": "Error: /articles/6: is not a raw \"Internal Server Error\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/internal server error/i\u001b[39m\nReceived string:      \u001b[31m\"\u001b[7mInternal Server Error\u001b[27m!\"\u001b[39m\n\n  25 |     messages[path] = alert;\n  26 |     expect.soft(alert, `${path}: says that the page/article was not found`).toMatch(/not found/i);\n> 27 |     expect.soft(alert, `${path}: is not a raw \"Internal Server Error\"`).not.toMatch(/internal server error/i);\n     |                                                                             ^\n  28 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Home$/ }), `${path}: user can continue (menu)`).toBeVisible();\n  29 |   }\n  30 |   const distinct = new Set(Object.values(messages).map((m) => m.trim()));\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:27:77"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 77,
+                        "line": 26
+                      },
+                      "message": "Error: /articles/abc: says that the page/article was not found\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/not found/i\u001b[39m\nReceived string:  \u001b[31m\"Internal Server Error!\"\u001b[39m\n\n  24 |     const alert = ((await page.locator('.alert').first().innerText().catch(() => '')) || '').trim();\n  25 |     messages[path] = alert;\n> 26 |     expect.soft(alert, `${path}: says that the page/article was not found`).toMatch(/not found/i);\n     |                                                                             ^\n  27 |     expect.soft(alert, `${path}: is not a raw \"Internal Server Error\"`).not.toMatch(/internal server error/i);\n  28 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Home$/ }), `${path}: user can continue (menu)`).toBeVisible();\n  29 |   }\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:26:77"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 77,
+                        "line": 27
+                      },
+                      "message": "Error: /articles/abc: is not a raw \"Internal Server Error\"\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/internal server error/i\u001b[39m\nReceived string:      \u001b[31m\"\u001b[7mInternal Server Error\u001b[27m!\"\u001b[39m\n\n  25 |     messages[path] = alert;\n  26 |     expect.soft(alert, `${path}: says that the page/article was not found`).toMatch(/not found/i);\n> 27 |     expect.soft(alert, `${path}: is not a raw \"Internal Server Error\"`).not.toMatch(/internal server error/i);\n     |                                                                             ^\n  28 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Home$/ }), `${path}: user can continue (menu)`).toBeVisible();\n  29 |   }\n  30 |   const distinct = new Set(Object.values(messages).map((m) => m.trim()));\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:27:77"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "column": 105,
+                        "line": 31
+                      },
+                      "message": "Error: all not-found messages use one wording, got {\"/articles/0\":\"Internal Server Error!\",\"/articles/6\":\"Internal Server Error!\",\"/articles/abc\":\"Internal Server Error!\",\"/nonexistent\":\"Request not Found!\"}\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\n\n  29 |   }\n  30 |   const distinct = new Set(Object.values(messages).map((m) => m.trim()));\n> 31 |   expect.soft(distinct.size, `all not-found messages use one wording, got ${JSON.stringify(messages)}`).toBe(1);\n     |                                                                                                         ^\n  32 | });\n  33 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts:31:105"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:03:47.170Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-03, NFR-USA-14",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                        "line": 7,
+                        "column": 1
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-002-TC-USA-002-Mess-5dad9-le-features-and-error-pages\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-002-TC-USA-002-Mess-5dad9-le-features-and-error-pages\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-002.spec.ts",
+                    "column": 81,
+                    "line": 17
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "706f60e9f6bce7bde747-d6befda347d3b3d8287b",
+          "file": "TC-USA-002.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-USA-003.spec.ts",
+      "file": "TC-USA-003.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-003: Feedback after posting a comment",
+          "ok": true,
+          "tags": [
+            "write"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-04",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-003.spec.ts",
+                    "line": 7,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "comment on page 1 of article 2: true"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1589,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:03:48.993Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-04",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-003.spec.ts",
+                        "line": 7,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "comment on page 1 of article 2: true"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2867d1c1272c38701213-e1a086539b71cf4572e1",
+          "file": "TC-USA-003.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-USA-004.spec.ts",
+      "file": "TC-USA-004.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-004: Delete comment is confirmed and cancellable",
+          "ok": false,
+          "tags": [
+            "write"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-06",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-004.spec.ts",
+                    "line": 7,
+                    "column": 1
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2583,
+                  "error": {
+                    "message": "Error: after Cancel the comment is still there\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: after Cancel the comment is still there\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-004.spec.ts:36:96",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-004.spec.ts",
+                      "column": 96,
+                      "line": 36
+                    },
+                    "snippet": " \u001b[90m 34 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForLoadState(\u001b[32m'load'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(dialogText\u001b[33m,\u001b[39m \u001b[32m'a confirmation dialog is shown before deleting'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m commentListed(page\u001b[33m,\u001b[39m \u001b[35m2\u001b[39m\u001b[33m,\u001b[39m \u001b[33mTEXT\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'after Cancel the comment is still there'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m\n \u001b[90m 38 |\u001b[39m     \u001b[90m// OK path: Confirm removes the comment.\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(url)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-004.spec.ts",
+                        "column": 96,
+                        "line": 36
+                      },
+                      "message": "Error: after Cancel the comment is still there\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  34 |     await page.waitForLoadState('load');\n  35 |     expect.soft(dialogText, 'a confirmation dialog is shown before deleting').not.toBe('');\n> 36 |     expect.soft(await commentListed(page, 2, TEXT), 'after Cancel the comment is still there').toBe(true);\n     |                                                                                                ^\n  37 |\n  38 |     // OK path: Confirm removes the comment.\n  39 |     await page.goto(url);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-004.spec.ts:36:96"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:03:50.665Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-06",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-004.spec.ts",
+                        "line": 7,
+                        "column": 1
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-004-TC-USA-004-Dele-b2490-s-confirmed-and-cancellable\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-004-TC-USA-004-Dele-b2490-s-confirmed-and-cancellable\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-004.spec.ts",
+                    "column": 96,
+                    "line": 36
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "5639a613f6868041ba65-703c5bc125fa54c8fe06",
+          "file": "TC-USA-004.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-USA-005.spec.ts",
+      "file": "TC-USA-005.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-005: Accessible names, labels and alt text",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-07, NFR-USA-08, NFR-USA-09",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                    "line": 4,
+                    "column": 1
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1238,
+                  "error": {
+                    "message": "Error: delete buttons without an accessible name (of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3\u001b[39m",
+                    "stack": "Error: delete buttons without an accessible name (of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts:18:135",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                      "column": 135,
+                      "line": 18
+                    },
+                    "snippet": " \u001b[90m 16 |\u001b[39m   )\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   expect(deleteButtons\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m'precondition: article 1 has at least one comment with a delete button'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(deleteButtons\u001b[33m.\u001b[39mfilter((n) \u001b[33m=>\u001b[39m n \u001b[33m===\u001b[39m \u001b[32m''\u001b[39m)\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`delete buttons without an accessible name (of ${deleteButtons.length})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m\n \u001b[90m 20 |\u001b[39m   \u001b[36mconst\u001b[39m labelState \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m {\n \u001b[90m 21 |\u001b[39m     \u001b[36mconst\u001b[39m input \u001b[33m=\u001b[39m document\u001b[33m.\u001b[39mquerySelector(\u001b[32m'input[name=\"comment\"]'\u001b[39m) \u001b[36mas\u001b[39m \u001b[33mHTMLInputElement\u001b[39m \u001b[33m|\u001b[39m \u001b[36mnull\u001b[39m\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                        "column": 135,
+                        "line": 18
+                      },
+                      "message": "Error: delete buttons without an accessible name (of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m3\u001b[39m\n\n  16 |   );\n  17 |   expect(deleteButtons.length, 'precondition: article 1 has at least one comment with a delete button').toBeGreaterThan(0);\n> 18 |   expect.soft(deleteButtons.filter((n) => n === '').length, `delete buttons without an accessible name (of ${deleteButtons.length})`).toBe(0);\n     |                                                                                                                                       ^\n  19 |\n  20 |   const labelState = await page.evaluate(() => {\n  21 |     const input = document.querySelector('input[name=\"comment\"]') as HTMLInputElement | null;\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts:18:135"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                        "column": 184,
+                        "line": 32
+                      },
+                      "message": "Error: comment input has an associated label (label for=\"comment\", input id=\"\")\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  30 |   });\n  31 |   expect(labelState.hasInput, 'comment input exists').toBe(true);\n> 32 |   expect.soft(labelState.controlIsInput || labelState.ariaLabel !== '', `comment input has an associated label (label for=\"${labelState.forAttr}\", input id=\"${labelState.inputId}\")`).toBe(true);\n     |                                                                                                                                                                                        ^\n  33 |\n  34 |   // NFR-USA-09 on Home and an article.\n  35 |   for (const path of ['/', '/articles/1']) {\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts:32:184"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                        "column": 68,
+                        "line": 39
+                      },
+                      "message": "Error: /: images without an alt attribute\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 7\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"/images/design.jpg\",\u001b[39m\n\u001b[31m+   \"/images/mobile.png\",\u001b[39m\n\u001b[31m+   \"/images/usability.jpg\",\u001b[39m\n\u001b[31m+   \"/images/misson.jpeg\",\u001b[39m\n\u001b[31m+   \"/images/customer.jpg\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  37 |     const imgs = await page.locator('img').evaluateAll((els) => els.map((e) => ({ src: e.getAttribute('src'), alt: e.getAttribute('alt') })));\n  38 |     const noAlt = imgs.filter((i) => i.alt === null).map((i) => i.src);\n> 39 |     expect.soft(noAlt, `${path}: images without an alt attribute`).toEqual([]);\n     |                                                                    ^\n  40 |     const links = await page.locator('a').evaluateAll((els) =>\n  41 |       els.map((a) => {\n  42 |         const t = (a.textContent || '').trim() || a.getAttribute('aria-label') || a.querySelector('img[alt]:not([alt=\"\"])')?.getAttribute('alt') || '';\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts:39:68"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                        "column": 117,
+                        "line": 46
+                      },
+                      "message": "Error: /: links without an accessible name\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 7\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"/articles/1\",\u001b[39m\n\u001b[31m+   \"/articles/2\",\u001b[39m\n\u001b[31m+   \"/articles/3\",\u001b[39m\n\u001b[31m+   \"/articles/4\",\u001b[39m\n\u001b[31m+   \"/articles/5\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  44 |       }),\n  45 |     );\n> 46 |     expect.soft(links.filter((l) => l.name === '').map((l) => l.href), `${path}: links without an accessible name`).toEqual([]);\n     |                                                                                                                     ^\n  47 |   }\n  48 | });\n  49 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts:46:117"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                        "column": 68,
+                        "line": 39
+                      },
+                      "message": "Error: /articles/1: images without an alt attribute\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"/images/design.jpg\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  37 |     const imgs = await page.locator('img').evaluateAll((els) => els.map((e) => ({ src: e.getAttribute('src'), alt: e.getAttribute('alt') })));\n  38 |     const noAlt = imgs.filter((i) => i.alt === null).map((i) => i.src);\n> 39 |     expect.soft(noAlt, `${path}: images without an alt attribute`).toEqual([]);\n     |                                                                    ^\n  40 |     const links = await page.locator('a').evaluateAll((els) =>\n  41 |       els.map((a) => {\n  42 |         const t = (a.textContent || '').trim() || a.getAttribute('aria-label') || a.querySelector('img[alt]:not([alt=\"\"])')?.getAttribute('alt') || '';\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts:39:68"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:03:53.831Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-07, NFR-USA-08, NFR-USA-09",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                        "line": 4,
+                        "column": 1
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-005-TC-USA-005-Accessible-names-labels-and-alt-text\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-005-TC-USA-005-Accessible-names-labels-and-alt-text\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-005.spec.ts",
+                    "column": 135,
+                    "line": 18
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e4ba23b0cd369747969f-1ad471f740f184c6b6c9",
+          "file": "TC-USA-005.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-USA-006.spec.ts",
+      "file": "TC-USA-006.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-006: Keyboard operation, focus visibility and order",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-11",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts",
+                    "line": 7,
+                    "column": 1
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 8217,
+                  "error": {
+                    "message": "Error: menu opens with Enter and Register link becomes visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#mainMenu a').filter({ hasText: /^Register/ })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - menu opens with Enter and Register link becomes visible locator('#mainMenu a').filter({ hasText: /^Register/ }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#mainMenu a').filter({ hasText: /^Register/ })\u001b[22m\n",
+                    "stack": "Error: menu opens with Enter and Register link becomes visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#mainMenu a').filter({ hasText: /^Register/ })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - menu opens with Enter and Register link becomes visible locator('#mainMenu a').filter({ hasText: /^Register/ }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#mainMenu a').filter({ hasText: /^Register/ })\u001b[22m\n\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts:60:137",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts",
+                      "column": 137,
+                      "line": 60
+                    },
+                    "snippet": " \u001b[90m 58 |\u001b[39m   \u001b[36mif\u001b[39m (focusedToggle) {\n \u001b[90m 59 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Enter'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 60 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#mainMenu a'\u001b[39m\u001b[33m,\u001b[39m { hasText\u001b[33m:\u001b[39m \u001b[35m/^Register/\u001b[39m })\u001b[33m,\u001b[39m \u001b[32m'menu opens with Enter and Register link becomes visible'\u001b[39m)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 61 |\u001b[39m   }\n \u001b[90m 62 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 63 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts",
+                        "column": 137,
+                        "line": 60
+                      },
+                      "message": "Error: menu opens with Enter and Register link becomes visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#mainMenu a').filter({ hasText: /^Register/ })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - menu opens with Enter and Register link becomes visible locator('#mainMenu a').filter({ hasText: /^Register/ }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for locator('#mainMenu a').filter({ hasText: /^Register/ })\u001b[22m\n\n\n  58 |   if (focusedToggle) {\n  59 |     await page.keyboard.press('Enter');\n> 60 |     await expect.soft(page.locator('#mainMenu a', { hasText: /^Register/ }), 'menu opens with Enter and Register link becomes visible').toBeVisible();\n     |                                                                                                                                         ^\n  61 |   }\n  62 | });\n  63 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts:60:137"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:03:55.620Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-11",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts",
+                        "line": 7,
+                        "column": 1
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-006-TC-USA-006-Keyb-3babb--focus-visibility-and-order\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-006-TC-USA-006-Keyb-3babb--focus-visibility-and-order\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts",
+                    "column": 137,
+                    "line": 60
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "e6f83de5acd735ef7db9-eba8044038e0eafa1174",
+          "file": "TC-USA-006.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-USA-007.spec.ts",
+      "file": "TC-USA-007.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-007: Heading structure",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-12",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                    "line": 4,
+                    "column": 1
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1321,
+                  "error": {
+                    "message": "Error: /: exactly one h1 (outline: h2 Design Research | h2 Web & Mobile | h2 Usability | h2 Our Mission | h2 Customer Support)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m",
+                    "stack": "Error: /: exactly one h1 (outline: h2 Design Research | h2 Web & Mobile | h2 Usability | h2 Our Mission | h2 Customer Support)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts:15:78",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                      "column": 78,
+                      "line": 15
+                    },
+                    "snippet": " \u001b[90m 13 |\u001b[39m     \u001b[36mconst\u001b[39m outline \u001b[33m=\u001b[39m heads\u001b[33m.\u001b[39mmap((h) \u001b[33m=>\u001b[39m \u001b[32m`h${h.level} ${h.text.slice(0, 25)}`\u001b[39m)\u001b[33m.\u001b[39mjoin(\u001b[32m' | '\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m h1s \u001b[33m=\u001b[39m heads\u001b[33m.\u001b[39mfilter((h) \u001b[33m=>\u001b[39m h\u001b[33m.\u001b[39mlevel \u001b[33m===\u001b[39m \u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(h1s\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${path}: exactly one h1 (outline: ${outline})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mif\u001b[39m (h1s\u001b[33m.\u001b[39mlength) expect\u001b[33m.\u001b[39msoft(h1s[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mtext\u001b[33m,\u001b[39m \u001b[32m`${path}: h1 is descriptive (not empty)`\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m     \u001b[36mlet\u001b[39m prev \u001b[33m=\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m     \u001b[36mconst\u001b[39m skips\u001b[33m:\u001b[39m string[] \u001b[33m=\u001b[39m []\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                        "column": 78,
+                        "line": 15
+                      },
+                      "message": "Error: /: exactly one h1 (outline: h2 Design Research | h2 Web & Mobile | h2 Usability | h2 Our Mission | h2 Customer Support)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n\n  13 |     const outline = heads.map((h) => `h${h.level} ${h.text.slice(0, 25)}`).join(' | ');\n  14 |     const h1s = heads.filter((h) => h.level === 1);\n> 15 |     expect.soft(h1s.length, `${path}: exactly one h1 (outline: ${outline})`).toBe(1);\n     |                                                                              ^\n  16 |     if (h1s.length) expect.soft(h1s[0].text, `${path}: h1 is descriptive (not empty)`).not.toBe('');\n  17 |     let prev = 0;\n  18 |     const skips: string[] = [];\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts:15:78"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                        "column": 85,
+                        "line": 23
+                      },
+                      "message": "Error: /: heading levels do not skip (outline: h2 Design Research | h2 Web & Mobile | h2 Usability | h2 Our Mission | h2 Customer Support)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"h0->h2 at \\\"Design Research\\\"\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  21 |       prev = h.level;\n  22 |     }\n> 23 |     expect.soft(skips, `${path}: heading levels do not skip (outline: ${outline})`).toEqual([]);\n     |                                                                                     ^\n  24 |   }\n  25 | });\n  26 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts:23:85"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                        "column": 78,
+                        "line": 15
+                      },
+                      "message": "Error: /articles/1: exactly one h1 (outline: h2 Design Research | h3 Comments)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n\n  13 |     const outline = heads.map((h) => `h${h.level} ${h.text.slice(0, 25)}`).join(' | ');\n  14 |     const h1s = heads.filter((h) => h.level === 1);\n> 15 |     expect.soft(h1s.length, `${path}: exactly one h1 (outline: ${outline})`).toBe(1);\n     |                                                                              ^\n  16 |     if (h1s.length) expect.soft(h1s[0].text, `${path}: h1 is descriptive (not empty)`).not.toBe('');\n  17 |     let prev = 0;\n  18 |     const skips: string[] = [];\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts:15:78"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                        "column": 85,
+                        "line": 23
+                      },
+                      "message": "Error: /articles/1: heading levels do not skip (outline: h2 Design Research | h3 Comments)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"h0->h2 at \\\"Design Research\\\"\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  21 |       prev = h.level;\n  22 |     }\n> 23 |     expect.soft(skips, `${path}: heading levels do not skip (outline: ${outline})`).toEqual([]);\n     |                                                                                     ^\n  24 |   }\n  25 | });\n  26 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts:23:85"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                        "column": 78,
+                        "line": 15
+                      },
+                      "message": "Error: /articles/3: exactly one h1 (outline: h2 Usability | h3 Comments)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n\n  13 |     const outline = heads.map((h) => `h${h.level} ${h.text.slice(0, 25)}`).join(' | ');\n  14 |     const h1s = heads.filter((h) => h.level === 1);\n> 15 |     expect.soft(h1s.length, `${path}: exactly one h1 (outline: ${outline})`).toBe(1);\n     |                                                                              ^\n  16 |     if (h1s.length) expect.soft(h1s[0].text, `${path}: h1 is descriptive (not empty)`).not.toBe('');\n  17 |     let prev = 0;\n  18 |     const skips: string[] = [];\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts:15:78"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                        "column": 85,
+                        "line": 23
+                      },
+                      "message": "Error: /articles/3: heading levels do not skip (outline: h2 Usability | h3 Comments)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"h0->h2 at \\\"Usability\\\"\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  21 |       prev = h.level;\n  22 |     }\n> 23 |     expect.soft(skips, `${path}: heading levels do not skip (outline: ${outline})`).toEqual([]);\n     |                                                                                     ^\n  24 |   }\n  25 | });\n  26 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts:23:85"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:04:04.447Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-12",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                        "line": 4,
+                        "column": 1
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-007-TC-USA-007-Heading-structure\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-007-TC-USA-007-Heading-structure\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-007.spec.ts",
+                    "column": 78,
+                    "line": 15
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d65c0ad018292663e465-cee3d6ef4e5fd6632c31",
+          "file": "TC-USA-007.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-USA-008.spec.ts",
+      "file": "TC-USA-008.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-008: Comment pager is understandable and consistent",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-13",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                    "line": 21,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "article 1 has 19 non-empty comment pages (walk capped at 30)"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 18224,
+                  "error": {
+                    "message": "Error: page 1: the current page is marked\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m",
+                    "stack": "Error: page 1: the current page is marked\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:32:71",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                      "column": 71,
+                      "line": 32
+                    },
+                    "snippet": " \u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m openArticle(page\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m n)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m     \u001b[36mconst\u001b[39m { links\u001b[33m,\u001b[39m activeLabel } \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m pager(page)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(activeLabel\u001b[33m,\u001b[39m \u001b[32m`page ${n}: the current page is marked`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(n))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m l \u001b[36mof\u001b[39m links\u001b[33m.\u001b[39mfilter((x) \u001b[33m=>\u001b[39m \u001b[35m/^\\d+$/\u001b[39m\u001b[33m.\u001b[39mtest(x\u001b[33m.\u001b[39mlabel))) {\n \u001b[90m 34 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(num(l\u001b[33m.\u001b[39mhref)\u001b[33m,\u001b[39m \u001b[32m`page ${n}: number link \"${l.label}\" goes to that page`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mNumber\u001b[39m(l\u001b[33m.\u001b[39mlabel))\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 71,
+                        "line": 32
+                      },
+                      "message": "Error: page 1: the current page is marked\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n  30 |     await openArticle(page, 1, n);\n  31 |     const { links, activeLabel } = await pager(page);\n> 32 |     expect.soft(activeLabel, `page ${n}: the current page is marked`).toBe(String(n));\n     |                                                                       ^\n  33 |     for (const l of links.filter((x) => /^\\d+$/.test(x.label))) {\n  34 |       expect.soft(num(l.href), `page ${n}: number link \"${l.label}\" goes to that page`).toBe(Number(l.label));\n  35 |     }\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:32:71"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 69,
+                        "line": 38
+                      },
+                      "message": "Error: page 1: Prev is disabled\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"disabled\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\n\n  36 |     const prev = links.find((l) => l.label === 'Prev');\n  37 |     const next = links.find((l) => l.label === 'Next');\n> 38 |     if (n === 1) expect.soft(prev?.cls, 'page 1: Prev is disabled').toContain('disabled');\n     |                                                                     ^\n  39 |     else expect.soft(num(prev?.href ?? ''), `page ${n}: Prev goes to ${n - 1}`).toBe(n - 1);\n  40 |     if (n === last) expect.soft(next?.cls, `last page ${n}: Next is disabled`).toContain('disabled');\n  41 |     else expect.soft(num(next?.href ?? ''), `page ${n}: Next goes to ${n + 1}`).toBe(n + 1);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:38:69"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 81,
+                        "line": 41
+                      },
+                      "message": "Error: page 1: Next goes to 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m11\u001b[39m\n\n  39 |     else expect.soft(num(prev?.href ?? ''), `page ${n}: Prev goes to ${n - 1}`).toBe(n - 1);\n  40 |     if (n === last) expect.soft(next?.cls, `last page ${n}: Next is disabled`).toContain('disabled');\n> 41 |     else expect.soft(num(next?.href ?? ''), `page ${n}: Next goes to ${n + 1}`).toBe(n + 1);\n     |                                                                                 ^\n  42 |   }\n  43 |\n  44 |   // Click-through: Next from page 1 lands on page 2, Prev goes back.\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:41:81"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 71,
+                        "line": 32
+                      },
+                      "message": "Error: page 2: the current page is marked\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"2\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n  30 |     await openArticle(page, 1, n);\n  31 |     const { links, activeLabel } = await pager(page);\n> 32 |     expect.soft(activeLabel, `page ${n}: the current page is marked`).toBe(String(n));\n     |                                                                       ^\n  33 |     for (const l of links.filter((x) => /^\\d+$/.test(x.label))) {\n  34 |       expect.soft(num(l.href), `page ${n}: number link \"${l.label}\" goes to that page`).toBe(Number(l.label));\n  35 |     }\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:32:71"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 81,
+                        "line": 41
+                      },
+                      "message": "Error: page 2: Next goes to 3\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m21\u001b[39m\n\n  39 |     else expect.soft(num(prev?.href ?? ''), `page ${n}: Prev goes to ${n - 1}`).toBe(n - 1);\n  40 |     if (n === last) expect.soft(next?.cls, `last page ${n}: Next is disabled`).toContain('disabled');\n> 41 |     else expect.soft(num(next?.href ?? ''), `page ${n}: Next goes to ${n + 1}`).toBe(n + 1);\n     |                                                                                 ^\n  42 |   }\n  43 |\n  44 |   // Click-through: Next from page 1 lands on page 2, Prev goes back.\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:41:81"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 71,
+                        "line": 32
+                      },
+                      "message": "Error: page 19: the current page is marked\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"19\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n  30 |     await openArticle(page, 1, n);\n  31 |     const { links, activeLabel } = await pager(page);\n> 32 |     expect.soft(activeLabel, `page ${n}: the current page is marked`).toBe(String(n));\n     |                                                                       ^\n  33 |     for (const l of links.filter((x) => /^\\d+$/.test(x.label))) {\n  34 |       expect.soft(num(l.href), `page ${n}: number link \"${l.label}\" goes to that page`).toBe(Number(l.label));\n  35 |     }\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:32:71"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 80,
+                        "line": 40
+                      },
+                      "message": "Error: last page 19: Next is disabled\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"disabled\"\u001b[39m\nReceived string:    \u001b[31m\"\"\u001b[39m\n\n  38 |     if (n === 1) expect.soft(prev?.cls, 'page 1: Prev is disabled').toContain('disabled');\n  39 |     else expect.soft(num(prev?.href ?? ''), `page ${n}: Prev goes to ${n - 1}`).toBe(n - 1);\n> 40 |     if (n === last) expect.soft(next?.cls, `last page ${n}: Next is disabled`).toContain('disabled');\n     |                                                                                ^\n  41 |     else expect.soft(num(next?.href ?? ''), `page ${n}: Next goes to ${n + 1}`).toBe(n + 1);\n  42 |   }\n  43 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:40:80"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 67,
+                        "line": 47
+                      },
+                      "message": "Error: clicking Next on page 1 shows page 2\n\n\u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/page=2$/\u001b[39m\nReceived string:  \u001b[31m\"https://nodejs1.ttbhanh.com/articles/1?page=11\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - clicking Next on page 1 shows page 2 with timeout 7000ms\u001b[22m\n\u001b[2m    17 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://nodejs1.ttbhanh.com/articles/1?page=11\"\u001b[22m\n\n\n  45 |   await openArticle(page, 1, 1);\n  46 |   await page.locator('ul.pagination a', { hasText: /^Next$/ }).click();\n> 47 |   await expect.soft(page, 'clicking Next on page 1 shows page 2').toHaveURL(/page=2$/);\n     |                                                                   ^\n  48 |   await page.locator('ul.pagination a', { hasText: /^Prev$/ }).click();\n  49 |   await expect.soft(page, 'clicking Prev on page 2 shows page 1').toHaveURL(/page=1$/);\n  50 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:47:67"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 67,
+                        "line": 49
+                      },
+                      "message": "Error: clicking Prev on page 2 shows page 1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/page=1$/\u001b[39m\nReceived string:  \u001b[31m\"https://nodejs1.ttbhanh.com/articles/1?page=10\"\u001b[39m\nTimeout: 7000ms\n\nCall log:\n\u001b[2m  - clicking Prev on page 2 shows page 1 with timeout 7000ms\u001b[22m\n\u001b[2m    18 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://nodejs1.ttbhanh.com/articles/1?page=10\"\u001b[22m\n\n\n  47 |   await expect.soft(page, 'clicking Next on page 1 shows page 2').toHaveURL(/page=2$/);\n  48 |   await page.locator('ul.pagination a', { hasText: /^Prev$/ }).click();\n> 49 |   await expect.soft(page, 'clicking Prev on page 2 shows page 1').toHaveURL(/page=1$/);\n     |                                                                   ^\n  50 |\n  51 |   // Pages that do not exist or are invalid: explained, or a sensible fallback.\n  52 |   for (const v of ['999', '0', 'abc']) {\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:49:67"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 154,
+                        "line": 57
+                      },
+                      "message": "Error: ?page=999: shows comments (fallback) or explains why there are none (comments: 0)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  55 |     const explained = (await page.locator('.alert').count()) > 0 || /no (more )?comments|does not exist|not found|no results/i.test(body);\n  56 |     expect.soft(res.status(), `?page=${v}: not a server error`).toBeLessThan(500);\n> 57 |     expect.soft(comments.length > 0 || explained, `?page=${v}: shows comments (fallback) or explains why there are none (comments: ${comments.length})`).toBe(true);\n     |                                                                                                                                                          ^\n  58 |     const { links } = await pager(page);\n  59 |     const next = links.find((l) => l.label === 'Next');\n  60 |     if (next) expect.soft(num(next.href), `?page=${v}: Next target is a plain number (got \"${next.href}\")`).not.toBeNaN();\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:57:154"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 82,
+                        "line": 62
+                      },
+                      "message": "Error: ?page=999: Next target is 1000\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1000\u001b[39m\nReceived: \u001b[31m9991\u001b[39m\n\n  60 |     if (next) expect.soft(num(next.href), `?page=${v}: Next target is a plain number (got \"${next.href}\")`).not.toBeNaN();\n  61 |     if (next && /^\\d+$/.test(v) && v !== '0') {\n> 62 |       expect.soft(num(next.href), `?page=${v}: Next target is ${Number(v) + 1}`).toBe(Number(v) + 1);\n     |                                                                                  ^\n  63 |     }\n  64 |   }\n  65 | });\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:62:82"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 154,
+                        "line": 57
+                      },
+                      "message": "Error: ?page=0: shows comments (fallback) or explains why there are none (comments: 0)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  55 |     const explained = (await page.locator('.alert').count()) > 0 || /no (more )?comments|does not exist|not found|no results/i.test(body);\n  56 |     expect.soft(res.status(), `?page=${v}: not a server error`).toBeLessThan(500);\n> 57 |     expect.soft(comments.length > 0 || explained, `?page=${v}: shows comments (fallback) or explains why there are none (comments: ${comments.length})`).toBe(true);\n     |                                                                                                                                                          ^\n  58 |     const { links } = await pager(page);\n  59 |     const next = links.find((l) => l.label === 'Next');\n  60 |     if (next) expect.soft(num(next.href), `?page=${v}: Next target is a plain number (got \"${next.href}\")`).not.toBeNaN();\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:57:154"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 154,
+                        "line": 57
+                      },
+                      "message": "Error: ?page=abc: shows comments (fallback) or explains why there are none (comments: 0)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  55 |     const explained = (await page.locator('.alert').count()) > 0 || /no (more )?comments|does not exist|not found|no results/i.test(body);\n  56 |     expect.soft(res.status(), `?page=${v}: not a server error`).toBeLessThan(500);\n> 57 |     expect.soft(comments.length > 0 || explained, `?page=${v}: shows comments (fallback) or explains why there are none (comments: ${comments.length})`).toBe(true);\n     |                                                                                                                                                          ^\n  58 |     const { links } = await pager(page);\n  59 |     const next = links.find((l) => l.label === 'Next');\n  60 |     if (next) expect.soft(num(next.href), `?page=${v}: Next target is a plain number (got \"${next.href}\")`).not.toBeNaN();\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:57:154"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "column": 113,
+                        "line": 60
+                      },
+                      "message": "Error: ?page=abc: Next target is a plain number (got \"?page=abc1\")\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBeNaN\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mNaN\u001b[39m\n\n  58 |     const { links } = await pager(page);\n  59 |     const next = links.find((l) => l.label === 'Next');\n> 60 |     if (next) expect.soft(num(next.href), `?page=${v}: Next target is a plain number (got \"${next.href}\")`).not.toBeNaN();\n     |                                                                                                                 ^\n  61 |     if (next && /^\\d+$/.test(v) && v !== '0') {\n  62 |       expect.soft(num(next.href), `?page=${v}: Next target is ${Number(v) + 1}`).toBe(Number(v) + 1);\n  63 |     }\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts:60:113"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:04:06.312Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-13",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                        "line": 21,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "article 1 has 19 non-empty comment pages (walk capped at 30)"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-008-TC-USA-008-Comm-affe0-derstandable-and-consistent\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-USA-008-TC-USA-008-Comm-affe0-derstandable-and-consistent\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-008.spec.ts",
+                    "column": 71,
+                    "line": 32
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "4d2839906c0c7ed7b22a-2174023cfbece3959fed",
+          "file": "TC-USA-008.spec.ts",
+          "line": 21,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T15:03:41.715Z",
+    "duration": 43323.404,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}

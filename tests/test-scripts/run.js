@@ -2,14 +2,15 @@
 /**
  * Runner: choose the build to test against.
  *
- *   node tests/test-scripts/run.js --build=buggy|fixed|both [--allow-writes] [-- <extra playwright args>]
+ *   node tests/test-scripts/run.js --build=buggy|fixed|both [--area=functional|gui|usability|security|performance] [--allow-writes] [-- <extra playwright args>]
+ *   (--area defaults to functional)
  *
  * Examples
  *   node tests/test-scripts/run.js --build=fixed
  *   node tests/test-scripts/run.js --build=buggy --allow-writes
  *   node tests/test-scripts/run.js --build=fixed -- -g "TC-NAV"
  *
- * --allow-writes enables the tests that POST/DELETE comments on the shared SUT (TC-COMMENT-001..005).
+ * --allow-writes enables the tests that POST/DELETE comments on the shared SUT (functional TC-COMMENT-001..005, usability TC-USA-003 and TC-USA-004).
  * Without it they are reported as skipped (Rule R-02: writes need the student's explicit go-ahead).
  */
 const { spawnSync } = require('child_process');

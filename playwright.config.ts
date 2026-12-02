@@ -20,12 +20,20 @@ if (!BUILDS[build]) {
   );
 }
 
+// Test area (folder under tests/test-scripts/). Set by run.js --area=<area>; default keeps the original functional behaviour.
+const AREAS = ['functional', 'gui', 'usability', 'security', 'performance'];
+const area = (process.env.AREA ?? 'functional').toLowerCase();
+if (!AREAS.includes(area)) {
+  throw new Error(`AREA must be one of ${AREAS.join(', ')} (got "${process.env.AREA ?? ''}").`);
+}
+
 // Evidence of a run goes to tests/test-runs/<build>-build/evidence/ (buggy-build | fixed-build).
 const evidenceDir = `tests/test-runs/${build}-build/evidence`;
+// Report/results files of non-functional areas get an area suffix so they never overwrite the functional run's files.
+const suffix = area === 'functional' ? '' : `-${area}`;
 
 export default defineConfig({
-  // AREA (set by run.js --area=) picks the spec folder under tests/test-scripts; default functional.
-  testDir: `./tests/test-scripts/${process.env.AREA || 'functional'}`,
+  testDir: `./tests/test-scripts/${area}`,
   testMatch: /TC-.*\.spec\.ts/,
   // Low volume on a shared server (CLAUDE.md §9): one worker, no retries (a retry would hide a real failure).
   workers: 1,
@@ -36,8 +44,8 @@ export default defineConfig({
   outputDir: `${evidenceDir}/playwright-output-${build}`,
   reporter: [
     ['list'],
-    ['html', { outputFolder: `${evidenceDir}/playwright-report-${build}`, open: 'never' }],
-    ['json', { outputFile: `${evidenceDir}/results-${build}.json` }],
+    ['html', { outputFolder: `${evidenceDir}/playwright-report-${build}${suffix}`, open: 'never' }],
+    ['json', { outputFile: `${evidenceDir}/results-${build}${suffix}.json` }],
   ],
   use: {
     baseURL: BUILDS[build],
@@ -46,5 +54,5 @@ export default defineConfig({
     // Screenshots are taken by the `evidence` fixture in functional/_helpers.ts with the project's naming scheme.
     screenshot: 'off',
   },
-  metadata: { build, baseURL: BUILDS[build] },
+  metadata: { build, area, baseURL: BUILDS[build] },
 });
