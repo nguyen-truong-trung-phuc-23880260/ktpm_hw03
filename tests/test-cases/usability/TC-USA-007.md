@@ -1,4 +1,4 @@
-# TC-USA-009: Heading structure
+# TC-USA-007: Heading structure
 
 > Draft by AI (session 2026-12-02_usability-pipeline-buggy) – needs review. Nothing has been executed.
 

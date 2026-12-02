@@ -1,34 +1,32 @@
-# TC-USA-006: Accessible names, labels and alt text
+# TC-USA-006: Keyboard operation, focus visibility and order
 
 > Draft by AI (session 2026-12-02_usability-pipeline-buggy) – needs review. Nothing has been executed.
 
-> Note: on the fixed build the analysis already saw deviations (delete button has no `aria-label`/`title`, `label for="comment"` without matching input `id`, card images without `alt`, image link without text). The expected result follows the requirements (WCAG), not the observed markup.
+> Note: NFR-USA-11 has never been executed on any build.
 
 ## Requirement ID
-NFR-USA-07, NFR-USA-08, NFR-USA-09
+NFR-USA-11
 
 ## Module / Test type / Technique
-COMMENT, HOME / Usability (accessibility) / WCAG 2.1 checklist (4.1.2, 1.3.1/3.3.2, 1.1.1, 2.4.4) checked on the DOM. These are the same kind of static markup check, so they share one case.
+NAV, COMMENT / Usability (accessibility) / WCAG 2.1.1 and 2.4.7 keyboard checklist: walk the page with Tab only.
 
 ## Preconditions
 - Runs on both builds (`<base>` = buggy or fixed URL).
-- Read-only. Desktop viewport. The delete-button check needs at least one existing comment on the page (use `<base>/articles/1`, which has comments); no comment is created or deleted.
+- Read-only: the comment form is reached but not submitted (no write). Pointing devices are not used.
 
 ## Test data
 | Field | Value |
 |---|---|
-| Home | `<base>/` |
-| Article with comments | `<base>/articles/1` |
+| Desktop page | `<base>/articles/1` at 1280x800 |
+| Mobile page | `<base>/` at 375x812 (hamburger menu) |
 
 ## Test steps
-1. On `<base>/articles/1`, inspect the delete (X) button of a comment: record its accessible name (text, `aria-label`, `title`).
-2. On the same page, inspect the comment input and its `<label>`: does the label's `for` match the input's `id`? Click the label text and observe whether the field gets focus.
-3. On `<base>/` and the article page list every `<img>` and whether it has an `alt` attribute; list every link and whether it has an accessible name (text, aria-label, or image alt).
+1. On `<base>/articles/1` press Tab repeatedly from the top; record the order of focused elements and whether each focus is visible.
+2. Check that the menu links, the comment field, the Post button, the delete buttons and the pager links are all reachable. Do not press Enter on Post or delete.
+3. At 375x812 on `<base>/`: reach the hamburger toggle by Tab and open it with Enter or Space; reach a menu link.
 
 ## Expected result
-- The delete button has an accessible name or tooltip (NFR-USA-07).
-- The comment field has a programmatically associated label (NFR-USA-08).
-- Every content image has `alt` text (empty `alt` allowed if purely decorative) and every link has an accessible name (NFR-USA-09).
+All interactive elements are reachable and operable by keyboard in a logical order, each focused element shows a visible focus indicator, and the hamburger toggle is focusable and opens the menu (NFR-USA-11).
 
 ## Status / Related bugs
 Not Run / None

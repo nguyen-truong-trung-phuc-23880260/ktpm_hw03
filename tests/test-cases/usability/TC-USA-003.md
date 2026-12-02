@@ -12,7 +12,7 @@ COMMENT / Usability / Nielsen H1 (visibility of system status), use-case style: 
 
 ## Preconditions
 - Runs on both builds (`<base>` = buggy or fixed URL).
-- **Writes to the shared SUT (one comment). Needs the student's explicit go-ahead (rule R-02).** The comment carries the label `[HW03-TC-USA-003]`; only that comment is deleted afterwards (via TC-USA-005 or manually).
+- **Writes to the shared SUT (one comment). Needs the student's explicit go-ahead (rule R-02).** The comment carries the label `[HW03-TC-USA-003]`; only that comment is deleted afterwards (via TC-USA-004 or manually).
 - Desktop viewport 1280x800.
 
 ## Test data
