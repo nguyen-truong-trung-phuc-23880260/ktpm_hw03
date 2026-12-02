@@ -1,0 +1,204 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/node_modules/@playwright/test/cli.js",
+      "test",
+      "TC-LOGOUT-001"
+    ],
+    "configFile": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/playwright.config.ts",
+    "rootDir": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-scripts/functional",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "build": "buggy",
+      "baseURL": "https://nodejs1.ttbhanh.com",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-runs/evidence/playwright-output-buggy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "build": "buggy",
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-scripts/functional",
+        "testIgnore": [],
+        "testMatch": [
+          "/TC-.*\\.spec\\.ts/"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-runs/evidence/playwright-output-buggy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "build": "buggy",
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-scripts/functional",
+        "snapshotDir": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-scripts/functional",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "tests/test-runs/evidence/playwright-report-buggy",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "tests/test-runs/evidence/results-buggy.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "TC-LOGOUT-001.spec.ts",
+      "file": "TC-LOGOUT-001.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-LOGOUT-001: There is no logout feature and /logout returns 404",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "FR-LOGOUT-01",
+                  "location": {
+                    "file": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-scripts/functional/TC-LOGOUT-001.spec.ts",
+                    "line": 4,
+                    "column": 1
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2,
+                  "error": {
+                    "message": "Error: browserType.launch: Executable doesn't exist at /sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝",
+                    "stack": "Error: browserType.launch: Executable doesn't exist at /sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: Executable doesn't exist at /sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T08:28:51.802Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "FR-LOGOUT-01",
+                      "location": {
+                        "file": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-scripts/functional/TC-LOGOUT-001.spec.ts",
+                        "line": 4,
+                        "column": 1
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-runs/evidence/playwright-output-buggy/TC-LOGOUT-001-TC-LOGOUT-00-f5b17-ture-and-logout-returns-404/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/sessions/rcw-01tdqauwjvf3aq9jbyfhavmp/mnt/HW03/tests/test-runs/evidence/playwright-output-buggy/TC-LOGOUT-001-TC-LOGOUT-00-f5b17-ture-and-logout-returns-404/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "502c00fba09d2dd3f05b-165248b726f08ef241bd",
+          "file": "TC-LOGOUT-001.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T08:28:50.683Z",
+    "duration": 6886.049999999999,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
