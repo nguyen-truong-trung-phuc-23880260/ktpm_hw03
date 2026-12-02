@@ -29,6 +29,8 @@ if (!AREAS.includes(area)) {
 
 // Evidence of a run goes to tests/test-runs/<build>-build/evidence/ (buggy-build | fixed-build).
 const evidenceDir = `tests/test-runs/${build}-build/evidence`;
+// Report/results files of non-functional areas get an area suffix so they never overwrite the functional run's files.
+const suffix = area === 'functional' ? '' : `-${area}`;
 
 export default defineConfig({
   testDir: `./tests/test-scripts/${area}`,
@@ -42,8 +44,8 @@ export default defineConfig({
   outputDir: `${evidenceDir}/playwright-output-${build}`,
   reporter: [
     ['list'],
-    ['html', { outputFolder: `${evidenceDir}/playwright-report-${build}`, open: 'never' }],
-    ['json', { outputFile: `${evidenceDir}/results-${build}.json` }],
+    ['html', { outputFolder: `${evidenceDir}/playwright-report-${build}${suffix}`, open: 'never' }],
+    ['json', { outputFile: `${evidenceDir}/results-${build}${suffix}.json` }],
   ],
   use: {
     baseURL: BUILDS[build],

@@ -1,0 +1,189 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "-g",
+      "TC-USA-006"
+    ],
+    "configFile": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\playwright.config.ts",
+    "rootDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_usability-pipeline-buggy/tests/test-scripts/usability",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "build": "buggy",
+      "area": "usability",
+      "baseURL": "https://nodejs1.ttbhanh.com",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_usability-pipeline-buggy/tests/test-runs/buggy-build/evidence/playwright-output-buggy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "build": "buggy",
+          "area": "usability",
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_usability-pipeline-buggy/tests/test-scripts/usability",
+        "testIgnore": [],
+        "testMatch": [
+          "/TC-.*\\.spec\\.ts/"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "build": "buggy",
+          "area": "usability",
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability",
+        "snapshotDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "tests/test-runs/buggy-build/evidence/playwright-report-buggy",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "tests/test-runs/buggy-build/evidence/results-buggy.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "TC-USA-006.spec.ts",
+      "file": "TC-USA-006.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-USA-006: Keyboard operation, focus visibility and order",
+          "ok": true,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-USA-11",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts",
+                    "line": 7,
+                    "column": 1
+                  }
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 939,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:05:03.038Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-USA-11",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_usability-pipeline-buggy\\tests\\test-scripts\\usability\\TC-USA-006.spec.ts",
+                        "line": 7,
+                        "column": 1
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e6f83de5acd735ef7db9-eba8044038e0eafa1174",
+          "file": "TC-USA-006.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T15:05:02.532Z",
+    "duration": 1556.3790000000001,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

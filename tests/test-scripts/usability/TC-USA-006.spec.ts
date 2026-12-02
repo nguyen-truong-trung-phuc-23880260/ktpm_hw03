@@ -57,6 +57,6 @@ test('TC-USA-006: Keyboard operation, focus visibility and order', {
   expect.soft(focusedToggle, 'hamburger toggle receives keyboard focus within 4 Tab presses').toBe(true);
   if (focusedToggle) {
     await page.keyboard.press('Enter');
-    await expect.soft(page.locator('#mainMenu a', { hasText: /^Register/ }), 'menu opens with Enter and Register link becomes visible').toBeVisible();
+    await expect.soft(page.locator('#mainMenu a', { hasText: 'Register' }), 'menu opens with Enter and Register link becomes visible').toBeVisible();
   }
 });

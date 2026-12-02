@@ -267,3 +267,66 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - **What I changed:**
 
 ---
+
+## Turn 5
+**Time:** 2026-12-02 22:50 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+approve gate 2
+my decisions:
+1. scripts appoved
+2. you can do the write cases
+````
+(Relayed by the main chat, which added: this is the go-ahead (R-02) for TC-USA-003 and TC-USA-004 with --allow-writes on the buggy build; keep §9 limits, run once, stop at the next gate with results and triage; do not draft bugs yet.)
+
+### Response (AI, verbatim)
+````markdown
+GATE 2 approved, then GATE 3 – Results (usability, buggy build only)
+
+Run: `node tests/test-scripts/run.js --build=buggy --area=usability --allow-writes`, once, from the worktree. Write cases ran with your go-ahead (TC-USA-003, TC-USA-004: one labelled comment each on article 2, both deleted; a GET check afterwards found no [HW03-TC-USA] comment left on article 2). Low volume, 1 worker, 43 s.
+
+Counts (first run): 8 tests = 1 passed, 7 failed, 0 skipped.
+Re-run after a script fix (TC-USA-006 only, read-only): passed. Current state: 2 passed (003, 006), 6 failed (001, 002, 004, 005, 007, 008).
+
+Triage (your confirmation needed for every row; nothing is filed as a bug yet)
+| TC | Result | What failed (observed on buggy) | Triage |
+|---|---|---|---|
+| TC-USA-001 | Fail | Register and Login pages highlight no matching item (Home stays highlighted); all 7 pages checked share one title "NodeJS Website" (expected 7 distinct) | Defect (usability view of existing functional BUG-010 and BUG-011: same root causes) |
+| TC-USA-002 | Fail | /register and /login contain the typo "comeback"; /articles/0, /6, /abc show "Internal Server Error!" (not a not-found message) while /nonexistent shows "Request not Found!" (2 wordings) | Defect: typo = new; 500 page = usability view of BUG-001; inconsistent wording follows from it |
+| TC-USA-003 | Pass | New comment is visible on page 1 of article 2 right after posting (article 2 has one comment page, so oldest-first order does not hide it) | Pass. Note: for articles with several pages the new comment would be on the last page (BUG-002), not covered here |
+| TC-USA-004 | Fail | "after Cancel the comment is still there" = false: a confirm dialog does appear, but the comment is deleted after clicking Cancel | Defect (likely cause: the delete button is a submit button and /js/main.js does not preventDefault, so the form is sent even on Cancel). Needs you to confirm it by hand |
+| TC-USA-005 | Fail | 3 of 3 delete buttons have no accessible name; comment input has no id so the label (for="comment") is not associated; images without alt on Home and article; Home links with no accessible name (image-only links) | Defect (new, WCAG 4.1.2, 1.3.1, 1.1.1, 2.4.4) |
+| TC-USA-006 | Pass (after fix) | First run failed on "menu opens with Enter": a script problem. The locator hasText /^Register/ matched 0 elements because of the icon markup. A diagnostic run showed the menu does open (class "collapse in", Register visible). Fixed the locator and re-ran: pass. Focus proxy: all elements had an outline or shadow | Script problem (fixed, re-run passed). Visible-focus quality is still a manual judgement |
+| TC-USA-007 | Fail | No h1 on Home (h2 x5), article 1 and 3 (h2 then h3); Register/Login have an h1 | Defect (new, WCAG 1.3.1/2.4.6) |
+| TC-USA-008 | Fail | On ?page=n the current page is not marked, Prev is enabled on page 1, Next goes to 11 / 21 / 191 (string concatenation), Next stays enabled on the last page (19), ?page=999/0/abc give an empty list without any message, Next "?page=abc1" | Defect (usability view of existing BUG-003, 004, 005, 006) |
+
+Overlap note: TC-USA-001, 002 (500 page), 008 repeat root causes already drafted as functional BUG-001, 003, 004, 005, 006, 010, 011. Suggest not filing duplicates; instead reference them. New usability-only candidates: delete Cancel still deletes (TC-USA-004), no accessible names/label association/alt (TC-USA-005, possibly split into 3), no h1 (TC-USA-007), "comeback" typo (TC-USA-002). Your call.
+
+Not environment problems: no browser/network failure occurred. Not executed: the manual parts (clarity of wording, real visibility of focus), as you chose.
+
+Evidence (tests/test-runs/buggy-build/evidence/): TC-USA-001..008_buggy_<result>.png, results-buggy-usability.json, results-buggy-usability_rerun-TC-USA-006.json, playwright-report-buggy-usability/. I wrote no RUN-nn file (only on request).
+
+Two housekeeping points: (1) I changed playwright.config.ts so non-functional areas write results/report as results-<build>-<area>.json and playwright-report-<build>-<area>; the first run had overwritten the tracked functional results-buggy.json and report, which I restored from git. (2) The first-run failed screenshot of TC-USA-006 was deleted since it was a script problem.
+
+Decisions needed
+1. Confirm each triage row (especially 004 as a defect, 006 as script problem).
+2. Should I write results into tests/test-runs/buggy-build/RUN-01-buggy.md under a "## Usability" section? Default: no.
+3. Which failures should become bug drafts (BUG-041..060), and do you want the overlaps with BUG-001/003/004/005/006/010/011 referenced rather than re-filed?
+
+To continue: reply "approve gate 3" with the list of failures to draft as bugs.
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- Tools used: Bash (one run of run.js --build=buggy --area=usability --allow-writes; one read-only diagnostic browser script for the hamburger; a re-run of TC-USA-006 only; curl GETs to check no test data was left), Read (screenshot), Edit/Python (script fix, config change).
+- Files created / changed: `tests/test-scripts/usability/TC-USA-006.spec.ts` (locator fix), `playwright.config.ts` (area suffix for results/report names), evidence files under `tests/test-runs/buggy-build/evidence/` (8 screenshots, results-buggy-usability.json, rerun json, playwright-report-buggy-usability/), this log. The tracked functional results-buggy.json and report were overwritten by the run and restored from git.
+- Evidence produced: see report. SUT writes: 2 comments created and deleted on article 2 (labels [HW03-TC-USA-003], [HW03-TC-USA-004]).
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:**
+- **What I changed:**
+
+---
