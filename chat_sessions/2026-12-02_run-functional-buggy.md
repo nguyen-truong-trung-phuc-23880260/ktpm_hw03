@@ -4,7 +4,7 @@
 |---|---|
 | Session name | 2026-12-02_run-functional-buggy |
 | Started | 2026-12-02 15:28 (UTC+07) |
-| Ended | 2026-12-02 17:00 (UTC+07) |
+| Ended | 2026-12-02 17:30 (UTC+07) |
 | Model(s) | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Interface | Claude app (cloud session linked to the desktop app) |
 | Human | *(student)* |
@@ -19,6 +19,7 @@ The student asked to run the functional scripts on the buggy build and record bu
 | Type | Proposed name / rule text | Why this session qualifies | Human decision |
 |---|---|---|---|
 | Rule (proposed) | "Before filing a bug from an automated failure, check that the script's selectors match the buggy build's markup; list script problems separately from defects." | Many failures in this run came from fixed-build selectors | Approved by the student (Turn 4) → CLAUDE.md R-03 |
+| Skill | hw03-automate-test-area: for one student-chosen area, write Playwright scripts, run on a chosen build, draft bugs | Student asked for it (Turn 5); procedure refined by feedback in this session | Requested by the student; card shown, student reviews |
 
 ---
 
@@ -169,6 +170,116 @@ The account copy of `hw03-session-log` still exists; I can't remove it from here
 ### AI actions
 - Tools used: Read (account copy of the skill), device_bash (created `.claude/skills/hw03-session-log/SKILL.md`, edited CLAUDE.md, updated this log and the index).
 - Files created / changed: `.claude/skills/hw03-session-log/SKILL.md` (created); `CLAUDE.md` (§5 skill and rule storage, skill registry, R-03, §10 folder structure); this log and `chat_sessions/README.md`.
+
+### Human review
+- **Decision:** Pending
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 5
+**Time:** 2026-12-02 17:04 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+make a skill from this session.
+the skill need to cover this workflow: write test scripts, run test scripts and file bugs if any.
+the workflow should only cover 1 area which required human to select first.
+````
+
+### Response (AI, verbatim)
+````markdown
+I made the skill **hw03-automate-test-area**. The card above shows it for your review, and I also saved it in the project at `.claude/skills/hw03-automate-test-area/SKILL.md`, as CLAUDE.md §5 now requires. It is in the Skill registry as awaiting your review.
+
+What it does, for one area only:
+1. **Choose first.** Before anything else it asks you to pick the area (Functional, GUI, Usability, Security or Performance) and the build. It stops if that area has no test cases yet.
+2. **Write the scripts.** It reads every test case of the area, checks the real markup of both builds before writing selectors (R-03), and writes one script per test case. Write tests stay skipped unless you allow them (R-02). You review before anything runs.
+3. **Run the scripts.** If the sandbox can't run them, it asks you to. An environment failure is not a test result. Every failure is sorted into defect, script problem, environment, or your decision.
+4. **File bugs.** Only confirmed defects go into `tests/bugs/` from the template, one bug per root cause, marked as AI drafts for you to reproduce.
+
+It never writes `RUN-*.md` or changes test case statuses unless you ask. The Playwright config and runner currently know only the functional folder, so the first run for another area will need a small change; the skill tells the AI to do that and say so.
+````
+
+### AI actions
+- Tools used: device_bash (wrote the skill file, CLAUDE.md registry row, this log), propose_skills (review card).
+- Files created / changed: `.claude/skills/hw03-automate-test-area/SKILL.md` (created); `CLAUDE.md` (Skill registry row); this log.
+
+### Human review
+- **Decision:** Pending
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 6
+**Time:** 2026-12-02 17:10 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+Since we will run another round of test for the fixed-build (will be saved to tests\test-runs\fixed-build\evidence), i moved the tests/test-runs/evidence to tests\test-runs\buggy-build\evidence. 
+I need you to check if we also need to update any docs/skill/script,..
+````
+
+### Response (AI, verbatim)
+````markdown
+Yes, several places pointed at the old `tests/test-runs/evidence/` path. I updated them all so evidence now goes to `tests/test-runs/<build>-build/evidence/`, where `<build>` is `buggy` or `fixed`.
+
+Updated
+- **playwright.config.ts:** the JSON results, HTML report and raw output folders now follow the build under test. A `fixed` run writes to `fixed-build/evidence`.
+- **Screenshot helper (`_helpers.ts`):** screenshots are saved in the same build folder, so the two rounds can't overwrite each other.
+- **CLAUDE.md:** §7 (phases 4 and 6) and the §10 folder tree list `buggy-build/evidence/` and `fixed-build/evidence/`. The evidence-file row in the ID scheme says where the files live.
+- **Skill hw03-automate-test-area:** evidence, results and `_to_delete` paths use the build folder. The review card above is refreshed with this version.
+- **tests/test-scripts/README.md and .gitignore:** the output and ignore paths follow the new layout.
+- **Bug reports:** BUG-001 to BUG-013 point to `tests/test-runs/buggy-build/evidence/…`, and the bug template uses `<build>-build`.
+
+Left as is
+- The old session logs in `chat_sessions/` keep the old paths, because they are verbatim records.
+- `results-buggy.json` inside `buggy-build/evidence/` still contains the old absolute paths from when it was generated. That is harmless and I did not edit generated evidence.
+
+One question: where should `RUN-01-buggy.md` and `RUN-02-fixed.md` go? CLAUDE.md still says `tests/test-runs/`. If you want them inside `buggy-build/` and `fixed-build/` too, tell me and I'll update CLAUDE.md and the template references.
+
+I haven't re-run anything. Please check on your next run that screenshots appear under `fixed-build/evidence`.
+````
+
+### AI actions
+- Tools used: device_bash (grep for old paths, edits), propose_skills (refreshed card).
+- Files changed: playwright.config.ts, tests/test-scripts/functional/_helpers.ts, tests/test-scripts/README.md, .gitignore, CLAUDE.md, .claude/skills/hw03-automate-test-area/SKILL.md, tests/bugs/BUG-001..013.md, tests/bugs/template.md. Past session logs not edited.
+- Evidence produced: none (no run).
+
+### Human review
+- **Decision:** Pending
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 7
+**Time:** 2026-12-02 17:13 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+yes, we want buggy and fixed seperated, do the update
+````
+
+### Response (AI, verbatim)
+````markdown
+Done. Run files and evidence are now separated by build:
+
+- `tests/test-runs/buggy-build/` holds `RUN-01-buggy.md` and `evidence/`.
+- `tests/test-runs/fixed-build/` holds `RUN-02-fixed.md` and `evidence/`.
+- `tests/test-runs/template.md` stays where it is, as the shared template.
+
+Updated: CLAUDE.md (§7 phases 4 and 6, and the §10 folder tree), `tests/test-scripts/README.md`, and the skill `hw03-automate-test-area` (its "don't write RUN files" step now names the build folder). The Playwright config and screenshot helper already used the build folders from the last change.
+
+No change was needed in the bug template, the traceability matrix or the summary report templates, because they only refer to runs by ID (RUN-01-buggy, RUN-02-fixed).
+
+I did not create the empty `fixed-build/` folder; Playwright creates `fixed-build/evidence` on the first fixed run. The skill review card above is from the previous turn and has the older RUN wording in step 3.5. The project copy of the skill is the source of truth (CLAUDE.md §5), so if you save the card, tell me and I'll bring the two in line.
+````
+
+### AI actions
+- Tools used: device_bash (grep for RUN references, edits).
+- Files changed: CLAUDE.md, tests/test-scripts/README.md, .claude/skills/hw03-automate-test-area/SKILL.md.
 
 ### Human review
 - **Decision:** Pending

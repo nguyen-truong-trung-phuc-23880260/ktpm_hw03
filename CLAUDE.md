@@ -134,6 +134,7 @@ Guidelines:
 | Skill | Purpose | Location | Source session | Status |
 |---|---|---|---|---|
 | hw03-session-log | Create/append the chat session log in `chat_sessions/` per §4 | `.claude/skills/hw03-session-log/SKILL.md` | 2026-12-01_project-foundation | Saved in project (2026-12-02) |
+| hw03-automate-test-area | For ONE student-chosen test area: write Playwright scripts, run them on a chosen build, draft bug reports | `.claude/skills/hw03-automate-test-area/SKILL.md` | 2026-12-02_run-functional-buggy | Saved in project, awaiting student review (2026-12-02) |
 
 ---
 
@@ -156,9 +157,9 @@ Rules added from sessions. Format: `R-nn` · rule · source session · date adde
 | 1 | Test analysis | Explore the SUT, build feature inventory, derive requirements / test conditions, identify risks, define scope & out-of-scope | `requirements/feature-inventory.md`, `requirements/<module>.md` | Student confirms every requirement against the live site |
 | 2 | Test planning | Strategy per test area, techniques, tools, environment, entry/exit criteria | `tests/test-plan.md` | Student approves plan |
 | 3 | Test design | Apply techniques per area; write test cases (one file each); remove duplicates | `tests/test-cases/TC-*.md` | Student reviews each technique output before test cases are written |
-| 4 | Execution – buggy build | Run test cases on `nodejs1`, record actual results + evidence | `tests/test-runs/RUN-01-buggy.md`, `tests/test-runs/evidence/` | Student executes (or verifies any automated run) |
+| 4 | Execution – buggy build | Run test cases on `nodejs1`, record actual results + evidence | `tests/test-runs/buggy-build/RUN-01-buggy.md`, `tests/test-runs/buggy-build/evidence/` | Student executes (or verifies any automated run) |
 | 5 | Defect reporting | Write a bug report for every failure | `tests/bugs/BUG-*.md` | Student reproduces each bug before filing |
-| 6 | Re-test & regression – fixed build | Re-test every bug on `nodejs1-fixed`; re-run the regression set | `tests/test-runs/RUN-02-fixed.md` | Student confirms each Fixed / Not Fixed verdict |
+| 6 | Re-test & regression – fixed build | Re-test every bug on `nodejs1-fixed`; re-run the regression set | `tests/test-runs/fixed-build/RUN-02-fixed.md`, `tests/test-runs/fixed-build/evidence/` | Student confirms each Fixed / Not Fixed verdict |
 | 7 | Evaluation & reporting | Traceability matrix, metrics, summary & conclusions | `tests/test-summary/traceability-matrix.md`, `tests/test-summary/test-summary-report.md` | Student writes / signs off conclusions |
 | 8 | AI audit | Build the audit report from `chat_sessions/` | `tests/test-summary/ai-audit-report.md` | Student |
 
@@ -208,8 +209,9 @@ HW03/
 └── tests/
     ├── test-plan.md
     ├── test-cases/               # one file per test case: TC-<MODULE>-nnn.md (template.md)
-    ├── test-runs/                # RUN-01-buggy.md, RUN-02-fixed.md (template.md)
-    │   └── evidence/             # screenshots, HAR files, tool reports
+    ├── test-runs/                # template.md; one folder per build, kept separate
+    │   ├── buggy-build/          # RUN-01-buggy.md + evidence/ (screenshots, HAR files, results JSON, tool reports)
+    │   └── fixed-build/          # RUN-02-fixed.md + evidence/ (re-test & regression)
     ├── test-scripts/             # automation / load-test scripts
     ├── bugs/                     # one file per bug: BUG-nnn.md (template.md)
     └── test-summary/             # traceability-matrix.md, test-summary-report.md, ai-audit-report.md (+ templates)
@@ -225,7 +227,7 @@ HW03/
 | Test run | `RUN-nn-<build>` | `RUN-02-fixed` |
 | Chat session | `YYYY-MM-DD_<topic>` | `2026-12-03_register-ep-bva` |
 | Learned rule | `R-nn` | `R-03` |
-| Evidence file | `<ID>_<build>_<short>.<ext>` | `TC-LOGIN-005_buggy_error-msg.png` |
+| Evidence file (stored in `tests/test-runs/<build>-build/evidence/`) | `<ID>_<build>_<short>.<ext>` | `TC-LOGIN-005_buggy_error-msg.png` |
 
 - `<MODULE>` (confirm in analysis): `HOME`, `NAV`, `REGISTER`, `LOGIN`, `LOGOUT`, `ARTICLE`
 - `<AREA>` for non-functional: `GUI`, `USA` (usability), `SEC`, `PERF`

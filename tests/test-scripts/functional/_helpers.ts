@@ -9,7 +9,7 @@ export const BUILD = (process.env.BUILD ?? '').toLowerCase();
 /** Tests that write to the shared SUT only run when this is true (Rule R-02). */
 export const ALLOW_WRITES = process.env.ALLOW_WRITES === '1';
 
-export const EVIDENCE_DIR = path.resolve(__dirname, '..', '..', 'test-runs', 'evidence');
+export const EVIDENCE_DIR = path.resolve(__dirname, '..', '..', 'test-runs', `${BUILD}-build`, 'evidence');
 
 export const ARTICLES = [
   { id: 1, title: 'Design Research' },
@@ -25,7 +25,7 @@ export const INTERNAL_LEAK =
 
 /**
  * `test` with an auto `evidence` fixture: after every test a full-page screenshot is saved to
- * tests/test-runs/evidence/<TC-ID>_<build>_<passed|failed|...>.png (naming scheme of CLAUDE.md §10).
+ * tests/test-runs/<build>-build/evidence/<TC-ID>_<build>_<passed|failed|...>.png (naming scheme of CLAUDE.md §10).
  * The TC id is taken from the test title ("TC-XXX-nnn: ...").
  */
 export const test = base.extend<{ evidence: void }>({

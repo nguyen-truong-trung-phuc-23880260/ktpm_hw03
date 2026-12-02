@@ -30,12 +30,12 @@ npm run test:fixed -- --allow-writes
 (text starts with `[HW03-TC-…]`) and deletes them again, even if the test fails.
 
 ## Output
-- Screenshots: `tests/test-runs/evidence/<TC-ID>_<build>_<passed|failed|skipped>.png`
-- HTML report: `tests/test-runs/evidence/playwright-report-<build>/` · JSON: `results-<build>.json`
-- Traces of failed tests: `tests/test-runs/evidence/playwright-output-<build>/` (git-ignored)
+- Screenshots: `tests/test-runs/<build>-build/evidence/<TC-ID>_<build>_<passed|failed|skipped>.png` (`buggy-build` or `fixed-build`)
+- HTML report: `tests/test-runs/<build>-build/evidence/playwright-report-<build>/` · JSON: `results-<build>.json`
+- Traces of failed tests: `tests/test-runs/<build>-build/evidence/playwright-output-<build>/` (git-ignored)
 
 ## Reading results
 Each script asserts the **expected result** of its test case (soft assertions, so every check is reported).
 A failure on the buggy build is a candidate defect, not yet a bug: the student reproduces it and files the report.
 Expected results marked `Assumed expectation` in the test case are asserted as written; interpret failures accordingly.
-Script output never replaces `tests/test-runs/RUN-*.md`: the student verifies and records the results there.
+Script output never replaces `tests/test-runs/<build>-build/RUN-*.md`: the student verifies and records the results there.

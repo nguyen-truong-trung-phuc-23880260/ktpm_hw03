@@ -25,7 +25,7 @@
 …
 
 ## Evidence
-- `tests/test-runs/evidence/<file>`
+- `tests/test-runs/<build>-build/evidence/<file>`
 
 ## Re-test on fixed build
 | Date | Run | Result | Evidence | Status |

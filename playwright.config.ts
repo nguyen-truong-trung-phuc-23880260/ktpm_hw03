@@ -20,6 +20,9 @@ if (!BUILDS[build]) {
   );
 }
 
+// Evidence of a run goes to tests/test-runs/<build>-build/evidence/ (buggy-build | fixed-build).
+const evidenceDir = `tests/test-runs/${build}-build/evidence`;
+
 export default defineConfig({
   testDir: './tests/test-scripts/functional',
   testMatch: /TC-.*\.spec\.ts/,
@@ -29,11 +32,11 @@ export default defineConfig({
   retries: 0,
   timeout: 60_000,
   expect: { timeout: 7_000 },
-  outputDir: `tests/test-runs/evidence/playwright-output-${build}`,
+  outputDir: `${evidenceDir}/playwright-output-${build}`,
   reporter: [
     ['list'],
-    ['html', { outputFolder: `tests/test-runs/evidence/playwright-report-${build}`, open: 'never' }],
-    ['json', { outputFile: `tests/test-runs/evidence/results-${build}.json` }],
+    ['html', { outputFolder: `${evidenceDir}/playwright-report-${build}`, open: 'never' }],
+    ['json', { outputFile: `${evidenceDir}/results-${build}.json` }],
   ],
   use: {
     baseURL: BUILDS[build],
