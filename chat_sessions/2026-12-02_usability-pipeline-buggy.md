@@ -10,7 +10,7 @@
 | Human | |
 | Phase / task | `hw03-area-pipeline` for the usability area, buggy build: stages 0-2 (test cases) |
 | Related IDs | NFR-USA-01..15 |
-| Files created / changed | `chat_sessions/2026-12-02_usability-pipeline-buggy.md` (created), `chat_sessions/README.md` (worktree + index rows), `tests/test-cases/usability/TC-USA-001..010.md` (created) |
+| Files created / changed | `chat_sessions/2026-12-02_usability-pipeline-buggy.md` (created), `chat_sessions/README.md` (worktree + index rows), `tests/test-cases/usability/TC-USA-001..010.md` (created; 004 and 007 later dropped) |
 
 ## Session summary
 *(filled at the end)*
@@ -131,7 +131,66 @@ Main chat: relay this report to the student unchanged and send back their reply 
 
 ### AI actions
 - Tools used: Bash (git status/worktree/commit, npm ci, coverage script), Read, Write.
-- Files created / changed: `chat_sessions/README.md` on main (Active worktrees row BUG-041..060 + index row, committed with this log as "reserve worktree 2026-12-02_usability-pipeline-buggy"); worktree created; `tests/test-cases/usability/TC-USA-001..010.md` (created); this log (Interface field, Turn 2).
+- Files created / changed: `chat_sessions/README.md` on main (Active worktrees row BUG-041..060 + index row, committed with this log as "reserve worktree 2026-12-02_usability-pipeline-buggy"); worktree created; `tests/test-cases/usability/TC-USA-001..010.md` (created; 004 and 007 later dropped); this log (Interface field, Turn 2).
+- Evidence produced: none (nothing executed).
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 3
+**Time:** 2026-12-02 22:05 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+1. drop 004, 007
+2. it's okay to combine them
+3. manual
+you can do write cases
+````
+(Relayed by the main chat, which added: dropping TC-USA-004 and TC-USA-007 leaves NFR-USA-05, 10 and 15 uncovered; report the gap at the next gate and do not re-add without the student's say-so.)
+
+### Response (AI, verbatim)
+````markdown
+GATE 1 (revised) – Test cases (usability)
+
+Changes made as you asked
+- Dropped TC-USA-004 (invalid comment input) and TC-USA-007 (contrast and readability): files removed from the branch. IDs are not renumbered, so the set is TC-USA-001, 002, 003, 005, 006, 008, 009, 010 (8 cases; gaps at 004 and 007 are intentional).
+- TC-USA-006 stays combined (NFR-USA-07, 08, 09).
+- Judgement items (TC-USA-002, 003, 010-type checks, keyboard/visual points) stay manual steps; no tool-based automation is promised for them.
+- Write cases: you said I can do them. I read it as the go-ahead (R-02) for TC-USA-003 and TC-USA-005 only (own comments labelled [HW03-<TC-ID>], deleted afterwards). I will ask again at GATE 2 so the go-ahead is explicit on the run command.
+
+COVERAGE GAP (reported as the main chat asked)
+Without TC-USA-004 and TC-USA-007, three requirements have no test case: NFR-USA-05 (invalid comment input gives a clear message and keeps text), NFR-USA-10 (text contrast >= 4.5:1) and NFR-USA-15 (text readable: size, 200 % zoom, mobile). 12 of 15 requirements are now covered. I have not re-added anything. Suggested handling, your call: mark these three in requirements/usability.md and the traceability matrix as "Not tested – dropped by student at gate 1" (out of scope with a reason), or re-add the cases later. I will not edit requirements/usability.md from here; the note belongs in the traceability matrix (phase 7, on main).
+
+Coverage now
+| Case | Requirements | Writes to SUT |
+|---|---|---|
+| TC-USA-001 | NFR-USA-01, 02 | No |
+| TC-USA-002 | NFR-USA-03, 14 | No |
+| TC-USA-003 | NFR-USA-04 | Yes |
+| TC-USA-005 | NFR-USA-06 | Yes |
+| TC-USA-006 | NFR-USA-07, 08, 09 | No |
+| TC-USA-008 | NFR-USA-11 | No |
+| TC-USA-009 | NFR-USA-12 | No |
+| TC-USA-010 | NFR-USA-13 | No |
+Uncovered: NFR-USA-05, 10, 15.
+
+Decisions needed
+1. Confirm the coverage gap handling: record NFR-USA-05, 10, 15 as "not tested, dropped by student" in the traceability matrix later, or re-add cases now?
+2. Leave the numbering gaps (004, 007) or renumber?
+
+To continue: reply "approve gate 1" (with answers to 1-2).
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- Tools used: Bash (git rm of TC-USA-004 and TC-USA-007, coverage check), Edit of this log.
+- Files created / changed: `tests/test-cases/usability/TC-USA-004.md`, `TC-USA-007.md` (deleted); this log.
 - Evidence produced: none (nothing executed).
 
 ### Human review
