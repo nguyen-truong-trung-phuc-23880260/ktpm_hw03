@@ -38,4 +38,4 @@ GUI / GUI / Checklist (content): one pass over the same set of pages checking im
 > Note: the requirements record that the fixed build still deviates (`/images/misson.jpeg` 404 on Home card 4 and `/articles/4`; Home card 5 shows `<p>`; "NodeJs"/"NodejS" variants). The expected results follow the checklist, not the fixed build. "Identical spelling" is a convention (Student Confirmed in the requirements). Whether the browser tab shows the icon is not checked by script.
 
 ## Status / Related bugs
-Not Run / None
+Fail / BUG-021, BUG-022, BUG-023, BUG-024

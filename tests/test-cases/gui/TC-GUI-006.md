@@ -29,4 +29,4 @@ GUI / GUI / Checklist (alignment, formatting) on existing data; the write part o
 - No text overflows the comment area; empty comments do not break the row layout.
 
 ## Status / Related bugs
-Not Run / None
+Fail / None (student: not a defect, accepted behaviour)

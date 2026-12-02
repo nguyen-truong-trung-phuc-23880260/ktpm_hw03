@@ -29,4 +29,4 @@ The first content element starts at or below the navbar's bottom edge; title and
 > Note: the requirements flag a possible overlap (body padding-top 50px vs logo height 130px with negative margin) as "verify"; no result is assumed.
 
 ## Status / Related bugs
-Not Run / None
+Fail / None (student: open hamburger overlaying content is a convention, not a defect)

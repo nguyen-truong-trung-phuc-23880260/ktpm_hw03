@@ -29,4 +29,4 @@ Equivalent elements use the same heading level, size, font and colour on all pag
 > Note: the requirements list h1 70 px on Register/Login versus h2 25 px elsewhere, no h1 on Home, and an unloaded declared font as things to verify. The expected result follows the consistency checklist, not the fixed build.
 
 ## Status / Related bugs
-Not Run / None
+Fail / BUG-025, BUG-026

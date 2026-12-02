@@ -26,4 +26,4 @@ GUI / GUI / Equivalence Partitioning on error types (unknown route, invalid arti
 Both pages show the usual navbar and footer and a readable red centred alert message.
 
 ## Status / Related bugs
-Not Run / None
+Pass / None

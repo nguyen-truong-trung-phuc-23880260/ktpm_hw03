@@ -33,4 +33,4 @@ GUI / GUI (responsive) / Boundary value analysis on Bootstrap 3 breakpoints (767
 > Note: exact column counts per breakpoint and the "readable" threshold for justified text are not specified; the case records them and the student judges. The fixed build was seen with wide word gaps at 375 px (requirement evidence for NFR-GUI-08).
 
 ## Status / Related bugs
-Not Run / None
+Pass / None

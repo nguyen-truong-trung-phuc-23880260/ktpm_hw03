@@ -29,4 +29,4 @@ The page stays usable: layout intact and controls still identifiable when the ic
 > Note: graceful degradation is a convention (Student Confirmed in NFR-GUI-14). If Bootstrap itself also comes from the CDN, its loss is recorded separately and the student decides how to judge it.
 
 ## Status / Related bugs
-Not Run / None
+Pass / None

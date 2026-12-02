@@ -32,4 +32,4 @@ GUI / GUI / Boundary value analysis on the page parameter (first, middle, last, 
 > Note: the last-page Next state was not observed on the fixed build, and the `page=999` pager showed Next enabled (FR-COMMENT-12). The last page number is found while running.
 
 ## Status / Related bugs
-Not Run / None
+Fail / BUG-027, BUG-028

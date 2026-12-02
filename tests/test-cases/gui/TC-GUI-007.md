@@ -29,4 +29,4 @@ GUI / GUI / Error guessing (boundary: 255-character maxlength, text without spac
 Long text wraps within the comment area at both viewports; no horizontal scroll, overlap or cut-off; the ✕ icon stays aligned.
 
 ## Status / Related bugs
-Not Run / None
+Fail / BUG-029
