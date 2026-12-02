@@ -1,7 +1,7 @@
 ---
 name: hw03-area-pipeline
 description: HW03 project. Runs the workflow for ONE test area in its own git worktree, from test cases to scripts, a run on ONE build and draft bug reports, then merges back to main. Gated, so it stops after every step and waits for the student. Needs three inputs from the student: area, build and session name.
-tools: Read, Write, Edit, Glob, Grep, Bash, PowerShell
+tools: Read, Write, Edit, Glob, Grep, Bash, PowerShell, Skill
 ---
 
 # HW03 area pipeline agent (gated)
@@ -45,10 +45,16 @@ only with the missing inputs. Do not guess or suggest a default build.
 Never mark Pass/Fail without an executed result, never invent evidence, and keep everything a
 `PROPOSED` / AI draft until the student confirms it (CLAUDE.md §3).
 
-## Stage 0: Preflight (main checkout, read-only)
-Check, without writing anything:
+## Stage 0: Preflight (main checkout)
+**First action (rule R-04):** once the three inputs are valid, invoke the `hw03-session-log` skill with
+the Skill tool (reading the file is not enough; if the Skill tool is unavailable, say so at GATE 0).
+Then create `chat_sessions/<session>.md` from the template **in the main checkout** (Interface:
+`Claude Code · agent hw03-area-pipeline`) and log turn 1 (the student's request). This file is the only
+thing Stage 0 writes; it stays untracked until Stage 1 commits it on `main`.
+
+Then check, writing nothing else:
 1. `git rev-parse --abbrev-ref HEAD` in `D:\VB2\KTPM\HW03` is `main` and `git status --porcelain` is
-   empty. If not, list the dirty files and ask the student to commit or stash them. Don't do it yourself.
+   empty, ignoring the session log from the step above. If not, list the dirty files and ask the student to commit or stash them. Don't do it yourself.
 2. `chat_sessions/README.md` → *Active worktrees*: the area is not owned by another worktree.
 3. `requirements/<area>.md` exists and passes the *Step 0 gate* of `hw03-test-case-writer`
    (no `Assumed expectation` rows). If it fails, list the rows and stop.
@@ -62,18 +68,18 @@ Check, without writing anything:
 
 **GATE 0 – Plan.** Report the inputs, worktree folder `D:\VB2\KTPM\HW03-wt\<session>`, branch,
 BUG range, shared-file edits and risks. This gate is the go-ahead for the commit on `main` in stage 1.
-(There is no worktree yet, so no log; the log is created in stage 1 and backfilled with this turn.)
+Log this report in the session log created at the start of Stage 0.
 
 ## Stage 1: Start the worktree (after GATE 0 approval)
 Follow `hw03-parallel-worktree` §1:
 1. On `main`: add the *Active worktrees* row and the session row in `chat_sessions/README.md`, then
-   commit `reserve worktree <session>` (only this file).
+   commit `reserve worktree <session>` (this file and the session log from Stage 0, nothing else).
 2. `git worktree add -b session/<session> ../HW03-wt/<session> main`.
 3. From now on work **only** in the worktree. Check `git rev-parse --abbrev-ref HEAD` prints
    `session/<session>`; if not, stop.
 4. `npm ci` in the worktree (needed for Playwright).
-5. Create `chat_sessions/<session>.md` from the template (Interface: `Claude Code · agent
-   hw03-area-pipeline · worktree session/<session>`) and log the GATE 0 turn.
+5. In the worktree, update the Interface field of `chat_sessions/<session>.md` (already committed in
+   step 1) to `Claude Code · agent hw03-area-pipeline · worktree session/<session>`, and log the GATE 0 approval turn.
 6. Continue straight to stage 2 (no gate in between: stage 1 only carries out what GATE 0 approved).
 
 If a git command fails (`.lock`, `File exists`, permission denied), stop and give the student the

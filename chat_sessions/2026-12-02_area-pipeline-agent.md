@@ -5,7 +5,7 @@
 | Session name | 2026-12-02_area-pipeline-agent |
 | Started | 2026-12-02 ~18:15 (UTC+07) *(approximate; log created at turn 2)* |
 | Ended | 2026-12-02 18:30 (UTC+07) |
-| Model(s) | Claude Opus 5.5 (`claude-opus-5-5`) |
+| Model(s) | Claude Opus 5.5 (`claude-opus-5-5`); Claude Sonnet 5.5 (`claude-sonnet-5-5`) from turn 3 |
 | Interface | Claude Code |
 | Human | |
 | Phase / task | Setup – gated project agent that runs one test area end to end in its own worktree |
@@ -19,6 +19,7 @@ The student asked for an agent that runs the whole workflow (test cases → scri
 | Type | Proposed name / rule text | Why this session qualifies | Human decision |
 |---|---|---|---|
 | None | The student's choices (gated, one area, build from human) are written into the agent file itself, so no separate rule was proposed | — | Pending |
+| Rule | R-04: in Claude Code, invoke `hw03-session-log` with the Skill tool as the first action of every session and create the log before any other work | Student corrected the AI in turn 3: the skill was not loaded and the log started late | Approved (turn 4); added to CLAUDE.md §6 and the agent |
 
 ---
 
@@ -130,6 +131,119 @@ I'm not proposing a new rule (§5): your four choices are written into the agent
 - Tools used: Bash (read-only: template, lockfile tracked, CLAUDE.md headings), Write, Edit.
 - Files created / changed: `.claude/agents/hw03-area-pipeline.md` (created); `CLAUDE.md` (§5 *Agent registry* + row; §10 folder line `.claude/agents/`); `chat_sessions/2026-12-02_area-pipeline-agent.md` (created); `chat_sessions/README.md` (session row).
 - Evidence produced: none. Nothing was run against the SUT, nothing committed.
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:** …
+- **What I changed:** …
+
+---
+
+## Turn 3
+**Time:** 2026-12-02 18:35 (UTC+07) · **Model:** Claude Sonnet 5.5 (`claude-sonnet-5-5`) *(student switched model with /model before this turn)*
+
+### Prompt (human, verbatim)
+````text
+you didn't load the hw03-session-log skill automatically, i use claude desktop version and it automatically load it
+````
+
+### Response (AI, verbatim)
+````markdown
+You're right, and I've now loaded the skill and logged this turn (Turn 3 in `chat_sessions/2026-12-02_area-pipeline-agent.md`, with the model change to Sonnet 5.5 noted).
+
+What went wrong: Claude Code does not load skills on its own the way the desktop app did for you. In turn 1 I only read the skill file with `cat` and never started the log, so the §4 "first action of every session" step was skipped and turns 1 and 2 were logged late.
+
+**Rule proposal (not added, needs your decision):**
+`R-04` · In Claude Code, invoke the `hw03-session-log` skill with the Skill tool as the first action of every session, and create the log file before any other work, including read-only analysis turns.
+
+Do you approve R-04 for §6 of CLAUDE.md? Also, the same step is not in the `hw03-area-pipeline` agent's Stage 0, so a run could start with no log until Stage 1. I can change that if you want.
+````
+
+### AI actions
+- Tools used: Skill (`hw03-session-log`), Bash (append this turn).
+- Files created / changed: this log (Turn 3 appended).
+- Evidence produced: none.
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:** …
+- **What I changed:** …
+
+---
+
+## Turn 4
+**Time:** 2026-12-02 18:45 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+i approve the rule, add it to claude.md and agent
+````
+
+### Response (AI, verbatim)
+````markdown
+R-04 is added to CLAUDE.md §6 and to the agent.
+
+**CLAUDE.md:** new row R-04 in §6 (source session `2026-12-02_area-pipeline-agent`).
+
+**`.claude/agents/hw03-area-pipeline.md`:**
+- Added `Skill` to its tools, so it can invoke `hw03-session-log` instead of only reading the file.
+- Stage 0 now starts with that skill call, then creates the session log before any other check.
+- The log is created in the main checkout, because there is no worktree yet. It is the only file Stage 0 writes, and the clean-`main` check ignores it. Stage 1 commits it together with the README row, so the worktree gets it.
+
+**One thing to check:** if you reject GATE 0, an untracked log file stays in `main`. That is intentional (it records the attempt), but you may delete it. I haven't run the agent, so this flow is untested.
+
+The session log has the rule decision and this turn.
+````
+
+### AI actions
+- Tools used: Bash (read-only lookup, append log), Edit.
+- Files created / changed: `CLAUDE.md` (R-04 row in §6); `.claude/agents/hw03-area-pipeline.md` (Skill tool, Stage 0/1 changes); this log (decision + Turn 4).
+- Evidence produced: none.
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:** …
+- **What I changed:** …
+
+---
+
+## Turn 5
+**Time:** 2026-12-02 18:50 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+in claude cli, how do i manage sessions? I want to start multiple session at once and see the session list and hop between session. How can i do that?
+````
+
+### Response (AI, verbatim)
+````markdown
+This is from my own knowledge of Claude Code, not checked against your installed version. Run `claude --help` and `/help` to confirm the exact flags.
+
+**Several sessions at once**
+- Open one terminal per session and run `claude` in each. They are independent sessions and run side by side.
+- For this project, give each a different folder: the main checkout, or a worktree at `D:\VB2\KTPM\HW03-wt\<session>` (CLAUDE.md §12). Two sessions writing in the same folder will overwrite each other's files.
+
+**See the list and hop between sessions**
+- `claude --resume` (or `-r`) opens a picker of past sessions for the current folder. Pick one to continue it.
+- Inside a running session, `/resume` opens the same picker.
+- `claude --continue` (or `-c`) reopens the most recent session in the current folder.
+- `claude --resume <name or id>` jumps straight to one.
+- `/rename <name>` gives the current session a name, so the picker is easier to read. I believe `claude --name <name>` also sets it at start.
+
+**Limits**
+- Hopping means closing or leaving one session and resuming another. A terminal shows one session at a time, so use separate terminal windows or tabs if you want to see several together.
+- Sessions are listed per folder, so a worktree session appears only when you start `claude` inside that worktree folder.
+- `/clear` starts a fresh conversation in the same terminal. It doesn't switch sessions.
+
+**For `hw03-area-pipeline`:** that agent runs inside the chat that starts it. The simplest setup is one terminal for the main chat that starts it. Parallel areas work the same way, each in its own terminal and worktree.
+
+I haven't confirmed whether your version has a single view that lists all running sessions. Check `/help` for that.
+````
+
+### AI actions
+- Tools used: Bash (append this turn). No lookup of the CLI docs was made; the answer is from model knowledge and is labelled as such.
+- Files created / changed: this log (Turn 5).
+- Evidence produced: none.
 
 ### Human review
 - **Decision:** Pending *(Accepted / Edited / Rejected)*
