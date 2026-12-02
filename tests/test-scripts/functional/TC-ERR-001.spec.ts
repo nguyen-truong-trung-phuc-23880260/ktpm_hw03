@@ -15,7 +15,7 @@ test('TC-ERR-001: Unknown routes give a friendly 404 page without internal detai
       await expectNavbarAndFooter(page);
       const html = await page.content();
       expect.soft(INTERNAL_LEAK.test(html), `${url}: no stack trace / path / framework detail`).toBe(false);
-      messages.set(url, ((await page.locator('.alert').first().textContent().catch(() => null)) ?? '(no message)').trim());
+      messages.set(url, ((await page.locator('.alert').first().textContent({ timeout: 2000 }).catch(() => null)) ?? '(no message)').trim());
     });
   }
 

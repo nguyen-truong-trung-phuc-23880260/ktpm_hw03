@@ -25,7 +25,7 @@ test('TC-COMMENT-004: Special characters, emoji and Vietnamese text are stored a
         expect.soft(shown?.text, `${s.label}: displayed exactly as typed`).toBe(s.text);
         if (s.label.startsWith('markup')) {
           await expect.soft(
-            page.locator('div[style*="word-wrap"]').first().locator('b'),
+            page.locator('ul.list-unstyled > li').first().locator('b'),
             '<b> must be text, not rendered bold',
           ).toHaveCount(0);
         }

@@ -64,11 +64,12 @@ export async function getComments(page: Page): Promise<Comment[]> {
     lis.map((li) => {
       const form = li.querySelector('form') as HTMLFormElement | null;
       const m = form?.getAttribute('action')?.match(/\/comments\/(\d+)/);
-      const div = li.querySelector('div[style*="word-wrap"]') as HTMLElement | null;
-      const date = div?.querySelector('small')?.textContent?.trim() ?? '';
-      const clone = div?.cloneNode(true) as HTMLElement | undefined;
-      clone?.querySelector('small')?.remove();
-      const text = (clone?.textContent ?? '').replace(/\s*\(\s*\)\s*$/, '').trim();
+      // Works on both builds: the fixed build wraps the text in <div style="word-wrap">, the buggy build does not.
+      const date = li.querySelector('small')?.textContent?.trim() ?? '';
+      const clone = li.cloneNode(true) as HTMLElement;
+      clone.querySelector('form')?.remove();
+      clone.querySelector('small')?.remove();
+      const text = (clone.textContent ?? '').replace(/\s*\(\s*\)\s*$/, '').trim();
       const articleId = (form?.querySelector('input[name="articleId"]') as HTMLInputElement | null)?.value ?? '';
       return { id: m ? Number(m[1]) : -1, text, date, articleId };
     }),

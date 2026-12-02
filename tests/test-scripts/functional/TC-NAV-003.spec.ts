@@ -7,6 +7,8 @@ test('TC-NAV-003: Menu collapses to a working toggle on a narrow screen', {
 }, async ({ page }, testInfo) => {
   const toggle = page.locator('button.navbar-toggle');
   const links = page.locator('#mainMenu a');
+  // Bootstrap 3 ignores a toggle click while the menu is still animating, so wait for the transition to end.
+  const settled = () => expect(page.locator('.navbar-collapse')).not.toHaveClass(/collapsing/);
 
   await test.step('1200 px: inline menu, no toggle', async () => {
     await page.setViewportSize({ width: 1200, height: 800 });
@@ -31,6 +33,7 @@ test('TC-NAV-003: Menu collapses to a working toggle on a narrow screen', {
 
   await test.step('Open toggle → links appear → Register works', async () => {
     await toggle.click();
+    await settled();
     await expect.soft(links.first(), 'links visible after opening').toBeVisible();
     await links.filter({ hasText: 'Register' }).click();
     await expect.soft(page).toHaveURL(/\/register$/);
@@ -39,8 +42,10 @@ test('TC-NAV-003: Menu collapses to a working toggle on a narrow screen', {
   await test.step('Back → open → close again', async () => {
     await page.goBack();
     await toggle.click();
+    await settled();
     await expect.soft(links.first(), 'open').toBeVisible();
     await toggle.click();
+    await settled();
     await expect.soft(links.first(), 'closed again').toBeHidden();
   });
 });

@@ -26,7 +26,7 @@ test('TC-ARTICLE-001: Each article page shows matching content and its own page 
       const card = cards[art.id - 1];
       await expect.soft(page.locator('section h2').first(), `article ${art.id} heading matches Home card`).toHaveText(card?.title ?? art.title);
       await expect.soft(page.locator('.thumbnail img').first(), `article ${art.id} image matches Home card`).toHaveAttribute('src', card?.img ?? /.+/);
-      const body = (await page.locator('.text-justify').first().innerText()).trim();
+      const body = (await page.locator('section > div:not(.thumbnail)').first().innerText()).trim();
       expect.soft(body.length, `article ${art.id} body text present`).toBeGreaterThan(50);
       await expect.soft(page, `article ${art.id} browser-tab title`).toHaveTitle(art.title);
     });

@@ -10,7 +10,7 @@ test('TC-ARTICLE-002: Article text is well-formed and the brand name is written 
     await test.step(`article ${art.id}`, async () => {
       const res = await request.get(`/articles/${art.id}`);
       const html = await res.text();
-      const m = html.match(/<div class="text-justify">([\s\S]*?)<\/div>\s*<h3>Comments<\/h3>/);
+      const m = html.match(/<div(?: class="text-justify")?>([\s\S]*?)<\/div>\s*<h3>Comments<\/h3>/);
       expect.soft(m, `article ${art.id}: body block found`).not.toBeNull();
       const body = (m?.[1] ?? '').trim();
 

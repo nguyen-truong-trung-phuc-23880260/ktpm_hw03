@@ -27,7 +27,7 @@ test('TC-COMMENT-003: Comment length boundary (254 / 255 / 256 chars) and long u
 
     await test.step('Long unbroken text wraps inside its block', async () => {
       await page.goto('/articles/1');
-      const block = page.locator('div[style*="word-wrap"]', { hasText: '[HW03-TC-COMMENT-003-255]' }).first();
+      const block = page.locator('ul.list-unstyled > li', { hasText: '[HW03-TC-COMMENT-003-255]' }).first();
       const fits = await block.evaluate((el) => el.scrollWidth <= el.clientWidth + 1);
       expect.soft(fits, 'no overflow of the comment block').toBe(true);
       const pageFits = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);

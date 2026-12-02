@@ -119,8 +119,8 @@ At the end of each task or workflow (and whenever the student asks), the AI chec
 
 | Propose a… | When | How it is saved after approval |
 |---|---|---|
-| **Skill** | The session followed a multi-step procedure that is likely to repeat (e.g. "derive EP/BVA test cases for a form", "write a bug report from a failed run", "re-test a bug on the fixed build"), and the steps were refined by the student's feedback | In the Claude app: proposed with the skill-proposal card, the student saves it. In Claude Code: written to `.claude/skills/<skill-name>/SKILL.md` only after approval. Either way, add a row to the Skill registry below. |
-| **Rule** | The student corrected the AI, stated a preference, or a mistake happened that should never repeat (e.g. "always attach a screenshot for GUI fails") | Added to §6 *Learned rules* with an ID, the rule text, and the source session |
+| **Skill** | The session followed a multi-step procedure that is likely to repeat (e.g. "derive EP/BVA test cases for a form", "write a bug report from a failed run", "re-test a bug on the fixed build"), and the steps were refined by the student's feedback | Always saved **in this project**: written to `.claude/skills/<skill-name>/SKILL.md` after approval, in Claude Code and in the Claude app alike (in the app the skill-proposal card may also be shown, but the project file is the source of truth). Add a row to the Skill registry below. |
+| **Rule** | The student corrected the AI, stated a preference, or a mistake happened that should never repeat (e.g. "always attach a screenshot for GUI fails") | Added to §6 *Learned rules* in this file, with an ID, the rule text, and the source session |
 
 Guidelines:
 - Propose, never add silently. Give the name, a one-line purpose, and why this session qualifies.
@@ -131,9 +131,9 @@ Guidelines:
 - Record every proposal and the student's decision in the session log (*Skill / rule candidates*).
 
 ### Skill registry
-| Skill | Purpose | Source session | Status |
-|---|---|---|---|
-| hw03-session-log | Create/append the chat session log in `chat_sessions/` per §4 | 2026-12-01_project-foundation | Proposed |
+| Skill | Purpose | Location | Source session | Status |
+|---|---|---|---|---|
+| hw03-session-log | Create/append the chat session log in `chat_sessions/` per §4 | `.claude/skills/hw03-session-log/SKILL.md` | 2026-12-01_project-foundation | Saved in project (2026-12-02) |
 
 ---
 
@@ -145,6 +145,7 @@ Rules added from sessions. Format: `R-nn` · rule · source session · date adde
 |---|---|---|---|
 | R-01 | Use the student's folder structure and templates (§7); don't create new top-level folders without asking. | 2026-12-01_project-foundation | 2026-12-02 |
 | R-02 | Do not write to the shared SUT hosts (e.g. post or delete comments) during analysis or any other step without the student's explicit go-ahead; read-only observation is the default. | 2026-12-02_requirements-analysis-buggy-build | 2026-12-02 |
+| R-03 | Before filing a bug from an automated failure, check that the script's selectors match the buggy build's markup; list script problems separately from defects. | 2026-12-02_run-functional-buggy | 2026-12-02 |
 
 ---
 
@@ -195,6 +196,7 @@ Each area must state **what is out of scope** and why (e.g. no stress test to fa
 HW03/
 ├── CLAUDE.md                     # this file (README + AI instructions)
 ├── prompts.md                    # human scratchpad for drafting prompts
+├── .claude/skills/               # project skills, one folder per skill (§5)
 ├── chat_sessions/                # one log per chat session (§4)
 │   ├── README.md                 # session index
 │   ├── template.md
