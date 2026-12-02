@@ -32,6 +32,9 @@ Covers three steps for **one area only** (Functional, GUI, Usability, Security o
 3. Read `tests/test-runs/<build>-build/evidence/results-<build>.json` and the screenshots. Count passed / failed / skipped.
 4. **Triage every failure** into one of: **defect**, **script problem** (selector/markup, timing, wrong assumption), **environment/infrastructure** (e.g. an nginx error page before the app), or **needs student decision**. Confirm each suspicion with a read-only look at the page. Fix script problems, mark them *not re-run*, and re-run when possible. If a re-run is impossible, do the same checks by hand in a browser, label them "manual check, not a Playwright run" and save the observations in `tests/test-runs/<build>-build/evidence/manual-browser-checks_<build>_<date>.md`.
 5. Skipped write tests stay skipped until the student says otherwise.
+6. After any run that wrote to the SUT, read the data back and confirm no `[HW03-<TC-ID>]` data is left (rule R-05); delete leftovers by id (own data only) and report them at the gate. Do not assume the comment order: the buggy build lists oldest first, so search every page and delete by id.
+7. Locator reads (`innerText`, `getAttribute`, ...) on elements that may be absent need a short explicit timeout, or they block until the test timeout.
+8. Give each area its own result and report file names (suffix `-<area>` for non-functional areas, as in `playwright.config.ts`), so a run never overwrites another area's `results-<build>.json` or `playwright-report-<build>/`.
 
 ## 3. File bugs (gate: student reproduces each bug)
 1. Only for confirmed **defects** (R-03). Use `tests/bugs/template.md`; next free `BUG-nnn`; one bug per root cause (merge failures with the same cause, split different causes even in one test).

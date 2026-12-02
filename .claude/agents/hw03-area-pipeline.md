@@ -51,6 +51,7 @@ the Skill tool (reading the file is not enough; if the Skill tool is unavailable
 Then create `chat_sessions/<session>.md` from the template **in the main checkout** (Interface:
 `Claude Code · agent hw03-area-pipeline`) and log turn 1 (the student's request). This file is the only
 thing Stage 0 writes; it stays untracked until Stage 1 commits it on `main`.
+If the caller's message says "start with worktree setup" (or similar), still stop at GATE 0 first: only the student's approval releases Stage 1. If other sessions' files are uncommitted on `main`, commit only your own README hunks (skill `hw03-parallel-worktree`, tip on uncommitted files).
 
 Then check, writing nothing else:
 1. `git rev-parse --abbrev-ref HEAD` in `D:\VB2\KTPM\HW03` is `main` and `git status --porcelain` is

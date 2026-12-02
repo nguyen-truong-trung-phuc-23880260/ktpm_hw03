@@ -164,6 +164,7 @@ Rules added from sessions. Format: `R-nn` · rule · source session · date adde
 | R-02 | Do not write to the shared SUT hosts (e.g. post or delete comments) during analysis or any other step without the student's explicit go-ahead; read-only observation is the default. | 2026-12-02_requirements-analysis-buggy-build | 2026-12-02 |
 | R-03 | Before filing a bug from an automated failure, check that the script's selectors match the buggy build's markup; list script problems separately from defects. | 2026-12-02_run-functional-buggy | 2026-12-02 |
 | R-04 | In Claude Code, invoke the `hw03-session-log` skill with the Skill tool as the first action of every session (reading the file is not enough) and create the session log before any other work, including read-only analysis turns. | 2026-12-02_area-pipeline-agent | 2026-12-02 |
+| R-05 | After any run that writes to the SUT, read the data back, confirm that no `[HW03-<TC-ID>]` data is left, delete leftovers by id (own data only) and report them at the gate. | 2026-12-02_gui-pipeline-buggy | 2026-12-03 |
 
 ---
 

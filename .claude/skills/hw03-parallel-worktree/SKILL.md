@@ -103,6 +103,9 @@ At the end of the session (§4 step 3 done, session log complete):
 7. Other worktrees still running can pick up the merged work with `git merge main` on their
    branch, only if the student asks.
 
+## Tip: other sessions' uncommitted files on main
+If the main checkout has other sessions' uncommitted README rows or logs when you reserve your worktree, commit only your own hunks: build your version of `chat_sessions/README.md` from `git show HEAD:chat_sessions/README.md`, stage it with `git hash-object -w <file>` and `git update-index --cacheinfo 100644,<hash>,chat_sessions/README.md`, commit, then add the same rows to the working copy so it only differs by the other sessions' rows. Never commit or stash their files.
+
 ## Don'ts
 - Don't create the worktree inside `HW03/` (it would appear as a new top-level folder, R-01).
 - Don't run two sessions on the same area, or reuse another session's BUG range.

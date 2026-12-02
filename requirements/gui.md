@@ -35,3 +35,4 @@ Article 1 on a 375 px viewport: no horizontal overflow; justified text creates w
 
 ## Out of scope
 - Pixel-perfect comparison to a design (none exists); print/dark mode; browsers beyond Chrome/Edge/Firefox; real mobile devices.
+- NFR-GUI-13 (rendering equivalent in Chrome, Edge, Firefox): not tested, no test case. Out of scope by student decision on 2026-12-02 (session `2026-12-02_gui-pipeline-buggy`: no extra browser installs). Its result is unknown.

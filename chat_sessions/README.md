@@ -9,7 +9,6 @@ Add a row on `main` **before** creating the worktree; remove it when the branch 
 
 | Session | Branch | Folder | Owned area / paths | BUG range | Started by |
 |---|---|---|---|---|---|
-| 2026-12-02_gui-pipeline-buggy | `session/2026-12-02_gui-pipeline-buggy` | `D:/VB2/KTPM/HW03-wt/2026-12-02_gui-pipeline-buggy` | GUI area: `requirements/gui.md`, `tests/test-cases/gui/`, `tests/test-scripts/gui/` | BUG-021..BUG-040 | agent hw03-area-pipeline |
 | 2026-12-02_usability-pipeline-buggy | `session/2026-12-02_usability-pipeline-buggy` | `D:/VB2/KTPM/HW03-wt/2026-12-02_usability-pipeline-buggy` | Usability area: `requirements/usability.md`, `tests/test-cases/usability/`, `tests/test-scripts/usability/` | BUG-041..BUG-060 | agent hw03-area-pipeline |
 
 ## Sessions
@@ -26,5 +25,5 @@ Add a row on `main` **before** creating the worktree; remove it when the branch 
 | [2026-12-02_resume-session](2026-12-02_resume-session.md) | 2026-12-02 14:31 | Claude Sonnet 5.5 | Unclear – student typed "resume" | In progress | None yet |
 | [2026-12-02_gui-pipeline](2026-12-02_gui-pipeline.md) | 2026-12-02 21:35 | Claude Sonnet 5.5 | Start `hw03-area-pipeline` for the GUI area | In progress; waiting for build and session name | None yet |
 | [2026-12-02_usability-pipeline](2026-12-02_usability-pipeline.md) | 2026-12-02 21:38 | Claude Sonnet 5.5 | Run `hw03-area-pipeline` for Usability on the buggy build | In progress; agent session `2026-12-02_usability-pipeline-buggy` | None yet |
-| [2026-12-02_gui-pipeline-buggy](2026-12-02_gui-pipeline-buggy.md) | 2026-12-02 21:37 | Claude Sonnet 5.5 | 3-5. GUI area, buggy build, agent hw03-area-pipeline (worktree) | In progress | None yet |
+| [2026-12-02_gui-pipeline-buggy](2026-12-02_gui-pipeline-buggy.md) | 2026-12-02 21:37 | Claude Sonnet 5.5 | 3-5. GUI area, buggy build, agent hw03-area-pipeline (worktree) | GUI area on buggy build: 9 test cases (NFR-GUI-13 cross-browser out of scope), 9 scripts, run 3 passed / 6 failed, 9 draft bugs BUG-021..029 (not reproduced by the student); merged into main | Rule R-05 (approved); updates to skills hw03-automate-test-area and hw03-parallel-worktree and to the agent hw03-area-pipeline (approved) |
 | [2026-12-02_usability-pipeline-buggy](2026-12-02_usability-pipeline-buggy.md) | 2026-12-02 21:42 | Claude Sonnet 5.5 | 3-5. Usability area, buggy build, agent hw03-area-pipeline (worktree) | In progress | None yet |

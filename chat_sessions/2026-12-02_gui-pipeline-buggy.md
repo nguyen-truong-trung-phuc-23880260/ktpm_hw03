@@ -592,3 +592,62 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - **What I changed:**
 
 ---
+
+## Turn 8
+**Time:** 2026-12-03 08:40 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+Student's reply to Gate 5, word for word:
+
+1. confirm
+2. yes
+3. approve all
+4. merge approve
+continue
+
+(Main chat notes: 4 = approval of (a), the --no-ff merge of session/2026-12-02_gui-pipeline-buggy into main, resolving only the expected conflicts and stopping if anything else conflicts. Cleanup (b), removing the worktree and deleting the branch, was NOT answered, so do not do it; ask again after the merge. 2 = yes, set the case statuses in tests/test-cases/gui/ from the run. 3 = approve all four candidates; write them with real IDs on main only. Do not touch other sessions' uncommitted README rows. Report the merge result at the next gate.)
+````
+
+### Response (AI, verbatim)
+````markdown
+GATE 6 – Merge done (cleanup not done)
+
+The merge of `session/2026-12-02_gui-pipeline-buggy` into `main` is complete (merge commit `5fc7f94`, `--no-ff`). There were no conflicts at all, so I resolved nothing. The usability branch has not been merged yet, so the config/runner conflicts I expected will appear when it merges. Nothing was pushed.
+
+Done before the merge (on the branch, commit `858040e`)
+- Case statuses set from the run: TC-GUI-001 Fail / BUG-021..024; 002 Pass / None; 003 Fail / None (convention, not a defect); 004 Fail / BUG-025, 026; 005 Fail / BUG-027, 028; 006 Fail / None (accepted behaviour); 007 Fail / BUG-029; 008 Pass / None; 009 Pass / None.
+
+Done on `main` after the merge (committed as `merge 2026-12-02_gui-pipeline-buggy`)
+- `chat_sessions/README.md`: removed my row from *Active worktrees* (the usability row stays); finalised my session row (9 cases, 3 pass / 6 fail, 9 draft bugs, proposals). I changed only my own two lines and left other sessions' rows alone.
+- `CLAUDE.md` §6: added rule R-05 (after any write run, read the data back, confirm no `[HW03-<TC-ID>]` data is left, delete leftovers by id and report them). Source session `2026-12-02_gui-pipeline-buggy`, added 2026-12-03. R-05 was the next free ID.
+- Skill `hw03-automate-test-area`: added steps 6-8 (check leftovers per R-05 and do not assume comment order; short timeouts on locator reads; area-suffixed result/report file names).
+- Skill `hw03-parallel-worktree`: added a tip for committing only your own README hunks when other sessions' files are uncommitted.
+- Agent `hw03-area-pipeline`: added a note to stop at GATE 0 even if the caller says "start with worktree setup".
+- `requirements/gui.md`: added the NFR-GUI-13 out-of-scope line under *Out of scope*.
+- Other sessions' uncommitted files (`2026-12-02_gui-pipeline.md`, `2026-12-02_usability-pipeline.md`) were not touched.
+
+Left for you
+- Merged into `main`: 9 test cases, 9 scripts, BUG-021..029 (AI drafts, not reproduced by you), RUN-01-buggy.md with a `## GUI` section, evidence, log.
+- BUG-021..029 still need your reproduction before they are relied on (CLAUDE.md §7).
+- When the usability branch merges: resolve `playwright.config.ts` and `tests/test-scripts/run.js` by keeping its fuller version, add my two `test:gui:*` scripts to `package.json` if missing, and keep both sections of `RUN-01-buggy.md`.
+- The `chat_sessions/README.md` finalisation of the main chat's own sessions is not mine.
+
+Decisions needed
+1. Approval (b): remove the worktree `D:\VB2\KTPM\HW03-wt\2026-12-02_gui-pipeline-buggy` and delete the branch `session/2026-12-02_gui-pipeline-buggy` (`git worktree remove`, `git branch -d`, never forced)? It has no unmerged commits.
+
+To continue: reply "approve cleanup (b)" or "no".
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- In the worktree: set case statuses, commit 858040e. In the main checkout: `git merge --no-ff` (no conflicts, 5fc7f94); edited `chat_sessions/README.md` (my rows only), `CLAUDE.md` (R-05), `hw03-automate-test-area` and `hw03-parallel-worktree` skills, `hw03-area-pipeline` agent, `requirements/gui.md`; appended this turn to the log; committed on `main`.
+- Did not remove the worktree or delete the branch (no approval for (b)). Nothing pushed.
+
+### Human review
+- **Decision:** Pending
+- **What I checked and how:**
+- **What I changed:**
+
+---
