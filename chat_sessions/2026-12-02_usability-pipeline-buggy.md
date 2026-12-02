@@ -9,7 +9,7 @@
 | Interface | Claude Code · agent hw03-area-pipeline · worktree session/2026-12-02_usability-pipeline-buggy |
 | Human | |
 | Phase / task | `hw03-area-pipeline` for the usability area, buggy build: stages 0-3 (test cases, scripts) |
-| Related IDs | NFR-USA-01..15 |
+| Related IDs | NFR-USA-01..15 (05, 10, 15 not tested), TC-USA-001..008, BUG-041..044 (drafts), related BUG-001/003/004/005/006/010/011 |
 | Files created / changed | `chat_sessions/2026-12-02_usability-pipeline-buggy.md` (created), `chat_sessions/README.md` (worktree + index rows), `tests/test-cases/usability/TC-USA-001..010.md` (created; old 004 and 007 dropped, rest renumbered to 001..008), `tests/test-scripts/usability/*` (created), `playwright.config.ts`, `tests/test-scripts/run.js` (area option) |
 
 ## Session summary
@@ -323,6 +323,61 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - Tools used: Bash (one run of run.js --build=buggy --area=usability --allow-writes; one read-only diagnostic browser script for the hamburger; a re-run of TC-USA-006 only; curl GETs to check no test data was left), Read (screenshot), Edit/Python (script fix, config change).
 - Files created / changed: `tests/test-scripts/usability/TC-USA-006.spec.ts` (locator fix), `playwright.config.ts` (area suffix for results/report names), evidence files under `tests/test-runs/buggy-build/evidence/` (8 screenshots, results-buggy-usability.json, rerun json, playwright-report-buggy-usability/), this log. The tracked functional results-buggy.json and report were overwritten by the run and restored from git.
 - Evidence produced: see report. SUT writes: 2 comments created and deleted on article 2 (labels [HW03-TC-USA-003], [HW03-TC-USA-004]).
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 6
+**Time:** 2026-12-02 23:05 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+approve gate 3
+1. confirmed
+2. no
+3. referenced
+````
+(Relayed by the main chat, which added: "referenced" = reference the overlapping functional bugs instead of re-filing them; the student did not name the usability-only candidates, so draft the four identified (delete Cancel, accessible names/label/alt, no h1, "comeback" typo) as BUG-041.. and ask at the next gate whether TC-USA-005 should be split into 3 bugs; mark them draft; stop at the next gate.)
+
+### Response (AI, verbatim)
+````markdown
+GATE 3 approved, then GATE 4 – Bugs (usability, buggy build)
+
+Your answers applied: triage confirmed, no RUN-01-buggy.md section written, overlapping defects referenced and not re-filed. You did not name the usability-only candidates, so I drafted the four identified at gate 3 (reserved block BUG-041..060, 4 used). All four say "AI draft, not yet reproduced by the student", status New, area Usability, found in run RUN-01-buggy (file not written).
+
+| ID | Title | Severity / Priority | TC / requirement | Possible fixed-build note |
+|---|---|---|---|---|
+| BUG-041 | Clicking Cancel in the "Delete comment?" dialog still deletes the comment | High / P2 | TC-USA-004 / NFR-USA-06 | Probably fixed (the requirement notes the fixed build uses confirm() with preventDefault()) |
+| BUG-042 | Missing accessible names and alt text: delete buttons, comment field label, images, image links | Medium / P3 | TC-USA-005 / NFR-USA-07, 08, 09 | Requirement file records the same deviations on the fixed build: likely Not Fixed |
+| BUG-043 | Home and article pages have no h1 (headings start at h2) | Low / P4 | TC-USA-007 / NFR-USA-12 | Same on fixed build: likely Not Fixed |
+| BUG-044 | Typo "comeback" in the under-construction message on Register and Login | Low / P4 | TC-USA-002 / NFR-USA-03 | Same on fixed build: likely Not Fixed |
+
+Referenced, not re-filed (same root cause as existing functional drafts):
+- TC-USA-001: BUG-010 (Home always highlighted), BUG-011 (same title on every page)
+- TC-USA-002 (500 page for invalid article ids and the two wordings): BUG-001
+- TC-USA-008 (pager): BUG-003 (Next concatenates), BUG-004 (Prev enabled on page 1), BUG-005 (invalid page values), BUG-006 (last/beyond-last, no message)
+These bugs should list TC-USA-001/002/008 as additional related cases at merge or in the traceability matrix (phase 7); I did not edit those files (not my area).
+
+Not filed: TC-USA-006 (script problem, fixed, passed); TC-USA-003 passed.
+
+Decisions needed
+1. BUG-042 is one draft covering three findings (delete button name, label association, alt/link names). Split it into 3 bugs (BUG-042..044 would then shift; the typo and h1 become 045/046) or keep it as one?
+2. Reproduce each of the four bugs yourself (steps are in the files). Approving this gate means you did, or you accept them as drafts.
+3. Anything wrong with the severities?
+
+To continue: reply "approve gate 4" (and answer 1).
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- Tools used: Read (template, BUG-010 as format reference), Write (4 bug files), Bash (log, commit).
+- Files created / changed: `tests/bugs/BUG-041.md` .. `BUG-044.md` (created, drafts), this log.
+- Evidence produced: references to existing screenshots and results-buggy-usability.json; nothing newly executed.
 
 ### Human review
 - **Decision:** Pending *(Accepted / Edited / Rejected)*
