@@ -121,7 +121,7 @@ Assumptions: expected results rest on the requirement file only; no tool (axe/Li
 
 Decisions needed
 1. Review each case. Any to merge, split, drop or reword?
-2. Is one case per three-part a11y check (TC-USA-006 with 3 requirements) OK, or split it?
+2. Is it OK that TC-USA-006 covers 3 a11y requirements in one case, or split it?
 3. Are the judgement items (TC-USA-002, 003, 004 step 3, 007 zoom/mobile) to be automated partly or left as manual steps?
 
 To continue: reply "approve gate 1" (or a list of changes).
