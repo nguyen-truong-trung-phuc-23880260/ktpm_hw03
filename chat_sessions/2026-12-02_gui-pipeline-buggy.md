@@ -237,3 +237,32 @@ GATE 3 – Results: see the report delivered to the main chat (run on the buggy 
 - **What I changed:**
 
 ---
+
+## Turn 6
+**Time:** 2026-12-03 07:30 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+Student's reply to Gate 3, word for word:
+
+approve gate 3
+1. 006 is not defect, 003 is a convention, 004 defect, 005 defect
+2. use my 1. decisions, otherwise, you decide
+
+(Main chat note: decision 3 (write results into RUN-01-buggy.md as a ## GUI section) was not answered, so keep the default: do not write it yet and ask again at the next gate. Per the student's decisions: TC-GUI-006 is not a defect (so no bug for group g; record it as an accepted/observed behaviour), TC-GUI-003 is a convention, not a defect. Groups a, b, c, d, e (004), f (005) and h (007) are for you to draft as BUG-021 onward, and you decide merge/split of those. Draft only, as the next stage says; report at the next gate.)
+````
+
+### Response (AI, verbatim)
+````markdown
+GATE 4 – Bugs: see the report delivered to the main chat (9 AI-draft bugs BUG-021..BUG-029 in tests/bugs/; none reproduced by the student). The verbatim text is in the hand-back message and will replace this pointer at the next gate.
+````
+
+### AI actions
+- Wrote 9 draft bug files BUG-021..BUG-029 (reserved range BUG-021..040) in the worktree. No RUN file, test-case status or matrix change. No further requests to the SUT.
+
+### Human review
+- **Decision:** Pending
+- **What I checked and how:**
+- **What I changed:**
+
+---
