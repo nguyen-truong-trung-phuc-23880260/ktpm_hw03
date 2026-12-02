@@ -72,6 +72,8 @@ When working in this project, the AI must:
 - **Keep IDs consistent** (§7) so that traceability holds across all documents.
 - **Propose skills and rules** when a session qualifies (§5).
 - **Follow the Learned rules** in §6; they have the same weight as this section.
+- **Check for a worktree.** If the current branch is `session/<name>` (not `main`), this is a parallel
+  session: follow §12 and the `hw03-parallel-worktree` skill.
 - Write in clear English Markdown; keep tables readable.
 
 ---
@@ -107,6 +109,9 @@ How the AI logs:
 4. **Human review** – the student fills the *Human review* block of each turn (Accepted / Edited /
    Rejected + what was checked). The AI leaves it as `Pending`.
 
+In a parallel session (git worktree, §12) the index row is added on `main` when the worktree is created
+and finalised when it is merged; the worktree session itself only writes its own log file.
+
 If a session happens somewhere the AI cannot write files (e.g. a plain chat with no folder access),
 the student copies the conversation into a log file using the same template and notes
 `Logged manually` in the header.
@@ -136,6 +141,16 @@ Guidelines:
 | hw03-session-log | Create/append the chat session log in `chat_sessions/` per §4 | `.claude/skills/hw03-session-log/SKILL.md` | 2026-12-01_project-foundation | Saved in project (2026-12-02) |
 | hw03-automate-test-area | For ONE student-chosen test area: write Playwright scripts, run them on a chosen build, draft bug reports | `.claude/skills/hw03-automate-test-area/SKILL.md` | 2026-12-02_run-functional-buggy | Saved in project, awaiting student review (2026-12-02) |
 | hw03-test-case-writer | For ONE student-chosen requirement area: check its requirements file has no `Assumed expectation` rows, then write test cases into `tests/test-cases/<area>/` | `.claude/skills/hw03-test-case-writer/SKILL.md` | 2026-12-02_functional-test-cases | Saved in project (2026-12-02) |
+| hw03-parallel-worktree | Start, work in, and merge back a parallel chat session in its own git worktree (§12) | `.claude/skills/hw03-parallel-worktree/SKILL.md` | 2026-12-02_parallel-worktrees | Saved in project, awaiting student review (2026-12-02) |
+
+### Agent registry
+Project agents (`.claude/agents/<name>.md`) chain several skills, but stay **gated**: they stop after
+each step and wait for the student (§2, §7). The main chat relays each gate report to the student
+unchanged and sends their reply back to the agent word for word, so the agent can log both (§4).
+
+| Agent | Purpose | Required inputs (from the student) | Location | Source session | Status |
+|---|---|---|---|---|---|
+| hw03-area-pipeline | For ONE area: own worktree → test cases → scripts → run on ONE build → draft bugs → merge to `main`, with a gate after every stage | `area`, `build` (`buggy`/`fixed`), `session` name | `.claude/agents/hw03-area-pipeline.md` | 2026-12-02_area-pipeline-agent | Saved in project, awaiting student review (2026-12-02) |
 
 ---
 
@@ -199,8 +214,9 @@ HW03/
 ├── CLAUDE.md                     # this file (README + AI instructions)
 ├── prompts.md                    # human scratchpad for drafting prompts
 ├── .claude/skills/               # project skills, one folder per skill (§5)
+├── .claude/agents/               # project agents, one file per agent (§5 Agent registry)
 ├── chat_sessions/                # one log per chat session (§4)
-│   ├── README.md                 # session index
+│   ├── README.md                 # session index + active worktrees (§12)
 │   ├── template.md
 │   └── YYYY-MM-DD_<topic>.md
 ├── requirements/
@@ -254,6 +270,11 @@ HW03/
 
 ---
 
+Parallel-session worktrees live **outside** the repo, in the sibling folder `../HW03-wt/<session-name>/`
+(§12), so they never add a top-level folder here.
+
+---
+
 ## 11. Definition of Done
 
 - [ ] Every requirement has at least one test case; no redundant test cases
@@ -263,3 +284,22 @@ HW03/
 - [ ] Traceability Matrix and Test Summary Report reflect actual run results
 - [ ] Every chat session logged; every turn has a human review entry
 - [ ] AI Audit Report complete and built from `chat_sessions/`
+
+---
+
+## 12. 🤖 Parallel sessions (git worktrees)
+
+Several chat sessions may run at the same time, each in its own **git worktree**: a separate folder
+`D:\VB2\KTPM\HW03-wt\<session-name>` checked out on branch `session/<session-name>`, merged back
+into `main` when the session ends. Full procedure: skill `hw03-parallel-worktree`.
+
+| Rule | Why |
+|---|---|
+| Use a worktree only when two or more sessions **write** at the same time; otherwise work in the main checkout. | Keeps the normal flow simple. |
+| Each parallel session owns **one disjoint area** (test area or module), recorded in `chat_sessions/README.md` → *Active worktrees* before the worktree is created. | Prevents two sessions editing the same files. |
+| Each parallel session gets a **reserved BUG-nnn block** (20 IDs) in the same table; `R-nn` is never assigned in a worktree (`R-??` until merge). | Keeps IDs unique (§10) across branches. |
+| In a worktree, **don't edit** `CLAUDE.md` or the session table in `chat_sessions/README.md`; record proposals in the session log. They are written on `main` at merge. | These are the files every session touches; editing them only on `main` avoids merge conflicts. |
+| Shared run files (`RUN-nn-<build>.md`) are written per area section only. | Lets git merge them cleanly. |
+| §9 load limits apply to **all running sessions together**; performance tests run only when no other session is testing the same host. | Parallel chats multiply load on the shared SUT. |
+| Phase 7 and 8 deliverables are produced on `main` after all worktrees are merged. | They summarise everything. |
+| Merging, removing worktrees and deleting branches is done only with the student's go-ahead; human gates (§7) still apply in every session. | §2 Human Review. |

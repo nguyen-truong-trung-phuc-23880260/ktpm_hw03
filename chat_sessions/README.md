@@ -2,6 +2,17 @@
 
 One row per chat session. Rules for logging are in `CLAUDE.md` §4; the log format is `template.md`.
 
+## Active worktrees
+
+Parallel sessions currently running in their own git worktree (CLAUDE.md §12, skill `hw03-parallel-worktree`).
+Add a row on `main` **before** creating the worktree; remove it when the branch is merged.
+
+| Session | Branch | Folder | Owned area / paths | BUG range | Started by |
+|---|---|---|---|---|---|
+| *(none)* | | | | | |
+
+## Sessions
+
 | Session | Started (UTC+07) | Model(s) | Phase / task | Outcome | Skills / rules proposed |
 |---|---|---|---|---|---|
 | [2026-12-01_project-foundation](2026-12-01_project-foundation.md) | 2026-12-01 20:31 | Claude Opus 5.5 | Setup – CLAUDE.md, AI workflow, logging, templates | CLAUDE.md + templates + session log format created | Skill `hw03-session-log` (proposed), Rule R-01 (added) |
@@ -9,3 +20,5 @@ One row per chat session. Rules for logging are in `CLAUDE.md` §4; the log form
 | [2026-12-02_functional-test-cases](2026-12-02_functional-test-cases.md) | 2026-12-02 01:05 | Claude Sonnet 5.5 | 3. Test design – functional test cases | 21 functional test cases covering 37 FRs, `Not Run` | Skill `hw03-test-case-writer` (approved, saved) |
 | [2026-12-02_functional-test-scripts](2026-12-02_functional-test-scripts.md) | 2026-12-02 01:20 | Claude Sonnet 5.5 | 4. Execution prep – Playwright scripts for functional TCs | 21 Playwright scripts + runner written, not installed or run | None proposed |
 | [2026-12-02_run-functional-buggy](2026-12-02_run-functional-buggy.md) | 2026-12-02 15:28 | Claude Sonnet 5.5 | 4/5. Execution + defect reporting – functional, buggy build | Student ran scripts on buggy build: 3 passed, 13 failed, 5 skipped; 13 draft bugs (BUG-001..013); 8 scripts fixed, not re-run; 5 tests re-checked manually in the built-in browser | Rule R-03 (approved); skill hw03-automate-test-area (awaiting review) |
+| [2026-12-02_parallel-worktrees](2026-12-02_parallel-worktrees.md) | 2026-12-02 17:35 | Claude Opus 5.5 | Setup – parallel chat sessions with git worktrees | Skill + CLAUDE.md §12 + Active worktrees table added; tested on a throwaway clone, not committed | Skill `hw03-parallel-worktree` (saved on request, awaiting review) |
+| [2026-12-02_area-pipeline-agent](2026-12-02_area-pipeline-agent.md) | 2026-12-02 ~18:15 | Claude Opus 5.5 | Setup – gated agent `hw03-area-pipeline` (one area, own worktree, merge back) | Agent file + CLAUDE.md §5 Agent registry row written; not run yet | None (choices built into the agent) |
