@@ -4,21 +4,22 @@
 |---|---|
 | Session name | 2026-12-02_usability-pipeline-buggy *(same as the file name)* |
 | Started | 2026-12-02 21:42 (UTC+07) |
-| Ended | |
+| Ended | 2026-12-02 23:20 (UTC+07) (merge pending) |
 | Model(s) | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Interface | Claude Code · agent hw03-area-pipeline · worktree session/2026-12-02_usability-pipeline-buggy |
 | Human | |
 | Phase / task | `hw03-area-pipeline` for the usability area, buggy build: stages 0-3 (test cases, scripts) |
-| Related IDs | NFR-USA-01..15 (05, 10, 15 not tested), TC-USA-001..008, BUG-041..044 (drafts), related BUG-001/003/004/005/006/010/011 |
+| Related IDs | NFR-USA-01..15 (05, 10, 15 not tested), TC-USA-001..008, BUG-041..046 (drafts), related BUG-001/003/004/005/006/010/011 |
 | Files created / changed | `chat_sessions/2026-12-02_usability-pipeline-buggy.md` (created), `chat_sessions/README.md` (worktree + index rows), `tests/test-cases/usability/TC-USA-001..010.md` (created; old 004 and 007 dropped, rest renumbered to 001..008), `tests/test-scripts/usability/*` (created), `playwright.config.ts`, `tests/test-scripts/run.js` (area option) |
 
 ## Session summary
-*(filled at the end)*
+Ran the gated area pipeline for Usability on the buggy build: 8 test cases for 12 of 15 NFR-USA requirements (TC-USA-004 and 007 of the first draft dropped by the student, so NFR-USA-05, 10, 15 are not tested; the rest renumbered), 8 Playwright scripts, one run (1 passed, 7 failed; after a script-problem fix TC-USA-006 passed, final 2 passed / 6 failed) including two write tests approved by the student. Six usability bug drafts were written (BUG-041..046); failures that repeat functional bugs (BUG-001/003/004/005/006/010/011) are referenced, not re-filed. Student changes: drop 2 cases, renumber, split BUG-042 into three, manual judgement checks.
 
 ## Skill / rule candidates
 | Type | Proposed name / rule text | Why this session qualifies | Human decision |
 |---|---|---|---|
-| None yet | | | |
+| Rule | R-??: a test run (or `playwright test --list`) of one area must never overwrite another area's tracked evidence; non-functional areas write `results-<build>-<area>.json` and `playwright-report-<build>-<area>`. Source: the first usability run and a `--list` call overwrote the tracked functional results. | A mistake happened that should not repeat | Pending |
+| Skill update | hw03-automate-test-area: document `--area=`, the area-suffixed result files, and that `--list` writes reporter files. | Procedure refined during this session | Pending |
 
 ---
 
@@ -378,6 +379,91 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - Tools used: Read (template, BUG-010 as format reference), Write (4 bug files), Bash (log, commit).
 - Files created / changed: `tests/bugs/BUG-041.md` .. `BUG-044.md` (created, drafts), this log.
 - Evidence produced: references to existing screenshots and results-buggy-usability.json; nothing newly executed.
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 7
+**Time:** 2026-12-02 23:20 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+1. split
+2. I confirmed those bugs
+3. ok
+approve gate 4
+````
+(Relayed by the main chat, which added: split BUG-042 into three (042 delete-button names, 043 label association, 044 alt/link names), shift h1 to BUG-045 and typo to BUG-046, update cross references; the student states they reproduced the bugs and accepts the severities; then continue to the merge stage and stop at the merge gate with a clear plan, since merging needs the student's go-ahead.)
+
+### Response (AI, verbatim)
+````markdown
+GATE 4 approved, then GATE 5 – Merge (usability, buggy build)
+
+Gate 4 follow-up done: BUG-042 was split as you asked (mapping from the earlier numbers: the combined BUG-042 is now BUG-042 delete-button names, BUG-043 label association, BUG-044 alt/link names; the h1 bug moved from BUG-043 to BUG-045; the typo bug from BUG-044 to BUG-046). Files tests/bugs/BUG-041..046.md all exist; earlier turns of this log keep the old numbers as history. You reported reproducing the bugs and accepted the severities (recorded as reported by you; the files still say AI draft).
+
+Final bug list (reserved block BUG-041..060, 6 used)
+| ID | Title | Severity |
+|---|---|---|
+| BUG-041 | Cancel in the delete dialog still deletes the comment (TC-USA-004) | High / P2 |
+| BUG-042 | Delete buttons have no accessible name (TC-USA-005) | Medium / P3 |
+| BUG-043 | Comment label not associated with the input (TC-USA-005) | Medium / P3 |
+| BUG-044 | Images without alt, image-only links without a name (TC-USA-005) | Medium / P3 |
+| BUG-045 | No h1 on Home and article pages (TC-USA-007) | Low / P4 |
+| BUG-046 | Typo "comeback" on Register and Login (TC-USA-002) | Low / P4 |
+Referenced, not re-filed: BUG-001, 003, 004, 005, 006, 010, 011.
+
+Session log finished (summary, related IDs, files, candidates). Everything is committed on session/2026-12-02_usability-pipeline-buggy.
+
+What will be merged (git merge --no-ff into main)
+- tests/test-cases/usability/TC-USA-001..008.md (8 cases, 12 of 15 NFR-USA covered)
+- tests/test-scripts/usability/ (_helpers.ts, 8 specs)
+- tests/bugs/BUG-041..046.md
+- tests/test-runs/buggy-build/evidence/: TC-USA-001..008 screenshots, results-buggy-usability.json, results-buggy-usability_rerun-TC-USA-006.json, playwright-report-buggy-usability/
+- playwright.config.ts and tests/test-scripts/run.js (area option, area-suffixed result names)
+- chat_sessions/2026-12-02_usability-pipeline-buggy.md
+No RUN-01-buggy.md section was written (your decision).
+
+Expected conflicts
+- playwright.config.ts: the GUI branch also changed testDir to use AREA (`process.env.AREA || 'functional'`). Mine does the same through a validated `area` constant plus the result-name suffix. Resolution: keep my version (superset) after checking the GUI one relies on nothing else.
+- tests/test-scripts/run.js: both add --area. GUI validates with a regex, mine does not. Resolution: keep one --area block and the GUI regex check.
+- package.json: only the GUI branch edits it (test:gui:* scripts); no conflict. I can add test:usability:buggy/fixed scripts on main after the merge if you want.
+- chat_sessions/README.md and the session table: edited only on main (see below). No RUN file conflicts (I wrote none).
+- Evidence folder: if the GUI branch overwrote the tracked functional results-buggy.json or playwright-report-buggy, that will conflict or silently replace functional evidence; I will check and show you both versions rather than choose.
+
+Post-merge edits on main (after your approval)
+- README: remove my Active worktrees row; finalise my session row (outcome, rule/skill proposals).
+- CLAUDE.md: add approved rule(s) with a real R-nn.
+
+Change needed outside my owned area (not done from the worktree)
+1. Traceability / phase 7: NFR-USA-05, 10, 15 = "Not tested – dropped by student at gate 1" (no test case).
+2. Traceability: TC-USA-001, 002, 008 as additional related cases of BUG-010/011, BUG-001, BUG-003..006.
+3. Functional bug files BUG-001/003/004/005/006/010/011 were not edited.
+4. requirements/usability.md was not edited.
+5. Test-case files keep status Not Run (no statuses changed); updating them to the latest result is up to you.
+
+Skill / rule candidates (also in the log)
+- Rule R-??: a run (or even `playwright test --list`) of one area must not overwrite another area's tracked evidence; non-functional areas write results-<build>-<area>.json and playwright-report-<build>-<area>.
+- Skill update: hw03-automate-test-area should mention `--area=`, the area-suffixed result files, and warn that `--list` writes reporter files.
+
+Decisions needed (two separate approvals)
+(a) Merge session/2026-12-02_usability-pipeline-buggy into main now?
+(b) After the merge, remove the worktree D:\VB2\KTPM\HW03-wt\2026-12-02_usability-pipeline-buggy and delete the branch (git worktree remove, git branch -d; never forced)?
+Also: do you approve the rule candidate above for CLAUDE.md, and the package.json test:usability scripts?
+
+To continue: reply "approve merge (a)" and/or "approve removal (b)", plus your answers on the rule and scripts.
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- Tools used: Bash (file renames, split script, read-only diff of the GUI worktree to predict conflicts, git commit), Write.
+- Files created / changed: `tests/bugs/BUG-042..046.md` (split/renumbered), this log (summary, related IDs, files, candidates, Turn 7).
+- Evidence produced: none new.
+- Note: the student reports they reproduced the bugs (reported by the student, not verified by me).
 
 ### Human review
 - **Decision:** Pending *(Accepted / Edited / Rejected)*
