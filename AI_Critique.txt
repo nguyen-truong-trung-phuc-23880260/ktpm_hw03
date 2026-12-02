@@ -18,4 +18,4 @@ Giai đoạn đầu rất quan trọng, cần làm chậm để quản lý cách
 Cần đưa ra các yêu cầu về việc assumption của AI ngay từ đầu để tránh hallucination.
 Yêu cầu AI confirm với human bất cứ khi nào không chắc chắn, tránh để AI assumpt.
 
-project github: https://github.com/nguyen-truong-trung-phuc-23880260/ktpm_hw03
+  project github: https://github.com/nguyen-truong-trung-phuc-23880260/ktpm_hw03
