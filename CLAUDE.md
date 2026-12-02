@@ -135,6 +135,7 @@ Guidelines:
 |---|---|---|---|---|
 | hw03-session-log | Create/append the chat session log in `chat_sessions/` per §4 | `.claude/skills/hw03-session-log/SKILL.md` | 2026-12-01_project-foundation | Saved in project (2026-12-02) |
 | hw03-automate-test-area | For ONE student-chosen test area: write Playwright scripts, run them on a chosen build, draft bug reports | `.claude/skills/hw03-automate-test-area/SKILL.md` | 2026-12-02_run-functional-buggy | Saved in project, awaiting student review (2026-12-02) |
+| hw03-test-case-writer | For ONE student-chosen requirement area: check its requirements file has no `Assumed expectation` rows, then write test cases into `tests/test-cases/<area>/` | `.claude/skills/hw03-test-case-writer/SKILL.md` | 2026-12-02_functional-test-cases | Saved in project (2026-12-02) |
 
 ---
 
