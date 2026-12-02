@@ -10,6 +10,7 @@ Add a row on `main` **before** creating the worktree; remove it when the branch 
 | Session | Branch | Folder | Owned area / paths | BUG range | Started by |
 |---|---|---|---|---|---|
 | 2026-12-02_gui-pipeline-buggy | `session/2026-12-02_gui-pipeline-buggy` | `D:/VB2/KTPM/HW03-wt/2026-12-02_gui-pipeline-buggy` | GUI area: `requirements/gui.md`, `tests/test-cases/gui/`, `tests/test-scripts/gui/` | BUG-021..BUG-040 | agent hw03-area-pipeline |
+| 2026-12-02_usability-pipeline-buggy | `session/2026-12-02_usability-pipeline-buggy` | `D:/VB2/KTPM/HW03-wt/2026-12-02_usability-pipeline-buggy` | Usability area: `requirements/usability.md`, `tests/test-cases/usability/`, `tests/test-scripts/usability/` | BUG-041..BUG-060 | agent hw03-area-pipeline |
 
 ## Sessions
 
@@ -23,4 +24,7 @@ Add a row on `main` **before** creating the worktree; remove it when the branch 
 | [2026-12-02_parallel-worktrees](2026-12-02_parallel-worktrees.md) | 2026-12-02 17:35 | Claude Opus 5.5 | Setup – parallel chat sessions with git worktrees | Skill + CLAUDE.md §12 + Active worktrees table added; tested on a throwaway clone, not committed | Skill `hw03-parallel-worktree` (saved on request, awaiting review) |
 | [2026-12-02_area-pipeline-agent](2026-12-02_area-pipeline-agent.md) | 2026-12-02 ~18:15 | Claude Opus 5.5 | Setup – gated agent `hw03-area-pipeline` (one area, own worktree, merge back) | Agent file + CLAUDE.md §5 Agent registry row written; not run yet | None (choices built into the agent) |
 | [2026-12-02_resume-session](2026-12-02_resume-session.md) | 2026-12-02 14:31 | Claude Sonnet 5.5 | Unclear – student typed "resume" | In progress | None yet |
+| [2026-12-02_gui-pipeline](2026-12-02_gui-pipeline.md) | 2026-12-02 21:35 | Claude Sonnet 5.5 | Start `hw03-area-pipeline` for the GUI area | In progress; waiting for build and session name | None yet |
+| [2026-12-02_usability-pipeline](2026-12-02_usability-pipeline.md) | 2026-12-02 21:38 | Claude Sonnet 5.5 | Run `hw03-area-pipeline` for Usability on the buggy build | In progress; agent session `2026-12-02_usability-pipeline-buggy` | None yet |
 | [2026-12-02_gui-pipeline-buggy](2026-12-02_gui-pipeline-buggy.md) | 2026-12-02 21:37 | Claude Sonnet 5.5 | 3-5. GUI area, buggy build, agent hw03-area-pipeline (worktree) | In progress | None yet |
+| [2026-12-02_usability-pipeline-buggy](2026-12-02_usability-pipeline-buggy.md) | 2026-12-02 21:42 | Claude Sonnet 5.5 | 3-5. Usability area, buggy build, agent hw03-area-pipeline (worktree) | In progress | None yet |
