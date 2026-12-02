@@ -1,4 +1,4 @@
-# TC-GUI-007: Existing comments render with aligned delete icon, uniform dates and no overflow
+# TC-GUI-007: Long and unbroken comment text wraps inside the comment area
 
 > Draft by AI (session 2026-12-02_gui-pipeline-buggy) – needs review. Nothing has been executed.
 
@@ -6,27 +6,27 @@
 NFR-GUI-10
 
 ## Module / Test type / Technique
-GUI / GUI / Checklist (alignment, formatting) on existing data; the write part of NFR-GUI-10 is TC-GUI-008
+GUI / GUI / Error guessing (boundary: 255-character maxlength, text without spaces)
 
 ## Preconditions
 - Run on both builds: buggy `https://nodejs1.ttbhanh.com` and fixed `https://nodejs1-fixed.ttbhanh.com` (`<base>` below = the build under test).
-- Read-only: existing comments (written by other testers) are only read.
+- **Writes to the SUT: needs the student's explicit go-ahead (R-02)**; run only with `--allow-writes`.
+- Test label prefix `[HW03-TC-GUI-007]` on every comment posted; delete only the comments this case created.
 
 ## Test data
 | Field | Value |
 |---|---|
-| Pages | `/articles/1?page=1`, `/articles/1?page=2`, `/articles/2` |
-| Viewports | 375×812, 1280×800 |
+| Comment A | `[HW03-TC-GUI-007] ` + 230 × `W` (one unbroken word, total ≤ 255) |
+| Comment B | `[HW03-TC-GUI-007] ` + repeated words up to 255 characters |
+| Article / viewports | `/articles/5`; 375×812 and 1280×800 |
 
 ## Test steps
-1. Open each page and look at every comment row: position of the ✕ icon relative to the text, date format, empty comments, comments containing escaped markup.
-2. Compare the date format and style across all rows.
-3. Check no comment text runs outside its container at 375 px.
+1. Post comment A on `/articles/5`; load the page and check wrapping at both viewports (horizontal scroll, overflow, overlap with ✕).
+2. Post comment B and repeat the check.
+3. Delete both comments created by this case (confirm dialog OK).
 
 ## Expected result
-- The ✕ icon is aligned with its comment text in each row.
-- Date style is uniform on all rows.
-- No text overflows the comment area; empty comments do not break the row layout.
+Long text wraps within the comment area at both viewports; no horizontal scroll, overlap or cut-off; the ✕ icon stays aligned.
 
 ## Status / Related bugs
 Not Run / None

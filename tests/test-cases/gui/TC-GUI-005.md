@@ -1,32 +1,35 @@
-# TC-GUI-005: Typography is consistent across pages
+# TC-GUI-005: Pager shows current page and disabled Prev/Next correctly
 
 > Draft by AI (session 2026-12-02_gui-pipeline-buggy) – needs review. Nothing has been executed.
 
 ## Requirement ID
-NFR-GUI-07
+NFR-GUI-09
 
 ## Module / Test type / Technique
-GUI / GUI / Checklist (consistency): compare computed styles of equivalent elements across page types
+GUI / GUI / Boundary value analysis on the page parameter (first, middle, last, beyond last): the pager renders differently at the boundaries
 
 ## Preconditions
 - Run on both builds: buggy `https://nodejs1.ttbhanh.com` and fixed `https://nodejs1-fixed.ttbhanh.com` (`<base>` below = the build under test).
 - Read-only: no data is written to the SUT.
+- Article 1 has several comment pages (at least 4 on the fixed build; verify the count on the build under test).
 
 ## Test data
 | Field | Value |
 |---|---|
-| Pages | `/`, `/articles/1`, `/articles/3`, `/register`, `/login`, `/no-such-page` |
-| Elements | page heading (h1/h2), body text, links, navbar items, footer |
+| Pages | `/articles/1?page=1`, `?page=2`, `?page=3`, the last real page, `?page=999` |
+| Single-page article | `/articles/4` |
 
 ## Test steps
-1. On each page record the heading levels used (h1/h2/…) and the computed font-family, font-size and colour of the main heading and body text.
-2. Compare the same element type across pages.
-3. Record whether the declared font is the one actually rendered.
+1. Open each URL and look at the pager: which number is highlighted, and whether Prev/Next are visibly greyed out and not clickable where there is no target.
+2. Find the last real page of article 1 (follow Next) and check whether Next is disabled there.
+3. Open `/articles/4` and check no pager is shown.
 
 ## Expected result
-Equivalent elements use the same heading level, size, font and colour on all pages; the rendered font matches the declared one.
+- The current page number is visibly highlighted.
+- Prev is visibly disabled on page 1 and Next on the last page.
+- No pager on single-page articles.
 
-> Note: the requirements list h1 70 px on Register/Login versus h2 25 px elsewhere, no h1 on Home, and an unloaded declared font as things to verify. The expected result follows the consistency checklist, not the fixed build.
+> Note: the last-page Next state was not observed on the fixed build, and the `page=999` pager showed Next enabled (FR-COMMENT-12). The last page number is found while running.
 
 ## Status / Related bugs
 Not Run / None

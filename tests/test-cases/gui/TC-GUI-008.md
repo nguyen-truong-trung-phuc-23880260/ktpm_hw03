@@ -1,32 +1,29 @@
-# TC-GUI-008: Long and unbroken comment text wraps inside the comment area
+# TC-GUI-008: Error pages keep the site layout with a readable alert
 
 > Draft by AI (session 2026-12-02_gui-pipeline-buggy) – needs review. Nothing has been executed.
 
 ## Requirement ID
-NFR-GUI-10
+NFR-GUI-12
 
 ## Module / Test type / Technique
-GUI / GUI / Error guessing (boundary: 255-character maxlength, text without spaces)
+GUI / GUI / Equivalence Partitioning on error types (unknown route, invalid article id): one representative per class
 
 ## Preconditions
 - Run on both builds: buggy `https://nodejs1.ttbhanh.com` and fixed `https://nodejs1-fixed.ttbhanh.com` (`<base>` below = the build under test).
-- **Writes to the SUT: needs the student's explicit go-ahead (R-02)**; run only with `--allow-writes`.
-- Test label prefix `[HW03-TC-GUI-008]` on every comment posted; delete only the comments this case created.
+- Read-only: no data is written to the SUT.
 
 ## Test data
 | Field | Value |
 |---|---|
-| Comment A | `[HW03-TC-GUI-008] ` + 230 × `W` (one unbroken word, total ≤ 255) |
-| Comment B | `[HW03-TC-GUI-008] ` + repeated words up to 255 characters |
-| Article / viewports | `/articles/5`; 375×812 and 1280×800 |
+| Unknown route | `/no-such-page` |
+| Invalid article | `/articles/6` |
 
 ## Test steps
-1. Post comment A on `/articles/5`; load the page and check wrapping at both viewports (horizontal scroll, overflow, overlap with ✕).
-2. Post comment B and repeat the check.
-3. Delete both comments created by this case (confirm dialog OK).
+1. Open each URL and compare the page with a normal page: navbar, footer, fonts.
+2. Check the message shows in a red alert, centred and readable (contrast, size).
 
 ## Expected result
-Long text wraps within the comment area at both viewports; no horizontal scroll, overlap or cut-off; the ✕ icon stays aligned.
+Both pages show the usual navbar and footer and a readable red centred alert message.
 
 ## Status / Related bugs
 Not Run / None

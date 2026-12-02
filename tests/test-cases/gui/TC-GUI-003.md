@@ -1,12 +1,12 @@
-# TC-GUI-003: Responsive layout at mobile, tablet and desktop viewports
+# TC-GUI-003: Fixed navbar does not cover page content
 
 > Draft by AI (session 2026-12-02_gui-pipeline-buggy) – needs review. Nothing has been executed.
 
 ## Requirement ID
-NFR-GUI-04, NFR-GUI-05, NFR-GUI-08
+NFR-GUI-06
 
 ## Module / Test type / Technique
-GUI / GUI (responsive) / Boundary value analysis on Bootstrap 3 breakpoints (767/768 px, 1199/1200 px) plus a viewport matrix: layouts break at breakpoint edges
+GUI / GUI / Checklist (layout, overlap) with a viewport matrix: the navbar height differs between desktop and collapsed mobile
 
 ## Preconditions
 - Run on both builds: buggy `https://nodejs1.ttbhanh.com` and fixed `https://nodejs1-fixed.ttbhanh.com` (`<base>` below = the build under test).
@@ -15,22 +15,18 @@ GUI / GUI (responsive) / Boundary value analysis on Bootstrap 3 breakpoints (767
 ## Test data
 | Field | Value |
 |---|---|
-| Viewports (w×h) | 375×812, 767×1024, 768×1024, 1199×800, 1200×800, 1280×800 |
-| Pages | `/`, `/articles/1`, `/articles/4`, `/register`, `/no-such-page` |
+| Viewports | 375×812, 768×1024, 1280×800 |
+| Pages | `/`, `/articles/1`, `/register`, `/login`, `/no-such-page` |
 
 ## Test steps
-1. For each viewport open each page.
-2. Record: horizontal scroll present (`scrollWidth > clientWidth`)? any text or image overlapping or cut off?
-3. On Home record the card grid (columns, aligned tops, image sizes and spacing between cards).
-4. At 375 and 767 px check the navbar shows the hamburger toggle; click it and check the menu opens with all links. At 768 px and above check the full menu shows.
-5. On article pages at 375 px look at the justified body text and record uneven word spacing or hard-to-read lines.
+1. For each viewport and page load the page scrolled to the top.
+2. Compare the bottom edge of the navbar with the top edge of the first content element (heading, first card, first paragraph, alert) using bounding boxes; also look at a screenshot.
+3. Open the hamburger menu at 375 px and check it does not hide the page title.
 
 ## Expected result
-- No horizontal scroll, overlap or cut-off at any viewport (NFR-GUI-05).
-- Card grid is aligned with consistent image sizes and spacing and reflows at each breakpoint (NFR-GUI-04).
-- Hamburger appears below 768 px and works; body text stays readable on narrow screens (NFR-GUI-08).
+The first content element starts at or below the navbar's bottom edge; title and first paragraph are fully visible without scrolling.
 
-> Note: exact column counts per breakpoint and the "readable" threshold for justified text are not specified; the case records them and the student judges. The fixed build was seen with wide word gaps at 375 px (requirement evidence for NFR-GUI-08).
+> Note: the requirements flag a possible overlap (body padding-top 50px vs logo height 130px with negative margin) as "verify"; no result is assumed.
 
 ## Status / Related bugs
 Not Run / None

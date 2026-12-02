@@ -141,3 +141,35 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - **What I changed:**
 
 ---
+
+## Turn 3
+**Time:** 2026-12-02 21:58 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+Student's reply to Gate 1, word for word:
+
+1. merge 002 into 001
+2. no, remove this one
+3. 003, 005 is okay, remove 010
+continue
+
+(Main chat note: I read "remove this one" and "remove 010" as removing TC-GUI-010 (cross-browser). Please keep requirement coverage honest: NFR-GUI-13 will have no test case, so list it as an explicit out-of-scope item/gap with the reason, and renumber or keep IDs as your procedure says, then report at the next gate.)
+````
+
+### Response (AI, verbatim)
+````markdown
+(see the GATE 1 (revised) report: the same text was delivered to the main chat)
+````
+
+### AI actions
+- Merged old TC-GUI-002 into TC-GUI-001 (now NFR-GUI-01, 02, 03, 11); deleted old TC-GUI-010 (cross-browser); renumbered the rest contiguously (old 003..009,011 -> 002..009; the write case is now TC-GUI-007, label `[HW03-TC-GUI-007]`).
+- Gap recorded: NFR-GUI-13 has no case (out of scope by student decision).
+- Nothing executed.
+
+### Human review
+- **Decision:** Pending
+- **What I checked and how:**
+- **What I changed:**
+
+---
