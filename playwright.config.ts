@@ -24,7 +24,8 @@ if (!BUILDS[build]) {
 const evidenceDir = `tests/test-runs/${build}-build/evidence`;
 
 export default defineConfig({
-  testDir: './tests/test-scripts/functional',
+  // AREA (set by run.js --area=) picks the spec folder under tests/test-scripts; default functional.
+  testDir: `./tests/test-scripts/${process.env.AREA || 'functional'}`,
   testMatch: /TC-.*\.spec\.ts/,
   // Low volume on a shared server (CLAUDE.md §9): one worker, no retries (a retry would hide a real failure).
   workers: 1,

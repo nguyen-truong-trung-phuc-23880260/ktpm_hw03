@@ -6,7 +6,9 @@
   "scripts": {
     "test:buggy": "node tests/test-scripts/run.js --build=buggy",
     "test:fixed": "node tests/test-scripts/run.js --build=fixed",
-    "test:both": "node tests/test-scripts/run.js --build=both"
+    "test:both": "node tests/test-scripts/run.js --build=both",
+    "test:gui:buggy": "node tests/test-scripts/run.js --area=gui --build=buggy",
+    "test:gui:fixed": "node tests/test-scripts/run.js --area=gui --build=fixed"
   },
   "devDependencies": {
     "@playwright/test": "^1.50.0"

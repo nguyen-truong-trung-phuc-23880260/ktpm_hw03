@@ -173,3 +173,35 @@ continue
 - **What I changed:**
 
 ---
+
+## Turn 4
+**Time:** 2026-12-02 22:20 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+Student's reply to revised Gate 1, word for word:
+
+approve for write cases
+1. confirmed
+2. no
+continue
+
+(Main chat note: I read "approve for write cases" as the go-ahead for write case TC-GUI-007 on the buggy build (R-02), limited to its own [HW03-TC-GUI-007] comments, deleting only those. Gap NFR-GUI-13 handling is confirmed. Proceed to stage 3: scripts only, nothing run until the next gate.)
+````
+
+### Response (AI, verbatim)
+````markdown
+GATE 2 – Scripts: see the report delivered to the main chat (9 specs TC-GUI-001..009 in tests/test-scripts/gui/, helpers re-export ../functional/_helpers, AREA support added to playwright.config.ts, run.js and package.json; `playwright test --list` shows 9 tests; nothing run). The full text is in the hand-back message; this log holds a summary because the report was finalised after the log was written (to be corrected at the next gate).
+````
+
+### AI actions
+- Read the real buggy markup with read-only GETs (/, /articles/5, /register, /no-such-page, 4 image URLs).
+- Wrote 9 specs + `_helpers.ts` in `tests/test-scripts/gui/`; edited `playwright.config.ts` (testDir from AREA), `tests/test-scripts/run.js` (--area), `package.json` (test:gui:* scripts).
+- Syntax check (strip-types) and `playwright test --list`: ok. Nothing run against the SUT.
+
+### Human review
+- **Decision:** Pending
+- **What I checked and how:**
+- **What I changed:**
+
+---
