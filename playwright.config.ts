@@ -20,11 +20,18 @@ if (!BUILDS[build]) {
   );
 }
 
+// Test area (folder under tests/test-scripts/). Set by run.js --area=<area>; default keeps the original functional behaviour.
+const AREAS = ['functional', 'gui', 'usability', 'security', 'performance'];
+const area = (process.env.AREA ?? 'functional').toLowerCase();
+if (!AREAS.includes(area)) {
+  throw new Error(`AREA must be one of ${AREAS.join(', ')} (got "${process.env.AREA ?? ''}").`);
+}
+
 // Evidence of a run goes to tests/test-runs/<build>-build/evidence/ (buggy-build | fixed-build).
 const evidenceDir = `tests/test-runs/${build}-build/evidence`;
 
 export default defineConfig({
-  testDir: './tests/test-scripts/functional',
+  testDir: `./tests/test-scripts/${area}`,
   testMatch: /TC-.*\.spec\.ts/,
   // Low volume on a shared server (CLAUDE.md §9): one worker, no retries (a retry would hide a real failure).
   workers: 1,
@@ -45,5 +52,5 @@ export default defineConfig({
     // Screenshots are taken by the `evidence` fixture in functional/_helpers.ts with the project's naming scheme.
     screenshot: 'off',
   },
-  metadata: { build, baseURL: BUILDS[build] },
+  metadata: { build, area, baseURL: BUILDS[build] },
 });

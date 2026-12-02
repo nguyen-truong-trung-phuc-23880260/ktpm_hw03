@@ -8,9 +8,9 @@
 | Model(s) | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Interface | Claude Code · agent hw03-area-pipeline · worktree session/2026-12-02_usability-pipeline-buggy |
 | Human | |
-| Phase / task | `hw03-area-pipeline` for the usability area, buggy build: stages 0-2 (test cases) |
+| Phase / task | `hw03-area-pipeline` for the usability area, buggy build: stages 0-3 (test cases, scripts) |
 | Related IDs | NFR-USA-01..15 |
-| Files created / changed | `chat_sessions/2026-12-02_usability-pipeline-buggy.md` (created), `chat_sessions/README.md` (worktree + index rows), `tests/test-cases/usability/TC-USA-001..010.md` (created; 004 and 007 later dropped) |
+| Files created / changed | `chat_sessions/2026-12-02_usability-pipeline-buggy.md` (created), `chat_sessions/README.md` (worktree + index rows), `tests/test-cases/usability/TC-USA-001..010.md` (created; old 004 and 007 dropped, rest renumbered to 001..008), `tests/test-scripts/usability/*` (created), `playwright.config.ts`, `tests/test-scripts/run.js` (area option) |
 
 ## Session summary
 *(filled at the end)*
@@ -131,7 +131,7 @@ Main chat: relay this report to the student unchanged and send back their reply 
 
 ### AI actions
 - Tools used: Bash (git status/worktree/commit, npm ci, coverage script), Read, Write.
-- Files created / changed: `chat_sessions/README.md` on main (Active worktrees row BUG-041..060 + index row, committed with this log as "reserve worktree 2026-12-02_usability-pipeline-buggy"); worktree created; `tests/test-cases/usability/TC-USA-001..010.md` (created; 004 and 007 later dropped); this log (Interface field, Turn 2).
+- Files created / changed: `chat_sessions/README.md` on main (Active worktrees row BUG-041..060 + index row, committed with this log as "reserve worktree 2026-12-02_usability-pipeline-buggy"); worktree created; `tests/test-cases/usability/TC-USA-001..010.md` (created; old 004 and 007 dropped, rest renumbered to 001..008), `tests/test-scripts/usability/*` (created), `playwright.config.ts`, `tests/test-scripts/run.js` (area option); this log (Interface field, Turn 2).
 - Evidence produced: none (nothing executed).
 
 ### Human review
@@ -192,6 +192,74 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - Tools used: Bash (git rm of TC-USA-004 and TC-USA-007, coverage check), Edit of this log.
 - Files created / changed: `tests/test-cases/usability/TC-USA-004.md`, `TC-USA-007.md` (deleted); this log.
 - Evidence produced: none (nothing executed).
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 4
+**Time:** 2026-12-02 22:30 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+1. record the dropping
+2. renumber
+aprove gate 1
+````
+(Relayed by the main chat, which added: "renumber" = the 8 remaining cases become TC-USA-001..008 in order; "record the dropping" = note NFR-USA-05, 10, 15 as "Not tested – dropped by student at gate 1" for phase 7; then continue to the scripts stage and stop at its gate.)
+
+### Response (AI, verbatim)
+````markdown
+GATE 1 approved, then GATE 2 – Scripts (usability, buggy build)
+
+Gate 1 follow-up done
+- Renumbered the 8 remaining cases: old 001, 002, 003, 005, 006, 008, 009, 010 are now TC-USA-001..008 (files, titles, [HW03-TC-USA-nnn] labels and cross references updated; earlier turns of this log keep the old numbers as history). Mapping: 005->004, 006->005, 008->006, 009->007, 010->008.
+- Recorded for phase 7: NFR-USA-05, NFR-USA-10, NFR-USA-15 = "Not tested – dropped by student at gate 1" (no test case; the traceability matrix needs a note, requirements/usability.md was not edited).
+
+Scripts written (nothing has been run yet)
+Folder tests/test-scripts/usability/: _helpers.ts (re-exports the functional helpers + delete/lookup helpers that search all comment pages), TC-USA-001..008.spec.ts, one per case, titles start with the TC ID, expect.soft, requirement annotations, evidence screenshots through the existing fixture.
+| Script | Requirements | Tag |
+|---|---|---|
+| TC-USA-001 navigation, cues | NFR-USA-01, 02 | read-only |
+| TC-USA-002 messages | NFR-USA-03, 14 | read-only |
+| TC-USA-003 feedback after post | NFR-USA-04 | write (skipped without --allow-writes) |
+| TC-USA-004 delete confirm/cancel | NFR-USA-06 | write (skipped without --allow-writes) |
+| TC-USA-005 accessible names/labels/alt | NFR-USA-07, 08, 09 | read-only |
+| TC-USA-006 keyboard/focus | NFR-USA-11 | read-only |
+| TC-USA-007 headings | NFR-USA-12 | read-only |
+| TC-USA-008 pager | NFR-USA-13 | read-only |
+
+Buggy-build markup read (read-only GETs, R-03). Selectors were written against it, expectations come from the requirements, not from the build. Observed on buggy: every page has <title>"NodeJS Website"; Home is highlighted on every page; delete button is a plain submit button with a jQuery click handler (confirm) and no aria-label; comment input has no id; images have no alt; no h1 on Home/articles; article list is oldest first; /articles/0 and /articles/abc return 500 "Internal Server Error!"; ?page=999 shows odd pager numbers and Next "?page=9991". These will likely show up as failures at stage 4 and still need triage (defect vs script problem) with you.
+
+Shared-file edits (area-labelled, small)
+- playwright.config.ts: testDir now `./tests/test-scripts/${area}` from env AREA (default functional, validated list); `area` added to metadata.
+- tests/test-scripts/run.js: new `--area=` option (default functional), passes AREA to Playwright; header/log text updated.
+- Not touched: package.json. Check: `playwright test --list` shows 8 usability tests with AREA=usability and still 21 functional tests by default. The GUI worktree may edit the same two files, so expect a conflict at merge; I will keep both areas working.
+
+Checks and assumptions
+- Syntax check (node --experimental-strip-types --check) passed for all 8 specs and the helper; the Playwright listing compiled them.
+- Assumed (not from requirements): TC-USA-006 approximates "visible focus" by a non-none outline or box-shadow on the focused element, the real visibility stays a manual judgement; TC-USA-002 checks only a known typo list ("comeback"), clarity of wording is manual; TC-USA-008 walks article 1 pages up to 30 GETs to find the last page.
+- Judgement parts stay manual as you chose.
+- Nothing has been run yet.
+
+Decisions needed
+1. Approve the scripts? Any to change?
+2. Write tests (TC-USA-003 and TC-USA-004, --allow-writes): you said "you can do write cases". Confirm they may run now on the buggy build (they post then delete one comment each on article 2, labelled [HW03-TC-USA-003/004])? Default if you do not confirm: they stay skipped.
+3. Run command I will use: `node tests/test-scripts/run.js --build=buggy --area=usability [--allow-writes]` from the worktree.
+
+To continue: reply "approve gate 2" (and say yes or no to the write tests).
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- Tools used: Bash (renumber script, curl read-only GETs of the buggy build, playwright --list, syntax checks), Write/Edit.
+- Files created / changed: `tests/test-cases/usability/TC-USA-001..008.md` (renumbered), `tests/test-scripts/usability/_helpers.ts` and `TC-USA-001..008.spec.ts` (created), `playwright.config.ts` and `tests/test-scripts/run.js` (area option), this log.
+- Evidence produced: none (nothing run). Temporary HTML copies of buggy pages kept only in the scratch temp folder.
+- Phase 7 note: NFR-USA-05, NFR-USA-10, NFR-USA-15 = "Not tested – dropped by student at gate 1".
 
 ### Human review
 - **Decision:** Pending *(Accepted / Edited / Rejected)*
