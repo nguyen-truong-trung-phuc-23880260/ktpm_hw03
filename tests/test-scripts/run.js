@@ -16,6 +16,7 @@ const { spawnSync } = require('child_process');
 
 const argv = process.argv.slice(2);
 let build = '';
+let area = 'functional';
 let allowWrites = false;
 const passthrough = [];
 let rest = false;
@@ -23,10 +24,15 @@ for (const a of argv) {
   if (rest) passthrough.push(a);
   else if (a === '--') rest = true;
   else if (a.startsWith('--build=')) build = a.slice('--build='.length).toLowerCase();
+  else if (a.startsWith('--area=')) area = a.slice('--area='.length).toLowerCase();
   else if (a === '--allow-writes') allowWrites = true;
   else passthrough.push(a);
 }
 
+if (!/^[a-z]+$/.test(area)) {
+  console.error('--area must be a folder name under tests/test-scripts (e.g. functional, gui)');
+  process.exit(2);
+}
 const builds = build === 'both' ? ['buggy', 'fixed'] : [build];
 if (!builds.every((b) => b === 'buggy' || b === 'fixed')) {
   console.error('Usage: node tests/test-scripts/run.js --build=buggy|fixed|both [--allow-writes] [-- <playwright args>]');
@@ -35,8 +41,8 @@ if (!builds.every((b) => b === 'buggy' || b === 'fixed')) {
 
 let exit = 0;
 for (const b of builds) {
-  console.log(`\n=== Running functional tests against the ${b.toUpperCase()} build${allowWrites ? ' (writes allowed)' : ''} ===`);
-  const env = { ...process.env, BUILD: b, ALLOW_WRITES: allowWrites ? '1' : '0' };
+  console.log(`\n=== Running ${area} tests against the ${b.toUpperCase()} build${allowWrites ? ' (writes allowed)' : ''} ===`);
+  const env = { ...process.env, BUILD: b, AREA: area, ALLOW_WRITES: allowWrites ? '1' : '0' };
   const isWin = process.platform === 'win32';
   const r = spawnSync(isWin ? 'npx.cmd' : 'npx', ['playwright', 'test', ...passthrough], {
     stdio: 'inherit',
