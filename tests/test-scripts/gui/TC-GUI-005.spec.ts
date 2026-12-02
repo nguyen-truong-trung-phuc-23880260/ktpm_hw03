@@ -5,7 +5,9 @@ test('TC-GUI-005: Pager shows current page and disabled Prev/Next correctly', {
   annotation: [{ type: 'requirement', description: 'NFR-GUI-09' }],
   tag: '@read-only',
 }, async ({ page }, testInfo) => {
-  const activeText = async () => (await page.locator('ul.pagination li.active').first().innerText().catch(() => '')).trim();
+  test.setTimeout(120_000); // script fix after run 1: walking ~20-30 comment pages needs more than the 60 s default
+  // Script fix after run 2: innerText() waits for the element, so a pager without an active item blocked until the test timeout.
+  const activeText = async () => (await page.locator('ul.pagination li.active').first().innerText({ timeout: 2000 }).catch(() => '')).trim();
 
   const { last } = await walkPages(page, 1); // at most 40 GETs
   annotate(testInfo, 'observation', `article 1: last non-empty comment page = ${last}`);

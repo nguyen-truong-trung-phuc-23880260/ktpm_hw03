@@ -4,7 +4,8 @@
       "C:\\Program Files\\nodejs\\node.exe",
       "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\node_modules\\@playwright\\test\\cli.js",
       "test",
-      "--list"
+      "-g",
+      "TC-GUI-005"
     ],
     "configFile": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\playwright.config.ts",
     "rootDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_gui-pipeline-buggy/tests/test-scripts/gui",
@@ -19,7 +20,8 @@
     "maxFailures": 0,
     "metadata": {
       "build": "buggy",
-      "baseURL": "https://nodejs1.ttbhanh.com"
+      "baseURL": "https://nodejs1.ttbhanh.com",
+      "actualWorkers": 1
     },
     "preserveOutput": "always",
     "projects": [
@@ -29,7 +31,8 @@
         "retries": 0,
         "metadata": {
           "build": "buggy",
-          "baseURL": "https://nodejs1.ttbhanh.com"
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
         },
         "id": "",
         "name": "",
@@ -50,7 +53,8 @@
         "retries": 0,
         "metadata": {
           "build": "buggy",
-          "baseURL": "https://nodejs1.ttbhanh.com"
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
         },
         "name": "",
         "testDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui",
@@ -106,166 +110,6 @@
   },
   "suites": [
     {
-      "title": "TC-GUI-001.spec.ts",
-      "file": "TC-GUI-001.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "TC-GUI-001: Page content: images, favicon, no raw markup, consistent spelling",
-          "ok": true,
-          "tags": [
-            "read-only"
-          ],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "requirement",
-                  "description": "NFR-GUI-01, NFR-GUI-02, NFR-GUI-03, NFR-GUI-11",
-                  "location": {
-                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
-                    "line": 6,
-                    "column": 1
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "d21669fb62b628060428-9d20f9b403e79034db97",
-          "file": "TC-GUI-001.spec.ts",
-          "line": 6,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "TC-GUI-002.spec.ts",
-      "file": "TC-GUI-002.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "TC-GUI-002: Responsive layout at mobile, tablet and desktop viewports",
-          "ok": true,
-          "tags": [
-            "read-only"
-          ],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "requirement",
-                  "description": "NFR-GUI-04, NFR-GUI-05, NFR-GUI-08",
-                  "location": {
-                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
-                    "line": 7,
-                    "column": 1
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "c0f46c208bd736147440-49c5a608771109dc0dc9",
-          "file": "TC-GUI-002.spec.ts",
-          "line": 7,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "TC-GUI-003.spec.ts",
-      "file": "TC-GUI-003.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "TC-GUI-003: Fixed navbar does not cover page content",
-          "ok": true,
-          "tags": [
-            "read-only"
-          ],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "requirement",
-                  "description": "NFR-GUI-06",
-                  "location": {
-                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts",
-                    "line": 18,
-                    "column": 1
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "b8b3a6297a057b4f5844-eafae51149a28e20557f",
-          "file": "TC-GUI-003.spec.ts",
-          "line": 18,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "TC-GUI-004.spec.ts",
-      "file": "TC-GUI-004.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "TC-GUI-004: Typography is consistent across pages",
-          "ok": true,
-          "tags": [
-            "read-only"
-          ],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "requirement",
-                  "description": "NFR-GUI-07",
-                  "location": {
-                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
-                    "line": 6,
-                    "column": 1
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "6886bd12bf227b7e9f58-1bfe49affabdd2b71b7b",
-          "file": "TC-GUI-004.spec.ts",
-          "line": 6,
-          "column": 1
-        }
-      ]
-    },
-    {
       "title": "TC-GUI-005.spec.ts",
       "file": "TC-GUI-005.spec.ts",
       "column": 0,
@@ -273,13 +117,13 @@
       "specs": [
         {
           "title": "TC-GUI-005: Pager shows current page and disabled Prev/Next correctly",
-          "ok": true,
+          "ok": false,
           "tags": [
             "read-only"
           ],
           "tests": [
             {
-              "timeout": 60000,
+              "timeout": 120000,
               "annotations": [
                 {
                   "type": "requirement",
@@ -289,13 +133,230 @@
                     "line": 4,
                     "column": 1
                   }
+                },
+                {
+                  "type": "observation",
+                  "description": "article 1: last non-empty comment page = 19"
+                },
+                {
+                  "type": "observation",
+                  "description": "page=999: Prev enabled, Next enabled"
                 }
               ],
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11950,
+                  "error": {
+                    "message": "Error: page 1: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m",
+                    "stack": "Error: page 1: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                      "column": 85,
+                      "line": 20
+                    },
+                    "snippet": " \u001b[90m 18 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m`page ${n}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 19 |\u001b[39m       \u001b[36mawait\u001b[39m openArticle(page\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m n)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m activeText()\u001b[33m,\u001b[39m \u001b[32m`page ${n}: current page number highlighted`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(n))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'page 1: Prev disabled'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m last) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Next'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n} (last): Next disabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m>\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n}: Prev enabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'enabled'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 85,
+                        "line": 20
+                      },
+                      "message": "Error: page 1: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n  18 |     await test.step(`page ${n}`, async () => {\n  19 |       await openArticle(page, 1, n);\n> 20 |       expect.soft(await activeText(), `page ${n}: current page number highlighted`).toBe(String(n));\n     |                                                                                     ^\n  21 |       if (n === 1) expect.soft(await pagerItemState(page, 'Prev'), 'page 1: Prev disabled').toBe('disabled');\n  22 |       if (n === last) expect.soft(await pagerItemState(page, 'Next'), `page ${n} (last): Next disabled`).toBe('disabled');\n  23 |       if (n > 1) expect.soft(await pagerItemState(page, 'Prev'), `page ${n}: Prev enabled`).toBe('enabled');\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 93,
+                        "line": 21
+                      },
+                      "message": "Error: page 1: Prev disabled\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7mdis\u001b[27mabled\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7men\u001b[27mabled\"\u001b[39m\n\n  19 |       await openArticle(page, 1, n);\n  20 |       expect.soft(await activeText(), `page ${n}: current page number highlighted`).toBe(String(n));\n> 21 |       if (n === 1) expect.soft(await pagerItemState(page, 'Prev'), 'page 1: Prev disabled').toBe('disabled');\n     |                                                                                             ^\n  22 |       if (n === last) expect.soft(await pagerItemState(page, 'Next'), `page ${n} (last): Next disabled`).toBe('disabled');\n  23 |       if (n > 1) expect.soft(await pagerItemState(page, 'Prev'), `page ${n}: Prev enabled`).toBe('enabled');\n  24 |     });\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:21:93\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 85,
+                        "line": 20
+                      },
+                      "message": "Error: page 2: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"2\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n  18 |     await test.step(`page ${n}`, async () => {\n  19 |       await openArticle(page, 1, n);\n> 20 |       expect.soft(await activeText(), `page ${n}: current page number highlighted`).toBe(String(n));\n     |                                                                                     ^\n  21 |       if (n === 1) expect.soft(await pagerItemState(page, 'Prev'), 'page 1: Prev disabled').toBe('disabled');\n  22 |       if (n === last) expect.soft(await pagerItemState(page, 'Next'), `page ${n} (last): Next disabled`).toBe('disabled');\n  23 |       if (n > 1) expect.soft(await pagerItemState(page, 'Prev'), `page ${n}: Prev enabled`).toBe('enabled');\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 85,
+                        "line": 20
+                      },
+                      "message": "Error: page 3: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"3\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n  18 |     await test.step(`page ${n}`, async () => {\n  19 |       await openArticle(page, 1, n);\n> 20 |       expect.soft(await activeText(), `page ${n}: current page number highlighted`).toBe(String(n));\n     |                                                                                     ^\n  21 |       if (n === 1) expect.soft(await pagerItemState(page, 'Prev'), 'page 1: Prev disabled').toBe('disabled');\n  22 |       if (n === last) expect.soft(await pagerItemState(page, 'Next'), `page ${n} (last): Next disabled`).toBe('disabled');\n  23 |       if (n > 1) expect.soft(await pagerItemState(page, 'Prev'), `page ${n}: Prev enabled`).toBe('enabled');\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 85,
+                        "line": 20
+                      },
+                      "message": "Error: page 19: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"19\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n  18 |     await test.step(`page ${n}`, async () => {\n  19 |       await openArticle(page, 1, n);\n> 20 |       expect.soft(await activeText(), `page ${n}: current page number highlighted`).toBe(String(n));\n     |                                                                                     ^\n  21 |       if (n === 1) expect.soft(await pagerItemState(page, 'Prev'), 'page 1: Prev disabled').toBe('disabled');\n  22 |       if (n === last) expect.soft(await pagerItemState(page, 'Next'), `page ${n} (last): Next disabled`).toBe('disabled');\n  23 |       if (n > 1) expect.soft(await pagerItemState(page, 'Prev'), `page ${n}: Prev enabled`).toBe('enabled');\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 106,
+                        "line": 22
+                      },
+                      "message": "Error: page 19 (last): Next disabled\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7mdis\u001b[27mabled\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7men\u001b[27mabled\"\u001b[39m\n\n  20 |       expect.soft(await activeText(), `page ${n}: current page number highlighted`).toBe(String(n));\n  21 |       if (n === 1) expect.soft(await pagerItemState(page, 'Prev'), 'page 1: Prev disabled').toBe('disabled');\n> 22 |       if (n === last) expect.soft(await pagerItemState(page, 'Next'), `page ${n} (last): Next disabled`).toBe('disabled');\n     |                                                                                                          ^\n  23 |       if (n > 1) expect.soft(await pagerItemState(page, 'Prev'), `page ${n}: Prev enabled`).toBe('enabled');\n  24 |     });\n  25 |   }\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:22:106\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 84,
+                        "line": 31
+                      },
+                      "message": "Error: page 999: Next disabled\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"enabled\"\u001b[39m\n\n  29 |     // Assumed expectation: beyond the last page Next is disabled as on the last page (not stated in the requirement).\n  30 |     annotate(testInfo, 'observation', `page=999: Prev ${await pagerItemState(page, 'Prev')}, Next ${await pagerItemState(page, 'Next')}`);\n> 31 |     expect.soft(await pagerItemState(page, 'Next'), 'page 999: Next disabled').not.toBe('enabled');\n     |                                                                                    ^\n  32 |   });\n  33 |\n  34 |   await test.step('single-page article', async () => {\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:31:84\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:27:3"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 87,
+                        "line": 36
+                      },
+                      "message": "Error: /articles/4: no pager\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n  34 |   await test.step('single-page article', async () => {\n  35 |     await openArticle(page, 4);\n> 36 |     expect.soft(await page.locator('ul.pagination').count(), '/articles/4: no pager').toBe(0);\n     |                                                                                       ^\n  37 |   });\n  38 | });\n  39 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:36:87\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:34:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "page 1",
+                      "duration": 2149,
+                      "error": {
+                        "message": "Error: page 1: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m",
+                        "stack": "Error: page 1: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                          "column": 85,
+                          "line": 20
+                        },
+                        "snippet": " \u001b[90m 18 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m`page ${n}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 19 |\u001b[39m       \u001b[36mawait\u001b[39m openArticle(page\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m n)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m activeText()\u001b[33m,\u001b[39m \u001b[32m`page ${n}: current page number highlighted`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(n))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'page 1: Prev disabled'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m last) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Next'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n} (last): Next disabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m>\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n}: Prev enabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'enabled'\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "page 2",
+                      "duration": 2143,
+                      "error": {
+                        "message": "Error: page 2: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"2\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m",
+                        "stack": "Error: page 2: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"2\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                          "column": 85,
+                          "line": 20
+                        },
+                        "snippet": " \u001b[90m 18 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m`page ${n}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 19 |\u001b[39m       \u001b[36mawait\u001b[39m openArticle(page\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m n)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m activeText()\u001b[33m,\u001b[39m \u001b[32m`page ${n}: current page number highlighted`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(n))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'page 1: Prev disabled'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m last) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Next'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n} (last): Next disabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m>\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n}: Prev enabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'enabled'\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "page 3",
+                      "duration": 2160,
+                      "error": {
+                        "message": "Error: page 3: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"3\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m",
+                        "stack": "Error: page 3: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"3\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                          "column": 85,
+                          "line": 20
+                        },
+                        "snippet": " \u001b[90m 18 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m`page ${n}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 19 |\u001b[39m       \u001b[36mawait\u001b[39m openArticle(page\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m n)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m activeText()\u001b[33m,\u001b[39m \u001b[32m`page ${n}: current page number highlighted`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(n))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'page 1: Prev disabled'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m last) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Next'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n} (last): Next disabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m>\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n}: Prev enabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'enabled'\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "page 19",
+                      "duration": 2152,
+                      "error": {
+                        "message": "Error: page 19: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"19\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m",
+                        "stack": "Error: page 19: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"19\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:20:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                          "column": 85,
+                          "line": 20
+                        },
+                        "snippet": " \u001b[90m 18 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m`page ${n}`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 19 |\u001b[39m       \u001b[36mawait\u001b[39m openArticle(page\u001b[33m,\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m n)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m activeText()\u001b[33m,\u001b[39m \u001b[32m`page ${n}: current page number highlighted`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(n))\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'page 1: Prev disabled'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m===\u001b[39m last) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Next'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n} (last): Next disabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'disabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m       \u001b[36mif\u001b[39m (n \u001b[33m>\u001b[39m \u001b[35m1\u001b[39m) expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Prev'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`page ${n}: Prev enabled`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m'enabled'\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "page 999 (beyond last)",
+                      "duration": 147,
+                      "error": {
+                        "message": "Error: page 999: Next disabled\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"enabled\"\u001b[39m",
+                        "stack": "Error: page 999: Next disabled\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"enabled\"\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:31:84\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:27:3",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                          "column": 84,
+                          "line": 31
+                        },
+                        "snippet": " \u001b[90m 29 |\u001b[39m     \u001b[90m// Assumed expectation: beyond the last page Next is disabled as on the last page (not stated in the requirement).\u001b[39m\n \u001b[90m 30 |\u001b[39m     annotate(testInfo\u001b[33m,\u001b[39m \u001b[32m'observation'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`page=999: Prev ${await pagerItemState(page, 'Prev')}, Next ${await pagerItemState(page, 'Next')}`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m pagerItemState(page\u001b[33m,\u001b[39m \u001b[32m'Next'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'page 999: Next disabled'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m'enabled'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m   \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'single-page article'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                      }
+                    },
+                    {
+                      "title": "single-page article",
+                      "duration": 132,
+                      "error": {
+                        "message": "Error: /articles/4: no pager\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m",
+                        "stack": "Error: /articles/4: no pager\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:36:87\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:34:3",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                          "column": 87,
+                          "line": 36
+                        },
+                        "snippet": " \u001b[90m 34 |\u001b[39m   \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'single-page article'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m openArticle(page\u001b[33m,\u001b[39m \u001b[35m4\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'ul.pagination'\u001b[39m)\u001b[33m.\u001b[39mcount()\u001b[33m,\u001b[39m \u001b[32m'/articles/4: no pager'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:10:00.568Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-09",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "line": 4,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "article 1: last non-empty comment page = 19"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "page=999: Prev enabled, Next enabled"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-005-TC-GUI-005-Page-73af6-isabled-Prev-Next-correctly\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-005-TC-GUI-005-Page-73af6-isabled-Prev-Next-correctly\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                    "column": 85,
+                    "line": 20
+                  }
+                }
+              ],
+              "status": "unexpected"
             }
           ],
           "id": "6ecdeb65bd66c867159a-83465645db6f88cef390",
@@ -304,175 +365,15 @@
           "column": 1
         }
       ]
-    },
-    {
-      "title": "TC-GUI-006.spec.ts",
-      "file": "TC-GUI-006.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "TC-GUI-006: Existing comments render with aligned delete icon, uniform dates and no overflow",
-          "ok": true,
-          "tags": [
-            "read-only"
-          ],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "requirement",
-                  "description": "NFR-GUI-10",
-                  "location": {
-                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
-                    "line": 36,
-                    "column": 1
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "0f32a24e407353486ae6-88f3c41c031ed092fe75",
-          "file": "TC-GUI-006.spec.ts",
-          "line": 36,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "TC-GUI-007.spec.ts",
-      "file": "TC-GUI-007.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "TC-GUI-007: Long and unbroken comment text wraps inside the comment area",
-          "ok": true,
-          "tags": [
-            "write"
-          ],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "requirement",
-                  "description": "NFR-GUI-10",
-                  "location": {
-                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
-                    "line": 16,
-                    "column": 1
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "0628511a68608cd9d84b-d9c18ac8c702e71c6a81",
-          "file": "TC-GUI-007.spec.ts",
-          "line": 16,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "TC-GUI-008.spec.ts",
-      "file": "TC-GUI-008.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "TC-GUI-008: Error pages keep the site layout with a readable alert",
-          "ok": true,
-          "tags": [
-            "read-only"
-          ],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "requirement",
-                  "description": "NFR-GUI-12",
-                  "location": {
-                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-008.spec.ts",
-                    "line": 19,
-                    "column": 1
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "2ab6af7739775df386ea-7138d065e5a8de0961b1",
-          "file": "TC-GUI-008.spec.ts",
-          "line": 19,
-          "column": 1
-        }
-      ]
-    },
-    {
-      "title": "TC-GUI-009.spec.ts",
-      "file": "TC-GUI-009.spec.ts",
-      "column": 0,
-      "line": 0,
-      "specs": [
-        {
-          "title": "TC-GUI-009: Layout survives failure of the third-party icon font CDN",
-          "ok": true,
-          "tags": [
-            "read-only"
-          ],
-          "tests": [
-            {
-              "timeout": 60000,
-              "annotations": [
-                {
-                  "type": "requirement",
-                  "description": "NFR-GUI-14",
-                  "location": {
-                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-009.spec.ts",
-                    "line": 4,
-                    "column": 1
-                  }
-                }
-              ],
-              "expectedStatus": "passed",
-              "projectId": "",
-              "projectName": "",
-              "results": [],
-              "status": "skipped"
-            }
-          ],
-          "id": "5a413c3cce4c694df3cd-6a512a116633f7d58bc3",
-          "file": "TC-GUI-009.spec.ts",
-          "line": 4,
-          "column": 1
-        }
-      ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-02T14:58:53.556Z",
-    "duration": 228.087,
+    "startTime": "2026-12-02T15:10:00.070Z",
+    "duration": 12754.429999999998,
     "expected": 0,
-    "skipped": 9,
-    "unexpected": 0,
+    "skipped": 0,
+    "unexpected": 1,
     "flaky": 0
   }
 }

@@ -1,0 +1,1951 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\playwright.config.ts",
+    "rootDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_gui-pipeline-buggy/tests/test-scripts/gui",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "build": "buggy",
+      "baseURL": "https://nodejs1.ttbhanh.com",
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_gui-pipeline-buggy/tests/test-runs/buggy-build/evidence/playwright-output-buggy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "build": "buggy",
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/VB2/KTPM/HW03-wt/2026-12-02_gui-pipeline-buggy/tests/test-scripts/gui",
+        "testIgnore": [],
+        "testMatch": [
+          "/TC-.*\\.spec\\.ts/"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "build": "buggy",
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui",
+        "snapshotDir": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://nodejs1.ttbhanh.com",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "trace": "retain-on-failure",
+          "screenshot": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "tests/test-runs/buggy-build/evidence/playwright-report-buggy",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "tests/test-runs/buggy-build/evidence/results-buggy.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "TC-GUI-001.spec.ts",
+      "file": "TC-GUI-001.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-001: Page content: images, favicon, no raw markup, consistent spelling",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-01, NFR-GUI-02, NFR-GUI-03, NFR-GUI-11",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                    "line": 6,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "brand spellings: \"NodeJS\" on /,/articles/1,/articles/2,/articles/3,/articles/4,/articles/5,/register,/login | \"NodeJs\" on /articles/3,/articles/5 | \"NodejS\" on /articles/5"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4730,
+                  "error": {
+                    "message": "Error: /: image /images/misson.jpeg loads (no broken-image icon)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: /: image /images/misson.jpeg loads (no broken-image icon)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:19:102\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:13:5",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                      "column": 102,
+                      "line": 19
+                    },
+                    "snippet": " \u001b[90m 17 |\u001b[39m       \u001b[90m// NFR-GUI-01: every image loaded (complete and naturalWidth > 0)\u001b[39m\n \u001b[90m 18 |\u001b[39m       \u001b[36mconst\u001b[39m imgs \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39m$$eval(\u001b[32m'img'\u001b[39m\u001b[33m,\u001b[39m (els) \u001b[33m=>\u001b[39m els\u001b[33m.\u001b[39mmap((i) \u001b[33m=>\u001b[39m ({ src\u001b[33m:\u001b[39m i\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'src'\u001b[39m) \u001b[33m??\u001b[39m \u001b[32m''\u001b[39m\u001b[33m,\u001b[39m ok\u001b[33m:\u001b[39m i\u001b[33m.\u001b[39mcomplete \u001b[33m&&\u001b[39m i\u001b[33m.\u001b[39mnaturalWidth \u001b[33m>\u001b[39m \u001b[35m0\u001b[39m })))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m       \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m i \u001b[36mof\u001b[39m imgs) expect\u001b[33m.\u001b[39msoft(i\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39m \u001b[32m`${url}: image ${i.src} loads (no broken-image icon)`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m       \u001b[90m// Visible site text only: article pages are cut at the \"Comments\" heading so user comments are not judged.\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[36mconst\u001b[39m full \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'body'\u001b[39m)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                        "column": 102,
+                        "line": 19
+                      },
+                      "message": "Error: /: image /images/misson.jpeg loads (no broken-image icon)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  17 |       // NFR-GUI-01: every image loaded (complete and naturalWidth > 0)\n  18 |       const imgs = await page.$$eval('img', (els) => els.map((i) => ({ src: i.getAttribute('src') ?? '', ok: i.complete && i.naturalWidth > 0 })));\n> 19 |       for (const i of imgs) expect.soft(i.ok, `${url}: image ${i.src} loads (no broken-image icon)`).toBe(true);\n     |                                                                                                      ^\n  20 |\n  21 |       // Visible site text only: article pages are cut at the \"Comments\" heading so user comments are not judged.\n  22 |       const full = await page.locator('body').innerText();\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:19:102\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:13:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                        "column": 70,
+                        "line": 26
+                      },
+                      "message": "Error: /: no raw markup in visible text\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: not \u001b[32m/<\\/?[a-z][^>]*>|&lt;|&amp;|&gt;/i\u001b[39m\nReceived string:      \u001b[31m\"Home\u001b[39m\n\u001b[31m Register\u001b[39m\n\u001b[31m Login\u001b[39m\n\u001b[31mDesign Research\u001b[39m\n\u001b[31mWe help you better understand the needs and goals of your customers, uncovering key insights that drive innovative design ideas.\u001b[39m\n\u001b[31mWeb & Mobile\u001b[39m\n\u001b[31mWe design desktop and tablet websites, mobile websites, mobile apps, and other screen based user experiences.\u001b[39m\n\u001b[31mUsability\u001b[39m\n\u001b[31mWe evaluate the success of an experience by testing it with real people. Our usability lab is equipped for desktop and mobile testing.\u001b[39m\n\u001b[31mOur Mission\u001b[39m\n\u001b[31mOur mission is to provide exceptional customer support while driving innovation through design research and delivering user-friendly web and mobile experiences.\u001b[39m\n\u001b[31mCustomer Support\u001b[39m\n\u001b[31m\u001b[7m<p>\u001b[27mWe provide exceptional customer support, prioritizing prompt assistance and proactive engagement to exceed expectations.\u001b[39m\n\u001b[31mCopyright © by TTBHanh\u001b[39m\n\u001b[31mBuild 1\"\u001b[39m\n\n  24 |\n  25 |       // NFR-GUI-02: no raw / escaped markup in visible text\n> 26 |       expect.soft(text, `${url}: no raw markup in visible text`).not.toMatch(/<\\/?[a-z][^>]*>|&lt;|&amp;|&gt;/i);\n     |                                                                      ^\n  27 |\n  28 |       // NFR-GUI-03: collect brand-name spellings (title, alt text, visible text)\n  29 |       const title = await page.title();\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:26:70\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:13:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                        "column": 102,
+                        "line": 19
+                      },
+                      "message": "Error: /articles/4: image /images/misson.jpeg loads (no broken-image icon)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  17 |       // NFR-GUI-01: every image loaded (complete and naturalWidth > 0)\n  18 |       const imgs = await page.$$eval('img', (els) => els.map((i) => ({ src: i.getAttribute('src') ?? '', ok: i.complete && i.naturalWidth > 0 })));\n> 19 |       for (const i of imgs) expect.soft(i.ok, `${url}: image ${i.src} loads (no broken-image icon)`).toBe(true);\n     |                                                                                                      ^\n  20 |\n  21 |       // Visible site text only: article pages are cut at the \"Comments\" heading so user comments are not judged.\n  22 |       const full = await page.locator('body').innerText();\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:19:102\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:13:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                        "column": 97,
+                        "line": 39
+                      },
+                      "message": "Error: brand name has one spelling (found: NodeJS, NodeJs, NodejS)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n\n  37 |     const variants = [...brandVariants.keys()];\n  38 |     annotate(testInfo, 'observation', `brand spellings: ${variants.map((v) => `\"${v}\" on ${[...new Set(brandVariants.get(v))].join(',')}`).join(' | ')}`);\n> 39 |     expect.soft(variants.length, `brand name has one spelling (found: ${variants.join(', ')})`).toBeLessThanOrEqual(1);\n     |                                                                                                 ^\n  40 |   });\n  41 |\n  42 |   await test.step('favicon', async () => {\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:39:97\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:36:3"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                        "column": 57,
+                        "line": 47
+                      },
+                      "message": "Error: favicon /images/favicon.jpeg status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m404\u001b[39m\n\n  45 |     expect.soft(href, 'page declares a favicon').toBeTruthy();\n  46 |     const res = await page.request.get(new URL(href ?? '/favicon.ico', page.url()).toString());\n> 47 |     expect.soft(res.status(), `favicon ${href} status`).toBe(200);\n     |                                                         ^\n  48 |     expect.soft(res.headers()['content-type'] ?? '', `favicon ${href} content type`).toMatch(/^image\\//);\n  49 |   });\n  50 | });\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:47:57\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:42:3"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                        "column": 86,
+                        "line": 48
+                      },
+                      "message": "Error: favicon /images/favicon.jpeg content type\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^image\\//\u001b[39m\nReceived string:  \u001b[31m\"text/html; charset=utf-8\"\u001b[39m\n\n  46 |     const res = await page.request.get(new URL(href ?? '/favicon.ico', page.url()).toString());\n  47 |     expect.soft(res.status(), `favicon ${href} status`).toBe(200);\n> 48 |     expect.soft(res.headers()['content-type'] ?? '', `favicon ${href} content type`).toMatch(/^image\\//);\n     |                                                                                      ^\n  49 |   });\n  50 | });\n  51 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:48:86\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:42:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "content of /",
+                      "duration": 3174,
+                      "error": {
+                        "message": "Error: /: image /images/misson.jpeg loads (no broken-image icon)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: /: image /images/misson.jpeg loads (no broken-image icon)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:19:102\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:13:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                          "column": 102,
+                          "line": 19
+                        },
+                        "snippet": " \u001b[90m 17 |\u001b[39m       \u001b[90m// NFR-GUI-01: every image loaded (complete and naturalWidth > 0)\u001b[39m\n \u001b[90m 18 |\u001b[39m       \u001b[36mconst\u001b[39m imgs \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39m$$eval(\u001b[32m'img'\u001b[39m\u001b[33m,\u001b[39m (els) \u001b[33m=>\u001b[39m els\u001b[33m.\u001b[39mmap((i) \u001b[33m=>\u001b[39m ({ src\u001b[33m:\u001b[39m i\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'src'\u001b[39m) \u001b[33m??\u001b[39m \u001b[32m''\u001b[39m\u001b[33m,\u001b[39m ok\u001b[33m:\u001b[39m i\u001b[33m.\u001b[39mcomplete \u001b[33m&&\u001b[39m i\u001b[33m.\u001b[39mnaturalWidth \u001b[33m>\u001b[39m \u001b[35m0\u001b[39m })))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m       \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m i \u001b[36mof\u001b[39m imgs) expect\u001b[33m.\u001b[39msoft(i\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39m \u001b[32m`${url}: image ${i.src} loads (no broken-image icon)`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m       \u001b[90m// Visible site text only: article pages are cut at the \"Comments\" heading so user comments are not judged.\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[36mconst\u001b[39m full \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'body'\u001b[39m)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "content of /articles/1",
+                      "duration": 195
+                    },
+                    {
+                      "title": "content of /articles/2",
+                      "duration": 148
+                    },
+                    {
+                      "title": "content of /articles/3",
+                      "duration": 141
+                    },
+                    {
+                      "title": "content of /articles/4",
+                      "duration": 144,
+                      "error": {
+                        "message": "Error: /articles/4: image /images/misson.jpeg loads (no broken-image icon)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: /articles/4: image /images/misson.jpeg loads (no broken-image icon)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:19:102\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:13:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                          "column": 102,
+                          "line": 19
+                        },
+                        "snippet": " \u001b[90m 17 |\u001b[39m       \u001b[90m// NFR-GUI-01: every image loaded (complete and naturalWidth > 0)\u001b[39m\n \u001b[90m 18 |\u001b[39m       \u001b[36mconst\u001b[39m imgs \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39m$$eval(\u001b[32m'img'\u001b[39m\u001b[33m,\u001b[39m (els) \u001b[33m=>\u001b[39m els\u001b[33m.\u001b[39mmap((i) \u001b[33m=>\u001b[39m ({ src\u001b[33m:\u001b[39m i\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'src'\u001b[39m) \u001b[33m??\u001b[39m \u001b[32m''\u001b[39m\u001b[33m,\u001b[39m ok\u001b[33m:\u001b[39m i\u001b[33m.\u001b[39mcomplete \u001b[33m&&\u001b[39m i\u001b[33m.\u001b[39mnaturalWidth \u001b[33m>\u001b[39m \u001b[35m0\u001b[39m })))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 19 |\u001b[39m       \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m i \u001b[36mof\u001b[39m imgs) expect\u001b[33m.\u001b[39msoft(i\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39m \u001b[32m`${url}: image ${i.src} loads (no broken-image icon)`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 20 |\u001b[39m\n \u001b[90m 21 |\u001b[39m       \u001b[90m// Visible site text only: article pages are cut at the \"Comments\" heading so user comments are not judged.\u001b[39m\n \u001b[90m 22 |\u001b[39m       \u001b[36mconst\u001b[39m full \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'body'\u001b[39m)\u001b[33m.\u001b[39minnerText()\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "content of /articles/5",
+                      "duration": 140
+                    },
+                    {
+                      "title": "content of /register",
+                      "duration": 114
+                    },
+                    {
+                      "title": "content of /login",
+                      "duration": 112
+                    },
+                    {
+                      "title": "brand spelling",
+                      "duration": 1,
+                      "error": {
+                        "message": "Error: brand name has one spelling (found: NodeJS, NodeJs, NodejS)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m",
+                        "stack": "Error: brand name has one spelling (found: NodeJS, NodeJs, NodejS)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:39:97\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:36:3",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                          "column": 97,
+                          "line": 39
+                        },
+                        "snippet": " \u001b[90m 37 |\u001b[39m     \u001b[36mconst\u001b[39m variants \u001b[33m=\u001b[39m [\u001b[33m...\u001b[39mbrandVariants\u001b[33m.\u001b[39mkeys()]\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m     annotate(testInfo\u001b[33m,\u001b[39m \u001b[32m'observation'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`brand spellings: ${variants.map((v) => `\"${v}\" on ${[...new Set(brandVariants.get(v))].join(',')}`).join(' | ')}`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(variants\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`brand name has one spelling (found: ${variants.join(', ')})`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m\n \u001b[90m 42 |\u001b[39m   \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'favicon'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {"
+                      }
+                    },
+                    {
+                      "title": "favicon",
+                      "duration": 311,
+                      "error": {
+                        "message": "Error: favicon /images/favicon.jpeg status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m404\u001b[39m",
+                        "stack": "Error: favicon /images/favicon.jpeg status\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m404\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:47:57\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts:42:3",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                          "column": 57,
+                          "line": 47
+                        },
+                        "snippet": " \u001b[90m 45 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(href\u001b[33m,\u001b[39m \u001b[32m'page declares a favicon'\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m     \u001b[36mconst\u001b[39m res \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mrequest\u001b[33m.\u001b[39mget(\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(href \u001b[33m??\u001b[39m \u001b[32m'/favicon.ico'\u001b[39m\u001b[33m,\u001b[39m page\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mtoString())\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 47 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(res\u001b[33m.\u001b[39mstatus()\u001b[33m,\u001b[39m \u001b[32m`favicon ${href} status`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m200\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 48 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(res\u001b[33m.\u001b[39mheaders()[\u001b[32m'content-type'\u001b[39m] \u001b[33m??\u001b[39m \u001b[32m''\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`favicon ${href} content type`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[35m/^image\\//\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 49 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:02:26.929Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-01, NFR-GUI-02, NFR-GUI-03, NFR-GUI-11",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                        "line": 6,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "brand spellings: \"NodeJS\" on /,/articles/1,/articles/2,/articles/3,/articles/4,/articles/5,/register,/login | \"NodeJs\" on /articles/3,/articles/5 | \"NodejS\" on /articles/5"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-001-TC-GUI-001-Page-4ca8f--markup-consistent-spelling\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-001-TC-GUI-001-Page-4ca8f--markup-consistent-spelling\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-001.spec.ts",
+                    "column": 102,
+                    "line": 19
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d21669fb62b628060428-9d20f9b403e79034db97",
+          "file": "TC-GUI-001.spec.ts",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-GUI-002.spec.ts",
+      "file": "TC-GUI-002.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-002: Responsive layout at mobile, tablet and desktop viewports",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-04, NFR-GUI-05, NFR-GUI-08",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                    "line": 7,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "mobile 375px: 5 cards, 1 per row, image sizes 284x149 241x149 220x149 335x16 265x149"
+                },
+                {
+                  "type": "observation",
+                  "description": "tabletEdge 767px: 5 cards, 1 per row, image sizes 284x149 241x149 220x149 727x16 265x149"
+                },
+                {
+                  "type": "observation",
+                  "description": "tablet 768px: 5 cards, 1 per row, image sizes 284x149 241x149 220x149 710x16 265x149"
+                },
+                {
+                  "type": "observation",
+                  "description": "desktopBelow 1199px: 5 cards, 3 per row, image sizes 283x149 241x149 220x149 283x16 265x149"
+                },
+                {
+                  "type": "observation",
+                  "description": "desktopEdge 1200px: 5 cards, 3 per row, image sizes 284x149 241x149 220x149 350x16 265x149"
+                },
+                {
+                  "type": "observation",
+                  "description": "desktop 1280px: 5 cards, 3 per row, image sizes 284x149 241x149 220x149 350x16 265x149"
+                },
+                {
+                  "type": "observation",
+                  "description": "375px article 1 body text-align: start. Subjective check: recorded for the student, not asserted"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5449,
+                  "error": {
+                    "message": "Error: desktopBelow: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m",
+                    "stack": "Error: desktopBelow: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:52:127\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:39:5",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                      "column": 127,
+                      "line": 52
+                    },
+                    "snippet": " \u001b[90m 50 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(cards\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${name}: 5 cards present`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m5\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 51 |\u001b[39m       \u001b[90m// Aligned: cards of one row share the same top (by construction of firstRow); images in a row have the same rendered width.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(firstRow\u001b[33m.\u001b[39mmap((c) \u001b[33m=>\u001b[39m c\u001b[33m.\u001b[39mimgW))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`${name}: images in the first row have the same rendered width`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m       \u001b[90m// Assumed expectation: same rendered HEIGHT too (requirement says \"consistent image sizes\"; natural sizes differ).\u001b[39m\n \u001b[90m 54 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(firstRow\u001b[33m.\u001b[39mmap((c) \u001b[33m=>\u001b[39m c\u001b[33m.\u001b[39mimgH))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`${name}: images in the first row have the same rendered height`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m     })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                        "column": 127,
+                        "line": 52
+                      },
+                      "message": "Error: desktopBelow: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n\n  50 |       expect.soft(cards.length, `${name}: 5 cards present`).toBe(5);\n  51 |       // Aligned: cards of one row share the same top (by construction of firstRow); images in a row have the same rendered width.\n> 52 |       expect.soft(new Set(firstRow.map((c) => c.imgW)).size, `${name}: images in the first row have the same rendered width`).toBeLessThanOrEqual(1);\n     |                                                                                                                               ^\n  53 |       // Assumed expectation: same rendered HEIGHT too (requirement says \"consistent image sizes\"; natural sizes differ).\n  54 |       expect.soft(new Set(firstRow.map((c) => c.imgH)).size, `${name}: images in the first row have the same rendered height`).toBeLessThanOrEqual(1);\n  55 |     });\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:52:127\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:39:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                        "column": 127,
+                        "line": 52
+                      },
+                      "message": "Error: desktopEdge: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n\n  50 |       expect.soft(cards.length, `${name}: 5 cards present`).toBe(5);\n  51 |       // Aligned: cards of one row share the same top (by construction of firstRow); images in a row have the same rendered width.\n> 52 |       expect.soft(new Set(firstRow.map((c) => c.imgW)).size, `${name}: images in the first row have the same rendered width`).toBeLessThanOrEqual(1);\n     |                                                                                                                               ^\n  53 |       // Assumed expectation: same rendered HEIGHT too (requirement says \"consistent image sizes\"; natural sizes differ).\n  54 |       expect.soft(new Set(firstRow.map((c) => c.imgH)).size, `${name}: images in the first row have the same rendered height`).toBeLessThanOrEqual(1);\n  55 |     });\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:52:127\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:39:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                        "column": 127,
+                        "line": 52
+                      },
+                      "message": "Error: desktop: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n\n  50 |       expect.soft(cards.length, `${name}: 5 cards present`).toBe(5);\n  51 |       // Aligned: cards of one row share the same top (by construction of firstRow); images in a row have the same rendered width.\n> 52 |       expect.soft(new Set(firstRow.map((c) => c.imgW)).size, `${name}: images in the first row have the same rendered width`).toBeLessThanOrEqual(1);\n     |                                                                                                                               ^\n  53 |       // Assumed expectation: same rendered HEIGHT too (requirement says \"consistent image sizes\"; natural sizes differ).\n  54 |       expect.soft(new Set(firstRow.map((c) => c.imgH)).size, `${name}: images in the first row have the same rendered height`).toBeLessThanOrEqual(1);\n  55 |     });\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:52:127\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:39:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "mobile 375px /",
+                      "duration": 354
+                    },
+                    {
+                      "title": "mobile 375px /articles/1",
+                      "duration": 119
+                    },
+                    {
+                      "title": "mobile 375px /articles/4",
+                      "duration": 103
+                    },
+                    {
+                      "title": "mobile 375px /register",
+                      "duration": 74
+                    },
+                    {
+                      "title": "mobile 375px /no-such-page",
+                      "duration": 86
+                    },
+                    {
+                      "title": "mobile 375px: navbar",
+                      "duration": 174
+                    },
+                    {
+                      "title": "mobile 375px: Home card grid",
+                      "duration": 108
+                    },
+                    {
+                      "title": "tabletEdge 767px /",
+                      "duration": 101
+                    },
+                    {
+                      "title": "tabletEdge 767px /articles/1",
+                      "duration": 109
+                    },
+                    {
+                      "title": "tabletEdge 767px /articles/4",
+                      "duration": 105
+                    },
+                    {
+                      "title": "tabletEdge 767px /register",
+                      "duration": 75
+                    },
+                    {
+                      "title": "tabletEdge 767px /no-such-page",
+                      "duration": 82
+                    },
+                    {
+                      "title": "tabletEdge 767px: navbar",
+                      "duration": 169
+                    },
+                    {
+                      "title": "tabletEdge 767px: Home card grid",
+                      "duration": 103
+                    },
+                    {
+                      "title": "tablet 768px /",
+                      "duration": 163
+                    },
+                    {
+                      "title": "tablet 768px /articles/1",
+                      "duration": 93
+                    },
+                    {
+                      "title": "tablet 768px /articles/4",
+                      "duration": 103
+                    },
+                    {
+                      "title": "tablet 768px /register",
+                      "duration": 85
+                    },
+                    {
+                      "title": "tablet 768px /no-such-page",
+                      "duration": 80
+                    },
+                    {
+                      "title": "tablet 768px: navbar",
+                      "duration": 144
+                    },
+                    {
+                      "title": "tablet 768px: Home card grid",
+                      "duration": 106
+                    },
+                    {
+                      "title": "desktopBelow 1199px /",
+                      "duration": 97
+                    },
+                    {
+                      "title": "desktopBelow 1199px /articles/1",
+                      "duration": 95
+                    },
+                    {
+                      "title": "desktopBelow 1199px /articles/4",
+                      "duration": 107
+                    },
+                    {
+                      "title": "desktopBelow 1199px /register",
+                      "duration": 80
+                    },
+                    {
+                      "title": "desktopBelow 1199px /no-such-page",
+                      "duration": 80
+                    },
+                    {
+                      "title": "desktopBelow 1199px: navbar",
+                      "duration": 111
+                    },
+                    {
+                      "title": "desktopBelow 1199px: Home card grid",
+                      "duration": 103,
+                      "error": {
+                        "message": "Error: desktopBelow: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m",
+                        "stack": "Error: desktopBelow: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:52:127\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:39:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                          "column": 127,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(cards\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${name}: 5 cards present`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m5\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 51 |\u001b[39m       \u001b[90m// Aligned: cards of one row share the same top (by construction of firstRow); images in a row have the same rendered width.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(firstRow\u001b[33m.\u001b[39mmap((c) \u001b[33m=>\u001b[39m c\u001b[33m.\u001b[39mimgW))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`${name}: images in the first row have the same rendered width`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m       \u001b[90m// Assumed expectation: same rendered HEIGHT too (requirement says \"consistent image sizes\"; natural sizes differ).\u001b[39m\n \u001b[90m 54 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(firstRow\u001b[33m.\u001b[39mmap((c) \u001b[33m=>\u001b[39m c\u001b[33m.\u001b[39mimgH))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`${name}: images in the first row have the same rendered height`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m     })\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "desktopEdge 1200px /",
+                      "duration": 103
+                    },
+                    {
+                      "title": "desktopEdge 1200px /articles/1",
+                      "duration": 93
+                    },
+                    {
+                      "title": "desktopEdge 1200px /articles/4",
+                      "duration": 102
+                    },
+                    {
+                      "title": "desktopEdge 1200px /register",
+                      "duration": 77
+                    },
+                    {
+                      "title": "desktopEdge 1200px /no-such-page",
+                      "duration": 86
+                    },
+                    {
+                      "title": "desktopEdge 1200px: navbar",
+                      "duration": 114
+                    },
+                    {
+                      "title": "desktopEdge 1200px: Home card grid",
+                      "duration": 110,
+                      "error": {
+                        "message": "Error: desktopEdge: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m",
+                        "stack": "Error: desktopEdge: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:52:127\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:39:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                          "column": 127,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(cards\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${name}: 5 cards present`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m5\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 51 |\u001b[39m       \u001b[90m// Aligned: cards of one row share the same top (by construction of firstRow); images in a row have the same rendered width.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(firstRow\u001b[33m.\u001b[39mmap((c) \u001b[33m=>\u001b[39m c\u001b[33m.\u001b[39mimgW))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`${name}: images in the first row have the same rendered width`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m       \u001b[90m// Assumed expectation: same rendered HEIGHT too (requirement says \"consistent image sizes\"; natural sizes differ).\u001b[39m\n \u001b[90m 54 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(firstRow\u001b[33m.\u001b[39mmap((c) \u001b[33m=>\u001b[39m c\u001b[33m.\u001b[39mimgH))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`${name}: images in the first row have the same rendered height`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m     })\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "desktop 1280px /",
+                      "duration": 101
+                    },
+                    {
+                      "title": "desktop 1280px /articles/1",
+                      "duration": 106
+                    },
+                    {
+                      "title": "desktop 1280px /articles/4",
+                      "duration": 110
+                    },
+                    {
+                      "title": "desktop 1280px /register",
+                      "duration": 85
+                    },
+                    {
+                      "title": "desktop 1280px /no-such-page",
+                      "duration": 81
+                    },
+                    {
+                      "title": "desktop 1280px: navbar",
+                      "duration": 117
+                    },
+                    {
+                      "title": "desktop 1280px: Home card grid",
+                      "duration": 117,
+                      "error": {
+                        "message": "Error: desktop: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m",
+                        "stack": "Error: desktop: images in the first row have the same rendered width\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1\u001b[39m\nReceived:    \u001b[31m3\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:52:127\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts:39:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                          "column": 127,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(cards\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${name}: 5 cards present`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m5\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 51 |\u001b[39m       \u001b[90m// Aligned: cards of one row share the same top (by construction of firstRow); images in a row have the same rendered width.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(firstRow\u001b[33m.\u001b[39mmap((c) \u001b[33m=>\u001b[39m c\u001b[33m.\u001b[39mimgW))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`${name}: images in the first row have the same rendered width`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m       \u001b[90m// Assumed expectation: same rendered HEIGHT too (requirement says \"consistent image sizes\"; natural sizes differ).\u001b[39m\n \u001b[90m 54 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(firstRow\u001b[33m.\u001b[39mmap((c) \u001b[33m=>\u001b[39m c\u001b[33m.\u001b[39mimgH))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`${name}: images in the first row have the same rendered height`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m     })\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "NFR-GUI-08: justified text on narrow screen",
+                      "duration": 124
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:02:32.240Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-04, NFR-GUI-05, NFR-GUI-08",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                        "line": 7,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "mobile 375px: 5 cards, 1 per row, image sizes 284x149 241x149 220x149 335x16 265x149"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "tabletEdge 767px: 5 cards, 1 per row, image sizes 284x149 241x149 220x149 727x16 265x149"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "tablet 768px: 5 cards, 1 per row, image sizes 284x149 241x149 220x149 710x16 265x149"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "desktopBelow 1199px: 5 cards, 3 per row, image sizes 283x149 241x149 220x149 283x16 265x149"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "desktopEdge 1200px: 5 cards, 3 per row, image sizes 284x149 241x149 220x149 350x16 265x149"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "desktop 1280px: 5 cards, 3 per row, image sizes 284x149 241x149 220x149 350x16 265x149"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px article 1 body text-align: start. Subjective check: recorded for the student, not asserted"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-002-TC-GUI-002-Resp-9135c-ablet-and-desktop-viewports\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-002-TC-GUI-002-Resp-9135c-ablet-and-desktop-viewports\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-002.spec.ts",
+                    "column": 127,
+                    "line": 52
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "c0f46c208bd736147440-49c5a608771109dc0dc9",
+          "file": "TC-GUI-002.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-GUI-003.spec.ts",
+      "file": "TC-GUI-003.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-003: Fixed navbar does not cover page content",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-06",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts",
+                    "line": 18,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "375px /: navbar bottom 51, first content top 77"
+                },
+                {
+                  "type": "observation",
+                  "description": "375px /articles/1: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "375px /register: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "375px /login: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "375px /no-such-page: navbar bottom 51, first content top 77"
+                },
+                {
+                  "type": "observation",
+                  "description": "768px /: navbar bottom 51, first content top 77"
+                },
+                {
+                  "type": "observation",
+                  "description": "768px /articles/1: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "768px /register: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "768px /login: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "768px /no-such-page: navbar bottom 51, first content top 77"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px /: navbar bottom 51, first content top 77"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px /articles/1: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px /register: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px /login: navbar bottom 51, first content top 97"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px /no-such-page: navbar bottom 51, first content top 77"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2754,
+                  "error": {
+                    "message": "Error: title stays below the open menu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m187\u001b[39m\nReceived:    \u001b[31m97\u001b[39m",
+                    "stack": "Error: title stays below the open menu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m187\u001b[39m\nReceived:    \u001b[31m97\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts:42:64\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts:34:3",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts",
+                      "column": 64,
+                      "line": 42
+                    },
+                    "snippet": " \u001b[90m 40 |\u001b[39m     \u001b[90m// Case step 3 expects the open menu not to hide the title. Assumed expectation: Bootstrap 3 normally lets an open\u001b[39m\n \u001b[90m 41 |\u001b[39m     \u001b[90m// fixed navbar overlay content, so a failure here may be a convention mismatch rather than a defect: the student decides.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 42 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(g\u001b[33m.\u001b[39mfirstTop\u001b[33m,\u001b[39m \u001b[32m'title stays below the open menu'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(g\u001b[33m.\u001b[39mnavBottom)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 43 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts",
+                        "column": 64,
+                        "line": 42
+                      },
+                      "message": "Error: title stays below the open menu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m187\u001b[39m\nReceived:    \u001b[31m97\u001b[39m\n\n  40 |     // Case step 3 expects the open menu not to hide the title. Assumed expectation: Bootstrap 3 normally lets an open\n  41 |     // fixed navbar overlay content, so a failure here may be a convention mismatch rather than a defect: the student decides.\n> 42 |     expect.soft(g.firstTop, 'title stays below the open menu').toBeGreaterThanOrEqual(g.navBottom);\n     |                                                                ^\n  43 |   });\n  44 | });\n  45 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts:42:64\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts:34:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "375px /",
+                      "duration": 359
+                    },
+                    {
+                      "title": "375px /articles/1",
+                      "duration": 127
+                    },
+                    {
+                      "title": "375px /register",
+                      "duration": 82
+                    },
+                    {
+                      "title": "375px /login",
+                      "duration": 84
+                    },
+                    {
+                      "title": "375px /no-such-page",
+                      "duration": 80
+                    },
+                    {
+                      "title": "768px /",
+                      "duration": 247
+                    },
+                    {
+                      "title": "768px /articles/1",
+                      "duration": 119
+                    },
+                    {
+                      "title": "768px /register",
+                      "duration": 79
+                    },
+                    {
+                      "title": "768px /login",
+                      "duration": 77
+                    },
+                    {
+                      "title": "768px /no-such-page",
+                      "duration": 75
+                    },
+                    {
+                      "title": "1280px /",
+                      "duration": 105
+                    },
+                    {
+                      "title": "1280px /articles/1",
+                      "duration": 109
+                    },
+                    {
+                      "title": "1280px /register",
+                      "duration": 81
+                    },
+                    {
+                      "title": "1280px /login",
+                      "duration": 83
+                    },
+                    {
+                      "title": "1280px /no-such-page",
+                      "duration": 81
+                    },
+                    {
+                      "title": "375px: open hamburger, title not hidden",
+                      "duration": 711,
+                      "error": {
+                        "message": "Error: title stays below the open menu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m187\u001b[39m\nReceived:    \u001b[31m97\u001b[39m",
+                        "stack": "Error: title stays below the open menu\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m187\u001b[39m\nReceived:    \u001b[31m97\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts:42:64\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts:34:3",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts",
+                          "column": 64,
+                          "line": 42
+                        },
+                        "snippet": " \u001b[90m 40 |\u001b[39m     \u001b[90m// Case step 3 expects the open menu not to hide the title. Assumed expectation: Bootstrap 3 normally lets an open\u001b[39m\n \u001b[90m 41 |\u001b[39m     \u001b[90m// fixed navbar overlay content, so a failure here may be a convention mismatch rather than a defect: the student decides.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 42 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(g\u001b[33m.\u001b[39mfirstTop\u001b[33m,\u001b[39m \u001b[32m'title stays below the open menu'\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(g\u001b[33m.\u001b[39mnavBottom)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 43 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:02:38.594Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-06",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts",
+                        "line": 18,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px /: navbar bottom 51, first content top 77"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px /articles/1: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px /register: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px /login: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px /no-such-page: navbar bottom 51, first content top 77"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "768px /: navbar bottom 51, first content top 77"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "768px /articles/1: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "768px /register: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "768px /login: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "768px /no-such-page: navbar bottom 51, first content top 77"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px /: navbar bottom 51, first content top 77"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px /articles/1: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px /register: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px /login: navbar bottom 51, first content top 97"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px /no-such-page: navbar bottom 51, first content top 77"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-003-TC-GUI-003-Fixe-f1e18-does-not-cover-page-content\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-003-TC-GUI-003-Fixe-f1e18-does-not-cover-page-content\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-003.spec.ts",
+                    "column": 64,
+                    "line": 42
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b8b3a6297a057b4f5844-eafae51149a28e20557f",
+          "file": "TC-GUI-003.spec.ts",
+          "line": 18,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-GUI-004.spec.ts",
+      "file": "TC-GUI-004.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-004: Typography is consistent across pages",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-07",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
+                    "line": 6,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "/: H2 25px, body 18px rgb(128, 128, 128), declared font loaded=false | /articles/1: H2 25px, body 18px rgb(128, 128, 128), declared font loaded=false | /articles/3: H2 25px, body 18px rgb(128, 128, 128), declared font loaded=false | /register: H1 70px, body 18px rgb(128, 128, 128), declared font loaded=false | /login: H1 70px, body 18px rgb(128, 128, 128), declared font loaded=false | /no-such-page: NONE , body 18px rgb(128, 128, 128), declared font loaded=false"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1248,
+                  "error": {
+                    "message": "Error: every page has a main heading\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"/no-such-page\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: every page has a main heading\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"/no-such-page\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts:30:104",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
+                      "column": 104,
+                      "line": 30
+                    },
+                    "snippet": " \u001b[90m 28 |\u001b[39m   \u001b[90m// Expected (checklist): same heading level and size for the main heading on every page; same body style; declared font rendered.\u001b[39m\n \u001b[90m 29 |\u001b[39m   \u001b[36mconst\u001b[39m withHeading \u001b[33m=\u001b[39m rows\u001b[33m.\u001b[39mfilter((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mtag \u001b[33m!==\u001b[39m \u001b[32m'NONE'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(rows\u001b[33m.\u001b[39mfilter((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mtag \u001b[33m===\u001b[39m \u001b[32m'NONE'\u001b[39m)\u001b[33m.\u001b[39mmap((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39murl)\u001b[33m,\u001b[39m \u001b[32m'every page has a main heading'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(withHeading\u001b[33m.\u001b[39mmap((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mtag))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`main heading uses one level on all pages (${withHeading.map((r) => r.url + '=' + r.tag).join(', ')})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(withHeading\u001b[33m.\u001b[39mmap((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39msize))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m`main heading has one size on all pages (${withHeading.map((r) => r.url + '=' + r.size).join(', ')})`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m   expect\u001b[33m.\u001b[39msoft(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(rows\u001b[33m.\u001b[39mmap((r) \u001b[33m=>\u001b[39m r\u001b[33m.\u001b[39mbodySize))\u001b[33m.\u001b[39msize\u001b[33m,\u001b[39m \u001b[32m'body font size is the same on all pages'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
+                        "column": 104,
+                        "line": 30
+                      },
+                      "message": "Error: every page has a main heading\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"/no-such-page\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  28 |   // Expected (checklist): same heading level and size for the main heading on every page; same body style; declared font rendered.\n  29 |   const withHeading = rows.filter((r) => r.tag !== 'NONE');\n> 30 |   expect.soft(rows.filter((r) => r.tag === 'NONE').map((r) => r.url), 'every page has a main heading').toEqual([]);\n     |                                                                                                        ^\n  31 |   expect.soft(new Set(withHeading.map((r) => r.tag)).size, `main heading uses one level on all pages (${withHeading.map((r) => r.url + '=' + r.tag).join(', ')})`).toBe(1);\n  32 |   expect.soft(new Set(withHeading.map((r) => r.size)).size, `main heading has one size on all pages (${withHeading.map((r) => r.url + '=' + r.size).join(', ')})`).toBe(1);\n  33 |   expect.soft(new Set(rows.map((r) => r.bodySize)).size, 'body font size is the same on all pages').toBe(1);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts:30:104"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
+                        "column": 164,
+                        "line": 31
+                      },
+                      "message": "Error: main heading uses one level on all pages (/=H2, /articles/1=H2, /articles/3=H2, /register=H1, /login=H1)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\n\n  29 |   const withHeading = rows.filter((r) => r.tag !== 'NONE');\n  30 |   expect.soft(rows.filter((r) => r.tag === 'NONE').map((r) => r.url), 'every page has a main heading').toEqual([]);\n> 31 |   expect.soft(new Set(withHeading.map((r) => r.tag)).size, `main heading uses one level on all pages (${withHeading.map((r) => r.url + '=' + r.tag).join(', ')})`).toBe(1);\n     |                                                                                                                                                                    ^\n  32 |   expect.soft(new Set(withHeading.map((r) => r.size)).size, `main heading has one size on all pages (${withHeading.map((r) => r.url + '=' + r.size).join(', ')})`).toBe(1);\n  33 |   expect.soft(new Set(rows.map((r) => r.bodySize)).size, 'body font size is the same on all pages').toBe(1);\n  34 |   expect.soft(new Set(rows.map((r) => r.bodyColor)).size, 'body colour is the same on all pages').toBe(1);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts:31:164"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
+                        "column": 164,
+                        "line": 32
+                      },
+                      "message": "Error: main heading has one size on all pages (/=25px, /articles/1=25px, /articles/3=25px, /register=70px, /login=70px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\n\n  30 |   expect.soft(rows.filter((r) => r.tag === 'NONE').map((r) => r.url), 'every page has a main heading').toEqual([]);\n  31 |   expect.soft(new Set(withHeading.map((r) => r.tag)).size, `main heading uses one level on all pages (${withHeading.map((r) => r.url + '=' + r.tag).join(', ')})`).toBe(1);\n> 32 |   expect.soft(new Set(withHeading.map((r) => r.size)).size, `main heading has one size on all pages (${withHeading.map((r) => r.url + '=' + r.size).join(', ')})`).toBe(1);\n     |                                                                                                                                                                    ^\n  33 |   expect.soft(new Set(rows.map((r) => r.bodySize)).size, 'body font size is the same on all pages').toBe(1);\n  34 |   expect.soft(new Set(rows.map((r) => r.bodyColor)).size, 'body colour is the same on all pages').toBe(1);\n  35 |   expect.soft(rows.filter((r) => !r.fontLoaded).map((r) => r.url), 'declared body font is the one rendered').toEqual([]);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts:32:164"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
+                        "column": 110,
+                        "line": 35
+                      },
+                      "message": "Error: declared body font is the one rendered\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"/\",\u001b[39m\n\u001b[31m+   \"/articles/1\",\u001b[39m\n\u001b[31m+   \"/articles/3\",\u001b[39m\n\u001b[31m+   \"/register\",\u001b[39m\n\u001b[31m+   \"/login\",\u001b[39m\n\u001b[31m+   \"/no-such-page\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  33 |   expect.soft(new Set(rows.map((r) => r.bodySize)).size, 'body font size is the same on all pages').toBe(1);\n  34 |   expect.soft(new Set(rows.map((r) => r.bodyColor)).size, 'body colour is the same on all pages').toBe(1);\n> 35 |   expect.soft(rows.filter((r) => !r.fontLoaded).map((r) => r.url), 'declared body font is the one rendered').toEqual([]);\n     |                                                                                                              ^\n  36 | });\n  37 |\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts:35:110"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-02T15:02:42.071Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-07",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
+                        "line": 6,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "/: H2 25px, body 18px rgb(128, 128, 128), declared font loaded=false | /articles/1: H2 25px, body 18px rgb(128, 128, 128), declared font loaded=false | /articles/3: H2 25px, body 18px rgb(128, 128, 128), declared font loaded=false | /register: H1 70px, body 18px rgb(128, 128, 128), declared font loaded=false | /login: H1 70px, body 18px rgb(128, 128, 128), declared font loaded=false | /no-such-page: NONE , body 18px rgb(128, 128, 128), declared font loaded=false"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-004-TC-GUI-004-Typography-is-consistent-across-pages\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-004-TC-GUI-004-Typography-is-consistent-across-pages\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-004.spec.ts",
+                    "column": 104,
+                    "line": 30
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6886bd12bf227b7e9f58-1bfe49affabdd2b71b7b",
+          "file": "TC-GUI-004.spec.ts",
+          "line": 6,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-GUI-005.spec.ts",
+      "file": "TC-GUI-005.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-005: Pager shows current page and disabled Prev/Next correctly",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-09",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                    "line": 4,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "article 1: last non-empty comment page = 19"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 60288,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "column": 85,
+                        "line": 18
+                      },
+                      "message": "Error: page 1: current page number highlighted\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"1\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n  16 |     await test.step(`page ${n}`, async () => {\n  17 |       await openArticle(page, 1, n);\n> 18 |       expect.soft(await activeText(), `page ${n}: current page number highlighted`).toBe(String(n));\n     |                                                                                     ^\n  19 |       if (n === 1) expect.soft(await pagerItemState(page, 'Prev'), 'page 1: Prev disabled').toBe('disabled');\n  20 |       if (n === last) expect.soft(await pagerItemState(page, 'Next'), `page ${n} (last): Next disabled`).toBe('disabled');\n  21 |       if (n > 1) expect.soft(await pagerItemState(page, 'Prev'), `page ${n}: Prev enabled`).toBe('enabled');\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:18:85\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:16:5"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\functional\\_helpers.ts",
+                        "column": 17,
+                        "line": 91
+                      },
+                      "message": "Error: locator.count: Target page, context or browser has been closed\n\n   at ..\\functional\\_helpers.ts:91\n\n  89 | export async function pagerItemState(page: Page, label: 'Prev' | 'Next'): Promise<'absent' | 'disabled' | 'enabled'> {\n  90 |   const li = pagerLi(page, label);\n> 91 |   if ((await li.count()) === 0) return 'absent';\n     |                 ^\n  92 |   return ((await li.first().getAttribute('class')) ?? '').includes('disabled') ? 'disabled' : 'enabled';\n  93 | }\n  94 |\n    at pagerItemState (D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\functional\\_helpers.ts:91:17)\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:19:38\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:16:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "page 1",
+                      "duration": 57461,
+                      "error": {
+                        "message": "Error: locator.count: Target page, context or browser has been closed",
+                        "stack": "Error: locator.count: Target page, context or browser has been closed\n    at pagerItemState (D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\functional\\_helpers.ts:91:17)\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:19:38\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts:16:5",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\functional\\_helpers.ts",
+                          "column": 17,
+                          "line": 91
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\functional\\_helpers.ts:91\n\n \u001b[90m 89 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m pagerItemState(page\u001b[33m:\u001b[39m \u001b[33mPage\u001b[39m\u001b[33m,\u001b[39m label\u001b[33m:\u001b[39m \u001b[32m'Prev'\u001b[39m \u001b[33m|\u001b[39m \u001b[32m'Next'\u001b[39m)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[32m'absent'\u001b[39m \u001b[33m|\u001b[39m \u001b[32m'disabled'\u001b[39m \u001b[33m|\u001b[39m \u001b[32m'enabled'\u001b[39m\u001b[33m>\u001b[39m {\n \u001b[90m 90 |\u001b[39m   \u001b[36mconst\u001b[39m li \u001b[33m=\u001b[39m pagerLi(page\u001b[33m,\u001b[39m label)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m   \u001b[36mif\u001b[39m ((\u001b[36mawait\u001b[39m li\u001b[33m.\u001b[39mcount()) \u001b[33m===\u001b[39m \u001b[35m0\u001b[39m) \u001b[36mreturn\u001b[39m \u001b[32m'absent'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m   \u001b[36mreturn\u001b[39m ((\u001b[36mawait\u001b[39m li\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'class'\u001b[39m)) \u001b[33m??\u001b[39m \u001b[32m''\u001b[39m)\u001b[33m.\u001b[39mincludes(\u001b[32m'disabled'\u001b[39m) \u001b[33m?\u001b[39m \u001b[32m'disabled'\u001b[39m \u001b[33m:\u001b[39m \u001b[32m'enabled'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 93 |\u001b[39m }\n \u001b[90m 94 |\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:02:43.900Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-09",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-005.spec.ts",
+                        "line": 4,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "article 1: last non-empty comment page = 19"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-005-TC-GUI-005-Page-73af6-isabled-Prev-Next-correctly\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-005-TC-GUI-005-Page-73af6-isabled-Prev-Next-correctly\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6ecdeb65bd66c867159a-83465645db6f88cef390",
+          "file": "TC-GUI-005.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-GUI-006.spec.ts",
+      "file": "TC-GUI-006.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-006: Existing comments render with aligned delete icon, uniform dates and no overflow",
+          "ok": false,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-10",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                    "line": 36,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "375px /articles/1?page=1: 3 rows"
+                },
+                {
+                  "type": "observation",
+                  "description": "375px /articles/1?page=2: 3 rows"
+                },
+                {
+                  "type": "observation",
+                  "description": "375px /articles/2: 2 rows"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px /articles/1?page=1: 3 rows"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px /articles/1?page=2: 3 rows"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px /articles/2: 2 rows"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1418,
+                  "error": {
+                    "message": "Error: 375px /articles/1?page=1 /comments/15: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m",
+                    "stack": "Error: 375px /articles/1?page=1 /comments/15: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                      "column": 121,
+                      "line": 52
+                    },
+                    "snippet": " \u001b[90m 50 |\u001b[39m           \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mhasText) {\n \u001b[90m 51 |\u001b[39m             \u001b[36mconst\u001b[39m overlap \u001b[33m=\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmin(r\u001b[33m.\u001b[39mbtnBottom\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextBottom) \u001b[33m-\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmax(r\u001b[33m.\u001b[39mbtnTop\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextTop)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(overlap\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m           }\n \u001b[90m 54 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: row does not overflow`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mdate\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[33mDATE_RE\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 375px /articles/1?page=1 /comments/15: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 375px /articles/1?page=1 /comments/16: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 375px /articles/1?page=1 /comments/17: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 375px /articles/1?page=2 /comments/18: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 375px /articles/1?page=2 /comments/19: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 375px /articles/1?page=2 /comments/20: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 375px /articles/2 /comments/42: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 375px /articles/2 /comments/285: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 1280px /articles/1?page=1 /comments/15: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 1280px /articles/1?page=1 /comments/16: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 1280px /articles/1?page=1 /comments/17: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 1280px /articles/1?page=2 /comments/18: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 1280px /articles/1?page=2 /comments/19: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 1280px /articles/1?page=2 /comments/20: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 1280px /articles/2 /comments/42: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "column": 121,
+                        "line": 52
+                      },
+                      "message": "Error: 1280px /articles/2 /comments/285: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n\n  50 |           if (r.hasText) {\n  51 |             const overlap = Math.min(r.btnBottom, r.textBottom) - Math.max(r.btnTop, r.textTop);\n> 52 |             expect.soft(overlap, `${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`).toBeGreaterThan(0);\n     |                                                                                                                         ^\n  53 |           }\n  54 |           expect.soft(r.overflow, `${vp.width}px ${url} ${r.id}: row does not overflow`).toBe(false);\n  55 |           expect.soft(r.date, `${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`).toMatch(DATE_RE);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "375px /articles/1?page=1",
+                      "duration": 389,
+                      "error": {
+                        "message": "Error: 375px /articles/1?page=1 /comments/15: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m",
+                        "stack": "Error: 375px /articles/1?page=1 /comments/15: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                          "column": 121,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m           \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mhasText) {\n \u001b[90m 51 |\u001b[39m             \u001b[36mconst\u001b[39m overlap \u001b[33m=\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmin(r\u001b[33m.\u001b[39mbtnBottom\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextBottom) \u001b[33m-\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmax(r\u001b[33m.\u001b[39mbtnTop\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextTop)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(overlap\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m           }\n \u001b[90m 54 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: row does not overflow`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mdate\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[33mDATE_RE\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "375px /articles/1?page=2",
+                      "duration": 128,
+                      "error": {
+                        "message": "Error: 375px /articles/1?page=2 /comments/18: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m",
+                        "stack": "Error: 375px /articles/1?page=2 /comments/18: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                          "column": 121,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m           \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mhasText) {\n \u001b[90m 51 |\u001b[39m             \u001b[36mconst\u001b[39m overlap \u001b[33m=\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmin(r\u001b[33m.\u001b[39mbtnBottom\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextBottom) \u001b[33m-\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmax(r\u001b[33m.\u001b[39mbtnTop\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextTop)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(overlap\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m           }\n \u001b[90m 54 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: row does not overflow`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mdate\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[33mDATE_RE\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "375px /articles/2",
+                      "duration": 126,
+                      "error": {
+                        "message": "Error: 375px /articles/2 /comments/42: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m",
+                        "stack": "Error: 375px /articles/2 /comments/42: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                          "column": 121,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m           \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mhasText) {\n \u001b[90m 51 |\u001b[39m             \u001b[36mconst\u001b[39m overlap \u001b[33m=\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmin(r\u001b[33m.\u001b[39mbtnBottom\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextBottom) \u001b[33m-\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmax(r\u001b[33m.\u001b[39mbtnTop\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextTop)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(overlap\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m           }\n \u001b[90m 54 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: row does not overflow`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mdate\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[33mDATE_RE\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "1280px /articles/1?page=1",
+                      "duration": 237,
+                      "error": {
+                        "message": "Error: 1280px /articles/1?page=1 /comments/15: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m",
+                        "stack": "Error: 1280px /articles/1?page=1 /comments/15: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                          "column": 121,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m           \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mhasText) {\n \u001b[90m 51 |\u001b[39m             \u001b[36mconst\u001b[39m overlap \u001b[33m=\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmin(r\u001b[33m.\u001b[39mbtnBottom\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextBottom) \u001b[33m-\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmax(r\u001b[33m.\u001b[39mbtnTop\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextTop)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(overlap\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m           }\n \u001b[90m 54 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: row does not overflow`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mdate\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[33mDATE_RE\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "1280px /articles/1?page=2",
+                      "duration": 129,
+                      "error": {
+                        "message": "Error: 1280px /articles/1?page=2 /comments/18: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m",
+                        "stack": "Error: 1280px /articles/1?page=2 /comments/18: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                          "column": 121,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m           \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mhasText) {\n \u001b[90m 51 |\u001b[39m             \u001b[36mconst\u001b[39m overlap \u001b[33m=\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmin(r\u001b[33m.\u001b[39mbtnBottom\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextBottom) \u001b[33m-\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmax(r\u001b[33m.\u001b[39mbtnTop\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextTop)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(overlap\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m           }\n \u001b[90m 54 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: row does not overflow`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mdate\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[33mDATE_RE\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "1280px /articles/2",
+                      "duration": 130,
+                      "error": {
+                        "message": "Error: 1280px /articles/2 /comments/42: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m",
+                        "stack": "Error: 1280px /articles/2 /comments/42: delete icon on the same line as the text (overlap px)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m-6.71875\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:52:121\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts:43:7",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                          "column": 121,
+                          "line": 52
+                        },
+                        "snippet": " \u001b[90m 50 |\u001b[39m           \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mhasText) {\n \u001b[90m 51 |\u001b[39m             \u001b[36mconst\u001b[39m overlap \u001b[33m=\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmin(r\u001b[33m.\u001b[39mbtnBottom\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextBottom) \u001b[33m-\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mmax(r\u001b[33m.\u001b[39mbtnTop\u001b[33m,\u001b[39m r\u001b[33m.\u001b[39mtextTop)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 52 |\u001b[39m             expect\u001b[33m.\u001b[39msoft(overlap\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: delete icon on the same line as the text (overlap px)`\u001b[39m)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 53 |\u001b[39m           }\n \u001b[90m 54 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: row does not overflow`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 55 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mdate\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px ${url} ${r.id}: date format uniform (M/D/YYYY, h:mm:ss AM|PM)`\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[33mDATE_RE\u001b[39m)\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:03:44.916Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-10",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                        "line": 36,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px /articles/1?page=1: 3 rows"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px /articles/1?page=2: 3 rows"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px /articles/2: 2 rows"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px /articles/1?page=1: 3 rows"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px /articles/1?page=2: 3 rows"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px /articles/2: 2 rows"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-006-TC-GUI-006-Exis-ba484-iform-dates-and-no-overflow\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-006-TC-GUI-006-Exis-ba484-iform-dates-and-no-overflow\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-006.spec.ts",
+                    "column": 121,
+                    "line": 52
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0f32a24e407353486ae6-88f3c41c031ed092fe75",
+          "file": "TC-GUI-006.spec.ts",
+          "line": 36,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-GUI-007.spec.ts",
+      "file": "TC-GUI-007.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-007: Long and unbroken comment text wraps inside the comment area",
+          "ok": false,
+          "tags": [
+            "write"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-10",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
+                    "line": 16,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "375px: 0 of my comments visible on page 1"
+                },
+                {
+                  "type": "observation",
+                  "description": "1280px: 0 of my comments visible on page 1"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1876,
+                  "error": {
+                    "message": "Error: 375px: both test comments are listed on page 1 (newest first assumed)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m0\u001b[39m",
+                    "stack": "Error: 375px: both test comments are listed on page 1 (newest first assumed)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:39:115\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:26:7",
+                    "location": {
+                      "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
+                      "column": 115,
+                      "line": 39
+                    },
+                    "snippet": " \u001b[90m 37 |\u001b[39m           })\u001b[33m,\u001b[39m \u001b[33mLABEL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m         annotate(testInfo\u001b[33m,\u001b[39m \u001b[32m'observation'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: ${rows.length} of my comments visible on page 1`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(rows\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: both test comments are listed on page 1 (newest first assumed)`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m r \u001b[36mof\u001b[39m rows) {\n \u001b[90m 41 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: long comment stays inside the comment area`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mbtnRight\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: delete icon stays inside the viewport`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(r\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
+                        "column": 115,
+                        "line": 39
+                      },
+                      "message": "Error: 375px: both test comments are listed on page 1 (newest first assumed)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n\n  37 |           }), LABEL);\n  38 |         annotate(testInfo, 'observation', `${vp.width}px: ${rows.length} of my comments visible on page 1`);\n> 39 |         expect.soft(rows.length, `${vp.width}px: both test comments are listed on page 1 (newest first assumed)`).toBe(2);\n     |                                                                                                                   ^\n  40 |         for (const r of rows) {\n  41 |           expect.soft(r.overflow, `${vp.width}px: long comment stays inside the comment area`).toBe(false);\n  42 |           expect.soft(r.btnRight, `${vp.width}px: delete icon stays inside the viewport`).toBeLessThanOrEqual(r.vw);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:39:115\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:26:7"
+                    },
+                    {
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
+                        "column": 115,
+                        "line": 39
+                      },
+                      "message": "Error: 1280px: both test comments are listed on page 1 (newest first assumed)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n\n  37 |           }), LABEL);\n  38 |         annotate(testInfo, 'observation', `${vp.width}px: ${rows.length} of my comments visible on page 1`);\n> 39 |         expect.soft(rows.length, `${vp.width}px: both test comments are listed on page 1 (newest first assumed)`).toBe(2);\n     |                                                                                                                   ^\n  40 |         for (const r of rows) {\n  41 |           expect.soft(r.overflow, `${vp.width}px: long comment stays inside the comment area`).toBe(false);\n  42 |           expect.soft(r.btnRight, `${vp.width}px: delete icon stays inside the viewport`).toBeLessThanOrEqual(r.vw);\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:39:115\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:26:7"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "375px",
+                      "duration": 136,
+                      "error": {
+                        "message": "Error: 375px: both test comments are listed on page 1 (newest first assumed)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m0\u001b[39m",
+                        "stack": "Error: 375px: both test comments are listed on page 1 (newest first assumed)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:39:115\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:26:7",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
+                          "column": 115,
+                          "line": 39
+                        },
+                        "snippet": " \u001b[90m 37 |\u001b[39m           })\u001b[33m,\u001b[39m \u001b[33mLABEL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m         annotate(testInfo\u001b[33m,\u001b[39m \u001b[32m'observation'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: ${rows.length} of my comments visible on page 1`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(rows\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: both test comments are listed on page 1 (newest first assumed)`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m r \u001b[36mof\u001b[39m rows) {\n \u001b[90m 41 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: long comment stays inside the comment area`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mbtnRight\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: delete icon stays inside the viewport`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(r\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m"
+                      }
+                    },
+                    {
+                      "title": "1280px",
+                      "duration": 134,
+                      "error": {
+                        "message": "Error: 1280px: both test comments are listed on page 1 (newest first assumed)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m0\u001b[39m",
+                        "stack": "Error: 1280px: both test comments are listed on page 1 (newest first assumed)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m2\u001b[39m\nReceived: \u001b[31m0\u001b[39m\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:39:115\n    at D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts:26:7",
+                        "location": {
+                          "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
+                          "column": 115,
+                          "line": 39
+                        },
+                        "snippet": " \u001b[90m 37 |\u001b[39m           })\u001b[33m,\u001b[39m \u001b[33mLABEL\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m         annotate(testInfo\u001b[33m,\u001b[39m \u001b[32m'observation'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: ${rows.length} of my comments visible on page 1`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m         expect\u001b[33m.\u001b[39msoft(rows\u001b[33m.\u001b[39mlength\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: both test comments are listed on page 1 (newest first assumed)`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m r \u001b[36mof\u001b[39m rows) {\n \u001b[90m 41 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39moverflow\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: long comment stays inside the comment area`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m           expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mbtnRight\u001b[33m,\u001b[39m \u001b[32m`${vp.width}px: delete icon stays inside the viewport`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(r\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:03:46.939Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-10",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
+                        "line": 16,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "375px: 0 of my comments visible on page 1"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "1280px: 0 of my comments visible on page 1"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-007-TC-GUI-007-Long-c58e3-aps-inside-the-comment-area\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-runs\\buggy-build\\evidence\\playwright-output-buggy\\TC-GUI-007-TC-GUI-007-Long-c58e3-aps-inside-the-comment-area\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-007.spec.ts",
+                    "column": 115,
+                    "line": 39
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0628511a68608cd9d84b-d9c18ac8c702e71c6a81",
+          "file": "TC-GUI-007.spec.ts",
+          "line": 16,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-GUI-008.spec.ts",
+      "file": "TC-GUI-008.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-008: Error pages keep the site layout with a readable alert",
+          "ok": true,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-12",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-008.spec.ts",
+                    "line": 19,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "/no-such-page: \"Request not Found!\" align center, 18px, contrast 4.53"
+                },
+                {
+                  "type": "observation",
+                  "description": "/articles/6: \"Internal Server Error!\" align center, 18px, contrast 4.53"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 790,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "/no-such-page",
+                      "duration": 576
+                    },
+                    {
+                      "title": "/articles/6",
+                      "duration": 111
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:03:49.430Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-12",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-008.spec.ts",
+                        "line": 19,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "/no-such-page: \"Request not Found!\" align center, 18px, contrast 4.53"
+                    },
+                    {
+                      "type": "observation",
+                      "description": "/articles/6: \"Internal Server Error!\" align center, 18px, contrast 4.53"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2ab6af7739775df386ea-7138d065e5a8de0961b1",
+          "file": "TC-GUI-008.spec.ts",
+          "line": 19,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "TC-GUI-009.spec.ts",
+      "file": "TC-GUI-009.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-GUI-009: Layout survives failure of the third-party icon font CDN",
+          "ok": true,
+          "tags": [
+            "read-only"
+          ],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "requirement",
+                  "description": "NFR-GUI-14",
+                  "location": {
+                    "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-009.spec.ts",
+                    "line": 4,
+                    "column": 1
+                  }
+                },
+                {
+                  "type": "observation",
+                  "description": "blocked CDN requests: https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css; other failed requests: none"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 826,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "/",
+                      "duration": 447
+                    },
+                    {
+                      "title": "/articles/1",
+                      "duration": 235
+                    }
+                  ],
+                  "startTime": "2026-12-02T15:03:50.303Z",
+                  "annotations": [
+                    {
+                      "type": "requirement",
+                      "description": "NFR-GUI-14",
+                      "location": {
+                        "file": "D:\\VB2\\KTPM\\HW03-wt\\2026-12-02_gui-pipeline-buggy\\tests\\test-scripts\\gui\\TC-GUI-009.spec.ts",
+                        "line": 4,
+                        "column": 1
+                      }
+                    },
+                    {
+                      "type": "observation",
+                      "description": "blocked CDN requests: https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css; other failed requests: none"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "5a413c3cce4c694df3cd-6a512a116633f7d58bc3",
+          "file": "TC-GUI-009.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-02T15:02:26.502Z",
+    "duration": 84677.83399999999,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}
