@@ -34,7 +34,8 @@ Covers three steps for **one area only** (Functional, GUI, Usability, Security o
 5. Skipped write tests stay skipped until the student says otherwise.
 6. After any run that wrote to the SUT, read the data back and confirm no `[HW03-<TC-ID>]` data is left (rule R-05); delete leftovers by id (own data only) and report them at the gate. Do not assume the comment order: the buggy build lists oldest first, so search every page and delete by id.
 7. Locator reads (`innerText`, `getAttribute`, ...) on elements that may be absent need a short explicit timeout, or they block until the test timeout.
-8. Give each area its own result and report file names (suffix `-<area>` for non-functional areas, as in `playwright.config.ts`), so a run never overwrites another area's `results-<build>.json` or `playwright-report-<build>/`.
+8. Give each area its own result and report file names (suffix `-<area>` for non-functional areas, as in `playwright.config.ts`), so a run never overwrites another area's `results-<build>.json` or `playwright-report-<build>/` (rule R-06).
+9. Pick the area with `node tests/test-scripts/run.js --build=<build> --area=<area>` (default `functional`; the value is validated). Do not run `playwright test --list` with the default reporters: it writes reporter files into the tracked evidence folder. Use `--reporter=list` to list tests without writing anything.
 
 ## 3. File bugs (gate: student reproduces each bug)
 1. Only for confirmed **defects** (R-03). Use `tests/bugs/template.md`; next free `BUG-nnn`; one bug per root cause (merge failures with the same cause, split different causes even in one test).

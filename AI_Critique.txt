@@ -1,0 +1,21 @@
+Bài tập này em sử dụng AI là tác nhân thực hiện các tác vụ. Còn em sẽ là người đưa ra quy trình và quản lý đầu ra cũng như điều chỉnh hướng đi của AI.
+
+Quy trình em thực hiện bài tập này khi sử dụng AI:
+1. Tạo CLAUDE.md
+Đưa thông tin tổng quát về project và yêu cầu AI viết nó vào file CLAUDE.
+Các thông tin bao gồm: mô tả của project, thông tin về 2 build sẽ sử dụng, yêu cầu của project là phục vụ mục đích học tập của em.
+Đặc biệt có yêu cầu về việc không được sử dụng prompt tổng quát hay 1 prompt làm quá nhiều bước 1 lúc. HITL
+2. Yêu cầu AI viết requirement dựa trên template
+3. Review lại requirement, check những chỗ chứa "Assumpted expectation"
+4. Yêu cầu AI viết test cases cho functional và sau đó đúc kết lại thành skill
+5. Sử dụng skill viết test case, viết requirement cho các area khác
+6. Yêu cầu AI viết test script và sau đó chạy test, báo bug cho area functional. Đúc kết lại thành skill.
+7. Yêu cầu AI viết agent để làm thành workflow, có các gate yêu cầu human input và approve
+8. Chạy workflow song song cho các area
+
+Qua quá trình sử dụng AI để làm bài tập, em thấy cần phải chọn model phù hợp cho từng giai đoạn.
+Giai đoạn đầu rất quan trọng, cần làm chậm để quản lý cách AI làm và định hướng, chỉnh sửa cho AI.
+Cần đưa ra các yêu cầu về việc assumption của AI ngay từ đầu để tránh hallucination.
+Yêu cầu AI confirm với human bất cứ khi nào không chắc chắn, tránh để AI assumpt.
+
+project github: https://github.com/nguyen-truong-trung-phuc-23880260/ktpm_hw03

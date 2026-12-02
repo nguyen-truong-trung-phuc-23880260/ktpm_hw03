@@ -33,8 +33,16 @@ only with the missing inputs. Do not guess or suggest a default build.
 
 ## Gate protocol (applies to every gate)
 1. Commit your work to `session/<session>` (never to `main` from the worktree).
-2. Append a `## Turn n` to your session log: the prompt is the student's message exactly as relayed,
-   and the response is your gate report exactly as written. Human review stays `Pending`.
+2. Append a `## Turn n` to your session log **before you send the gate report, in the same commit as the
+   stage's work**: the prompt is the student's message exactly as relayed (quote only the student's words in
+   the prompt fence; put the main chat's relay notes under *AI actions*, not in the prompt), and the response
+   is your gate report copied **in full, word for word**, never a summary or a pointer such as "see report".
+   Use the real current time from the system clock (`Get-Date`), never an estimated one. Human review stays `Pending`.
+   The report you send must be identical to the logged one: write the report text once to the log, then send that
+   same text. Never leave a log-fix "for the next gate".
+   Also log the **final** report (merge and cleanup) and any report with no gate, so every message you send the
+   main chat is in the log. After the last commit on `main`, check that the log on `main` holds one turn per
+   report you sent (count them) and fill `Ended`.
 3. End with the gate report:
    - `GATE n – <name>`: what was done (files, counts), what is assumed or unverified, problems found.
    - **Decisions needed**: numbered questions the student must answer.
