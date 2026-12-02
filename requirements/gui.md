@@ -18,20 +18,20 @@ Article 1 on a 375 px viewport: no horizontal overflow; justified text creates w
 ## Requirements / test conditions
 | ID | Requirement / test condition | Source | Priority / risk | Evidence |
 |---|---|---|---|---|
-| NFR-GUI-01 | All images load; no broken-image icon | Assumed expectation – GUI checklist | High | ⚠ Fixed build deviates: `/images/misson.jpeg` 404 on Home card 4 and `/articles/4` |
-| NFR-GUI-02 | No raw/escaped markup visible in content | Assumed expectation – GUI checklist (text) | Medium | ⚠ Fixed build deviates: Home card 5 shows `<p>We provide…` |
-| NFR-GUI-03 | Spelling/brand name consistent | Assumed expectation – checklist (text) | Low | ⚠ "NodeJs"/"NodejS"; asset name "misson" |
-| NFR-GUI-04 | Card grid aligned; consistent image sizes/spacing at desktop, tablet, mobile | Assumed expectation – layout consistency | Low | Images have different natural sizes; **verify at 3 viewports** |
-| NFR-GUI-05 | Layout adapts to ≤375, 768 and ≥1200 px: no horizontal scroll, no overlap/cut-off, hamburger works | Assumed expectation – responsive design (viewport meta present) | High | `/articles/1` at 375 px OK; other pages/viewports **NOT EXECUTED** |
-| NFR-GUI-06 | Fixed navbar does not cover page content (title/first paragraph) | Assumed expectation | Medium | `body{padding-top:50px}` vs logo `height:130px; margin-top:-60px` – **verify** |
-| NFR-GUI-07 | Typography consistent: heading levels, sizes, fonts | Assumed expectation – consistency | Low | `h1` 70 px (Register/Login) vs `h2` 25 px; Home has no `h1`; declared font not loaded |
-| NFR-GUI-08 | Body text alignment does not harm readability on narrow screens | Assumed expectation – typography | Low | ⚠ `text-justify` on 375 px shows uneven word spacing |
+| NFR-GUI-01 | All images load; no broken-image icon | Student Confirmed – GUI checklist | High | ⚠ Fixed build deviates: `/images/misson.jpeg` 404 on Home card 4 and `/articles/4` |
+| NFR-GUI-02 | No raw/escaped markup visible in content | Student Confirmed – GUI checklist (text) | Medium | ⚠ Fixed build deviates: Home card 5 shows `<p>We provide…` |
+| NFR-GUI-03 | Spelling/brand name consistent | Student Confirmed – checklist (text) | Low | ⚠ "NodeJs"/"NodejS"; asset name "misson" |
+| NFR-GUI-04 | Card grid aligned; consistent image sizes/spacing at desktop, tablet, mobile | Student Confirmed – layout consistency | Low | Images have different natural sizes; **verify at 3 viewports** |
+| NFR-GUI-05 | Layout adapts to ≤375, 768 and ≥1200 px: no horizontal scroll, no overlap/cut-off, hamburger works | Student Confirmed – responsive design (viewport meta present) | High | `/articles/1` at 375 px OK; other pages/viewports **NOT EXECUTED** |
+| NFR-GUI-06 | Fixed navbar does not cover page content (title/first paragraph) | Student Confirmed | Medium | `body{padding-top:50px}` vs logo `height:130px; margin-top:-60px` – **verify** |
+| NFR-GUI-07 | Typography consistent: heading levels, sizes, fonts | Student Confirmed – consistency | Low | `h1` 70 px (Register/Login) vs `h2` 25 px; Home has no `h1`; declared font not loaded |
+| NFR-GUI-08 | Body text alignment does not harm readability on narrow screens | Student Confirmed – typography | Low | ⚠ `text-justify` on 375 px shows uneven word spacing |
 | NFR-GUI-09 | Pager shows current page highlighted, disabled Prev/Next visibly disabled | Observed (fixed): `active`/`disabled` classes | Medium | Disabled Prev on page 1 only; last-page Next disabled **not observed** (see FR-COMMENT-12) |
 | NFR-GUI-10 | Comment area: ✕ icon aligned with text, date style uniform, long text wraps | Observed (fixed): `word-wrap: break-word` | Medium | Long/unbroken text **NOT EXECUTED** |
 | NFR-GUI-11 | Favicon displays | Observed (fixed): `/images/favico.jpeg` 200 | Low | `type="image/icon"` invalid MIME – browser tab check **NOT EXECUTED** |
 | NFR-GUI-12 | Error pages use the same layout with a readable red alert | Observed (fixed) | Low | `alert-danger text-center` |
-| NFR-GUI-13 | Rendering equivalent in Chrome, Edge, Firefox (latest) | Assumed expectation – CLAUDE.md §8 | Medium | Only Chromium seen; **NOT EXECUTED** |
-| NFR-GUI-14 | Icon font from third-party CDN failing does not break layout (graceful degradation) | Assumed expectation – resilience | Low | Font Awesome loads from CDN; offline case **NOT EXECUTED** |
+| NFR-GUI-13 | Rendering equivalent in Chrome, Edge, Firefox (latest) | Student Confirmed – CLAUDE.md §8 | Medium | Only Chromium seen; **NOT EXECUTED** |
+| NFR-GUI-14 | Icon font from third-party CDN failing does not break layout (graceful degradation) | Student Confirmed – resilience | Low | Font Awesome loads from CDN; offline case **NOT EXECUTED** |
 
 ## Out of scope
 - Pixel-perfect comparison to a design (none exists); print/dark mode; browsers beyond Chrome/Edge/Firefox; real mobile devices.

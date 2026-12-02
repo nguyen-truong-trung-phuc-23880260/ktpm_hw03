@@ -27,18 +27,18 @@
 ## Requirements / test conditions
 | ID | Requirement / test condition (proposed target) | Source | Priority / risk | Evidence |
 |---|---|---|---|---|
-| NFR-PERF-01 | Home and article pages load-complete in ≤ 2 s on normal broadband (p95 of 20 sequential loads) | Assumed expectation – web-performance guidance; baseline ≈ 0.63 s | High | Formal run **NOT EXECUTED** |
-| NFR-PERF-02 | HTML TTFB ≤ 600 ms (p95) | Assumed expectation – Web Vitals "good" ≤ 800 ms | Medium | Baseline 386 ms; **NOT EXECUTED** |
-| NFR-PERF-03 | LCP ≤ 2.5 s, CLS ≤ 0.1 (images lack `width/height`) | Assumed expectation – Core Web Vitals | Medium | Lighthouse **NOT EXECUTED** |
-| NFR-PERF-04 | Text assets (HTML/CSS/JS) are compressed | Assumed expectation – best practice | Medium | ⚠ Fixed build deviates: no `Content-Encoding` |
-| NFR-PERF-05 | Static assets cacheable for repeat visits (`max-age` > 0) | Assumed expectation – best practice | Low | ⚠ Fixed build deviates: `max-age=0` |
-| NFR-PERF-06 | No failing resource requests on a normal page load | Assumed expectation – efficiency | Low | ⚠ Fixed build deviates: 404 for `misson.jpeg` |
-| NFR-PERF-07 | Comment paging stays fast on deep pages (≤ 1 s) | Assumed expectation – scalability | Medium | ≈ 35 ms to page 999 (single sample); larger data **NOT EXECUTED** |
-| NFR-PERF-08 | Light concurrent load (5→10→20 VUs, read-only GETs of Home + articles, ≤ 2 min): 0 % errors, p95 ≤ 1 s, no lasting degradation | Assumed expectation; limits from CLAUDE.md §9 | High | **NOT EXECUTED**; script → `tests/test-scripts/` |
-| NFR-PERF-09 | Concurrent comment posts are not lost or duplicated | Assumed expectation – data integrity | Low | **NOT EXECUTED** – writes shared data; ≤ 10 labelled comments only if approved |
-| NFR-PERF-10 | Error responses (404/"not found" page) are as fast as normal pages | Assumed expectation – robustness | Low | ≈ 30 ms single sample; **NOT EXECUTED** |
-| NFR-PERF-11 | Page usable when the third-party CDN is slow/blocked | Assumed expectation – resilience | Low | CDN CSS render-blocking; throttled test **NOT EXECUTED** |
-| NFR-PERF-12 | Repeat views benefit from conditional requests (ETag → 304) | Assumed expectation – HTTP caching | Low | ETag present; 304 behaviour **NOT EXECUTED** |
+| NFR-PERF-01 | Home and article pages load-complete in ≤ 2 s on normal broadband (p95 of 20 sequential loads) | Student Confirmed – web-performance guidance; baseline ≈ 0.63 s | High | Formal run **NOT EXECUTED** |
+| NFR-PERF-02 | HTML TTFB ≤ 600 ms (p95) | Student Confirmed – Web Vitals "good" ≤ 800 ms | Medium | Baseline 386 ms; **NOT EXECUTED** |
+| NFR-PERF-03 | LCP ≤ 2.5 s, CLS ≤ 0.1 (images lack `width/height`) | Student Confirmed – Core Web Vitals | Medium | Lighthouse **NOT EXECUTED** |
+| NFR-PERF-04 | Text assets (HTML/CSS/JS) are compressed | Student Confirmed – best practice | Medium | ⚠ Fixed build deviates: no `Content-Encoding` |
+| NFR-PERF-05 | Static assets cacheable for repeat visits (`max-age` > 0) | Student Confirmed – best practice | Low | ⚠ Fixed build deviates: `max-age=0` |
+| NFR-PERF-06 | No failing resource requests on a normal page load | Student Confirmed – efficiency | Low | ⚠ Fixed build deviates: 404 for `misson.jpeg` |
+| NFR-PERF-07 | Comment paging stays fast on deep pages (≤ 1 s) | Student Confirmed – scalability | Medium | ≈ 35 ms to page 999 (single sample); larger data **NOT EXECUTED** |
+| NFR-PERF-08 | Light concurrent load (5→10→20 VUs, read-only GETs of Home + articles, ≤ 2 min): 0 % errors, p95 ≤ 1 s, no lasting degradation | Student Confirmed; limits from CLAUDE.md §9 | High | **NOT EXECUTED**; script → `tests/test-scripts/` |
+| NFR-PERF-09 | Concurrent comment posts are not lost or duplicated | Student Confirmed – data integrity | Low | **NOT EXECUTED** – writes shared data; ≤ 10 labelled comments only if approved |
+| NFR-PERF-10 | Error responses (404/"not found" page) are as fast as normal pages | Student Confirmed – robustness | Low | ≈ 30 ms single sample; **NOT EXECUTED** |
+| NFR-PERF-11 | Page usable when the third-party CDN is slow/blocked | Student Confirmed – resilience | Low | CDN CSS render-blocking; throttled test **NOT EXECUTED** |
+| NFR-PERF-12 | Repeat views benefit from conditional requests (ETag → 304) | Student Confirmed – HTTP caching | Low | ETag present; 304 behaviour **NOT EXECUTED** |
 
 ## Out of scope
 - Stress/spike/soak beyond 20 virtual users or 2 minutes (shared server, CLAUDE.md §9); capacity planning; database profiling.
