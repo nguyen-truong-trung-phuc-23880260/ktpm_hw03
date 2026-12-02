@@ -471,3 +471,52 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - **What I changed:**
 
 ---
+
+## Turn 8
+**Time:** 2026-12-02 23:35 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+approve merge (a)
+````
+(Relayed by the main chat, which added: only (a) is approved; do not remove the worktree/branch, do not edit CLAUDE.md, do not add package.json scripts; do not resolve shared-file conflicts silently, show both versions; stage nothing of the other chats' uncommitted files; report the merge result and stop.)
+
+### Response (AI, verbatim)
+````markdown
+MERGE ATTEMPT – stopped on a conflict, main is unchanged
+
+Only (a) was approved, so I did not remove the worktree or branch, did not touch CLAUDE.md and did not add package.json scripts.
+
+Result of `git merge --no-ff session/2026-12-02_usability-pipeline-buggy` on main (HEAD 5fc7f94, which already contains the merged GUI session):
+- One conflict, in playwright.config.ts, the testDir line. No other conflict: run.js merged automatically (the --area code is identical in both branches, only my comment lines differ), package.json, evidence and the other files merged cleanly, and the untracked logs of the other chats were not staged.
+- I aborted the merge (git merge --abort). Main is back at 5fc7f94 with only the two untracked logs of the other chats. The branch is committed and unchanged.
+
+Both versions of the conflict (shared file, your decision)
+- main (GUI branch):
+  // AREA (set by run.js --area=) picks the spec folder under tests/test-scripts; default functional.
+  testDir: `./tests/test-scripts/${process.env.AREA || 'functional'}`,
+- usability branch:
+  testDir: `./tests/test-scripts/${area}`,
+  where `area` is defined above in the same file: AREA validated against ['functional','gui','usability','security','performance'], default functional, plus `const suffix = area === 'functional' ? '' : `-${area}`` used in the html report folder and json results file names (results-<build>-<area>.json, playwright-report-<build>-<area>).
+Both read the same AREA variable. My branch is a superset; the only behavioural differences are the validation and the area suffix in result names.
+
+Consequence of taking my version: a GUI run would write results-buggy-gui.json / playwright-report-buggy-gui instead of results-buggy.json / playwright-report-buggy. The functional evidence stays untouched. If the GUI branch already committed GUI results under the unsuffixed names, those files stay as they are.
+
+Decisions needed
+1. How do I resolve playwright.config.ts: (i) take the usability version (my recommendation: area validation + suffixed result files), (ii) take the main/GUI version and drop the suffix (usability results would then overwrite the functional results-buggy.json on every run), or (iii) another mix?
+2. Then say "merge again" and I will redo the merge and commit "merge 2026-12-02_usability-pipeline-buggy", plus the post-merge README edits on main. Still open and not done: (b) worktree/branch removal, the R-?? rule, the package.json test:usability scripts.
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- Tools used: Bash (git status/log, `git merge --no-ff`, `git diff` of the conflict, `git merge --abort`), Write.
+- Files created / changed: none on main (merge aborted); this log.
+- Evidence produced: none.
+
+### Human review
+- **Decision:** Pending *(Accepted / Edited / Rejected)*
+- **What I checked and how:**
+- **What I changed:**
+
+---
