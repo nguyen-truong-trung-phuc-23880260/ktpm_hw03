@@ -6,7 +6,7 @@
 | Started | 2026-12-02 21:37 (UTC+07) |
 | Ended | |
 | Model(s) | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
-| Interface | Claude Code · agent hw03-area-pipeline |
+| Interface | Claude Code · agent hw03-area-pipeline · worktree session/2026-12-02_gui-pipeline-buggy |
 | Human | |
 | Phase / task | 3-5. GUI area, buggy build: test cases, scripts, run, draft bugs |
 | Related IDs | |
@@ -68,6 +68,72 @@ Main chat: relay this report to the student unchanged and send back their reply 
 - Tools used: Skill `hw03-session-log`; Read, Grep, Bash (read-only git/ls checks)
 - Files created / changed: this log only
 - Evidence produced: none
+
+### Human review
+- **Decision:** Pending
+- **What I checked and how:**
+- **What I changed:**
+
+---
+
+## Turn 2
+**Time:** 2026-12-02 21:50 (UTC+07) · **Model:** Claude Sonnet 5.5
+
+### Prompt (human, verbatim)
+````text
+Student's reply to Gate 0, word for word:
+
+decisions:
+1. commit only your hunks
+2. approve
+3. approve
+continue
+
+(Note from main chat: the README now also has a row for another session, 2026-12-02_usability-pipeline, running in parallel. Commit only your own rows and leave other sessions' rows alone.)
+````
+
+### Response (AI, verbatim)
+````markdown
+GATE 1 – Test cases
+
+Stage 1 done: README rows (Active worktrees + session row, my hunks only) and this log committed on `main` as `bc58468 reserve worktree 2026-12-02_gui-pipeline-buggy`. Worktree `D:\VB2\KTPM\HW03-wt\2026-12-02_gui-pipeline-buggy` on branch `session/2026-12-02_gui-pipeline-buggy`; `npm ci` ok (3 packages). BUG range reserved: BUG-021..BUG-040. The main checkout's README still holds the other sessions' uncommitted rows, untouched.
+
+Step 0 gate: requirements/gui.md has no `Assumed expectation` rows. No existing GUI cases.
+
+11 test cases (drafts, `Not Run`) in `tests/test-cases/gui/`, covering all 14 NFR-GUI-01..14 (script check: 0 missing, 0 unknown; all template sections present).
+
+| Case | Title | Requirements | Technique (why) |
+|---|---|---|---|
+| TC-GUI-001 | Images and favicon load | NFR-GUI-01, 11 | Checklist (images): few pages, all checked |
+| TC-GUI-002 | No raw markup; spelling/brand consistent | NFR-GUI-02, 03 | Checklist (text) |
+| TC-GUI-003 | Responsive layout, card grid, narrow-screen text | NFR-GUI-04, 05, 08 | BVA on Bootstrap breakpoints (767/768, 1199/1200) + viewport matrix |
+| TC-GUI-004 | Fixed navbar does not cover content | NFR-GUI-06 | Checklist + viewport matrix |
+| TC-GUI-005 | Typography consistent | NFR-GUI-07 | Checklist (consistency, computed styles) |
+| TC-GUI-006 | Pager current/disabled states | NFR-GUI-09 | BVA on the page parameter |
+| TC-GUI-007 | Existing comments: ✕ alignment, dates, overflow | NFR-GUI-10 | Checklist on existing data (read-only) |
+| TC-GUI-008 | Long/unbroken comment wraps | NFR-GUI-10 | Error guessing / boundary 255 chars |
+| TC-GUI-009 | Error pages keep layout + readable alert | NFR-GUI-12 | EP on error types |
+| TC-GUI-010 | Chrome, Edge, Firefox equivalence | NFR-GUI-13 | Checklist + browser matrix |
+| TC-GUI-011 | CDN icon-font failure | NFR-GUI-14 | Error guessing (route blocking) |
+
+Write case: only TC-GUI-008 (posts `[HW03-TC-GUI-008]` comments on `/articles/5`, deletes only its own); needs your go-ahead (R-02).
+
+Assumptions / deviations noted in the cases: NFR-GUI-01, 02, 03, 07, 08 and 09 have known deviations on the fixed build (broken misson.jpeg, `<p>` on card 5, brand spelling, h1/h2 sizes, justified text, last-page Next); expected results follow the checklist, not the fixed build. TC-GUI-003 and 010 contain subjective judgements ("readable", "equivalent") that you decide. TC-GUI-011 depends on whether Bootstrap CSS/JS also come from the blocked CDN (to verify while running). TC-GUI-010 needs Firefox/Edge installed for Playwright (not verified). Nothing has been executed.
+
+Decisions needed
+1. Are 11 cases the right size (e.g. merge 004 into 003, or 007 into 008)?
+2. Is TC-GUI-010 (cross-browser) in scope for the automated run, given extra browser installs?
+3. Do you accept the expected results as written (esp. the subjective ones in 003, 005, 010)?
+
+To continue: reply "approve gate 1" or list changes.
+
+Main chat: relay this report to the student unchanged and send back their reply word for word.
+````
+
+### AI actions
+- Tools used: Read, Bash (git index edit for hunk-only commit, worktree add, npm ci), Write (11 test case files)
+- Files created / changed: `tests/test-cases/gui/TC-GUI-001..011.md`, Interface field of this log; main: README rows + this log committed (bc58468)
+- Evidence produced: none (nothing executed)
 
 ### Human review
 - **Decision:** Pending
